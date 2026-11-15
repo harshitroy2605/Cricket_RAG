@@ -1,6 +1,6 @@
 # Phase 2: Data pipeline, dbt medallion on DuckDB (progress tracker)
 
-**Status:** 🟡 Built and verified in the dev workspace · ⏳ full build on the user's machine pending
+**Status:** ✅ Complete (commit 898ed9a)
 **Goal:** Cricsheet JSON → bronze/silver/gold tables in DuckDB with dbt, fully tested.
 
 ## Checklist
@@ -12,7 +12,8 @@
 - [x] 40 data tests + 4 singular tests + 1 unit test: 58/58 pass on the fixture
 - [x] Scale test: 4,800 matches (~12M balls) in 88s at a 3 GB memory limit, 57/57 pass
 - [x] pytest integration test runs dbt on the real fixture and checks the scorecard (4/4 pass)
-- [ ] Full build on the user's machine (23,241 matches)
+- [x] Full build on the user's machine (23,241 matches): PASS=58
+- [x] Sanity check script `scripts/sanity_check.py` (gold tables vs real-world records)
 - [ ] Complete competition alias list from the distinct competition names
 
 ## Layers
@@ -34,9 +35,18 @@
 ## Build results (user machine)
 | Item | Value |
 |---|---|
-| Build time | — |
-| DB size | — |
-| Tests | — |
+| Build time | 6 min 10 s total; bronze_matches 284 s (file reading on Windows), stg_deliveries 57 s, fct_deliveries 16 s |
+| DB size | 777 MB (includes bronze copy of raw data) |
+| Row counts | 23,241 matches · 11,739,488 deliveries · 440,376 batting innings · 303,823 bowling innings |
+| Sanity check vs real records | Retired players' completed IPL careers match official totals exactly: S Dhawan 6,769 runs, DA Warner 6,565 runs, PP Chawla 192 wickets. Active leaders: V Kohli 9,336 runs, YS Chahal 233 wickets |
+| Tests | 58/58 pass (40 data, 4 singular, 1 unit, 3 seeds + 14 models built); no quirk escaped the profile |
+| Environment | Windows 11, dbt 1.12.6, dbt-duckdb 1.11.1, DuckDB 2.0.0, 2 threads, 4 GB limit |
+
+## Possible improvements (later)
+| Item | Industry pattern |
+|---|---|
+| 777 MB DB is mostly bronze/silver; the API only needs gold | Export gold to a separate small serving DB for the container (Phase 7) |
+| Bronze load is 77% of build time | Incremental model: load only new match files (Cricsheet publishes new matches daily) |
 
 ## Decisions
 | # | Decision | Reason |
@@ -64,6 +74,8 @@
 ## Changelog
 | Date | Change |
 |---|---|
+| 2026-11-09 | Sanity check passed: retired players' IPL totals match official records exactly. |
+| 2026-11-09 | Full build on user machine: 58/58 PASS in 6m10s. Folder structure verified. |
 | 2026-11-08 | Rebuilt as a dbt medallion pipeline; Python loader removed; scale-tested; integration test added. |
 | 2026-11-08 | Python loader retired in favour of dbt (D8). |
 | 2026-11-08 | Phase 2a ingestion written (superseded). |

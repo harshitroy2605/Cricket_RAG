@@ -25,3 +25,8 @@ transform/target/
 transform/logs/
 transform/dbt_packages/
 transform/.user.yml
+
+# MLflow local tracking store (results are summarised in eval/results and docs/experiments)
+mlflow.db
+mlartifacts/
+mlruns/

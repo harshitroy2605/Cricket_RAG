@@ -31,6 +31,11 @@ class Settings(BaseSettings):
     # --- paths ---
     data_dir: Path = PROJECT_ROOT / "data"
 
+    # --- retrieval (Phases 3-4) ---
+    qdrant_url: str = "http://localhost:6333"
+    dense_model: str = "BAAI/bge-small-en-v1.5"  # 384-dim, max 512 tokens, runs on CPU
+    sparse_model: str = "Qdrant/bm25"  # keyword (BM25) vectors for hybrid search
+
     # --- LLM (Phase 5) ---
     groq_api_key: SecretStr | None = None  # SecretStr keeps the key out of logs and reprs
     llm_model: str = "openai/gpt-oss-120b"

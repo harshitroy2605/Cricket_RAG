@@ -1,0 +1,98 @@
+# Source manifest: every rule document the bot reads.
+# Single source of truth for downloads AND for the metadata attached to every chunk.
+# To add a document: add an entry here, run `uv run python scripts/download_rules.py`.
+#
+# MCC links taken from the official announcement page (newest versions as of 2026-11-13):
+# https://www.lords.org/lords/news-stories/mcc-announces-new-edition-of-laws-from-1-october-2026
+#
+# Dates: effective_from/effective_to are inclusive. effective_to: null = currently in force.
+# ICC playing conditions apply to series STARTING on/after effective_from.
+
+documents:
+  - id: mcc_laws_2017_ed4_2026
+    title: "Laws of Cricket, 2017 Code 4th Edition (2026)"
+    issuer: MCC
+    doc_type: laws
+    formats: [all]
+    gender: all
+    effective_from: 2026-10-01
+    effective_to: null
+    supersedes: mcc_laws_2017_ed3_2022
+    url: "https://www.lords.org/getmedia/a4ef9f77-2a25-4f5b-a286-4601f08e6334/Laws-of-Cricket-2017-Code-4th-Edition-(2026)_5.pdf"
+    file_type: pdf
+    enabled: false   # deferred: lords.org unreachable from the user's networks (2026-11-13)
+
+  - id: mcc_laws_2017_ed3_2022
+    title: "Laws of Cricket, 2017 Code 3rd Edition (2022)"
+    issuer: MCC
+    doc_type: laws
+    formats: [all]
+    gender: all
+    effective_from: 2022-10-01
+    effective_to: 2026-09-30
+    supersedes: null
+    url: "https://www.lords.org/getmedia/81bd1d01-c7e7-42f6-ac70-80473a050c32/Laws-of-Cricket-2017-Code-3rd-Edition-2022_1.docx"
+    file_type: docx
+    enabled: false   # deferred: lords.org unreachable from the user's networks (2026-11-13)
+
+  - id: mcc_laws_2026_changes_explained
+    title: "Changes to the Laws for the 2026 edition, explained"
+    issuer: MCC
+    doc_type: change_summary
+    formats: [all]
+    gender: all
+    effective_from: 2026-10-01
+    effective_to: null
+    supersedes: null
+    url: "https://www.lords.org/getmedia/b3c62288-f086-4d54-97a1-ab281b22e4aa/Changes-to-Laws-for-2026-edition-explained_3.pdf"
+    file_type: pdf
+    enabled: false   # deferred: lords.org unreachable from the user's networks (2026-11-13)
+
+  - id: icc_men_test_pc_2026_10
+    title: "ICC Men's Test Match Playing Conditions (effective October 2026)"
+    issuer: ICC
+    doc_type: playing_conditions
+    formats: [test]
+    gender: male
+    effective_from: 2026-10-01
+    effective_to: null
+    supersedes: null
+    url: "https://images.icc-cricket.com/image/upload/prd/a8114zro5tkioifz0jqg.pdf"
+    file_type: pdf
+
+  - id: icc_men_test_4day_pc_2026_10
+    title: "ICC Men's Four-Day Test Match Playing Conditions (effective October 2026)"
+    issuer: ICC
+    doc_type: playing_conditions
+    formats: [test]
+    variant: four_day
+    gender: male
+    effective_from: 2026-10-01
+    effective_to: null
+    supersedes: null
+    url: "https://images.icc-cricket.com/image/upload/prd/j9wexmqm2dgcyirvepbl.pdf"
+    file_type: pdf
+
+  - id: icc_men_odi_pc_2026_10
+    title: "ICC Men's One-Day International Playing Conditions (effective October 2026)"
+    issuer: ICC
+    doc_type: playing_conditions
+    formats: [odi]
+    gender: male
+    effective_from: 2026-10-01
+    effective_to: null
+    supersedes: null
+    url: "https://images.icc-cricket.com/image/upload/prd/bxkzkcyvfn6tvi70zh0w.pdf"
+    file_type: pdf
+
+  - id: icc_men_t20i_pc_2026_10
+    title: "ICC Men's Twenty20 International Playing Conditions (effective October 2026)"
+    issuer: ICC
+    doc_type: playing_conditions
+    formats: [t20i]
+    gender: male
+    effective_from: 2026-10-01
+    effective_to: null
+    supersedes: null
+    url: "https://images.icc-cricket.com/image/upload/prd/bsxcho7ufe2pjban0wjp.pdf"
+    file_type: pdf
