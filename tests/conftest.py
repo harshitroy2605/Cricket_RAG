@@ -90,3 +90,45 @@ def offline():
         "clause": {},
         "parent_child": {"parent_chars": 600, "child_chars": 200},
     }
+
+
+class FakeSparse:
+    """Stand-in for BM25/SPLADE: one dimension per lowercase word (hashed)."""
+
+    def __init__(self, name="bm25"):
+        self.name = name
+
+    def _vec(self, text):
+        import zlib
+
+        from qdrant_client import models
+
+        counts = {}
+        for w in text.lower().replace(".", " ").replace("?", " ").split():
+            i = zlib.crc32(w.encode()) % 100_000
+            counts[i] = counts.get(i, 0) + 1.0
+        return models.SparseVector(indices=list(counts), values=list(counts.values()))
+
+    def encode_documents(self, texts):
+        return [self._vec(t) for t in texts]
+
+    def encode_query(self, text):
+        return self._vec(text)
+
+
+class FakeCrossEncoder:
+    """Stand-in for a cross-encoder: score = number of query words found in the text."""
+
+    def rerank(self, query, texts):
+        words = set(query.lower().strip("?").split())
+        return [float(sum(w in t.lower() for w in words)) for t in texts]
+
+
+@pytest.fixture
+def fake_sparse():
+    return FakeSparse
+
+
+@pytest.fixture
+def fake_cross_encoder():
+    return FakeCrossEncoder()

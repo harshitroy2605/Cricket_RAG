@@ -1,21 +1,24 @@
-# Chunking experiment: ONLY the chunking strategy changes between runs.
-# Held constant: documents, cleaning, embedding model, vector DB, retrieval (dense,
-# filtered by format), golden questions and metrics.
-#
-# Run:   uv run python scripts/run_chunking_experiment.py
-# View:  uv run mlflow ui --backend-store-uri sqlite:///mlflow.db
+# Experiment 1 - chunking. Only the chunker changes; embedder, dense retrieval and
+# "no re-ranking" are held constant. Winner (15 Nov 2026): clause.
+#   uv run python scripts/run_experiment.py experiments/chunking.yml
 
 experiment: chunking-strategies
-embedding_model: BAAI/bge-small-en-v1.5
+component: chunker
 golden_set: eval/golden/rules_v1.jsonl
 k: 5                      # results the LLM would receive
 search_k: 10              # results scored for MRR
 relevance_threshold: 0.8  # share of the evidence phrase a chunk must contain
 
-strategies:
-  fixed_token:     {chunk_tokens: 256, overlap_tokens: 32}
-  recursive:       {chunk_size: 1000, chunk_overlap: 200}
-  markdown_header: {max_chars: 1500, chunk_overlap: 150}
-  semantic:        {breakpoint_percentile: 90, max_chars: 1500}
-  clause:          {max_chars: 1500}
-  parent_child:    {parent_chars: 2000, child_chars: 400, child_overlap: 50}
+base:
+  embedder:  {model: BAAI/bge-small-en-v1.5}
+  retriever: {name: dense}
+  reranker:  {name: none}
+
+baseline: recursive       # LangChain's default splitter
+variants:
+  fixed_token:     {chunker: {name: fixed_token, chunk_tokens: 256, overlap_tokens: 32}}
+  recursive:       {chunker: {name: recursive, chunk_size: 1000, chunk_overlap: 200}}
+  markdown_header: {chunker: {name: markdown_header, max_chars: 1500, chunk_overlap: 150}}
+  semantic:        {chunker: {name: semantic, breakpoint_percentile: 90, max_chars: 1500}}
+  clause:          {chunker: {name: clause, max_chars: 1500}}
+  parent_child:    {chunker: {name: parent_child, parent_chars: 2000, child_chars: 400, child_overlap: 50}}

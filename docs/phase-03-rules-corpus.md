@@ -1,6 +1,6 @@
 # Phase 3: Rule-book corpus and chunking experiment (progress tracker)
 
-**Status:** 🟡 In progress
+**Status:** ✅ Complete (winner: `clause`)
 **Goal:** Official rule documents → clean text → SIX chunking strategies → one Qdrant collection each → measured against a golden question set, tracked in MLflow.
 
 ## Checklist
@@ -12,9 +12,9 @@
 - [x] Evaluation: strategy-agnostic relevance (evidence phrase), Hit@1/5, MRR@10, nDCG@5, speed, context size
 - [x] MLflow tracking (local sqlite store); experiment config `experiments/chunking.yml`; runner script
 - [x] 32 tests passing offline; dry run of all six strategies on the real PDFs (fake embeddings, in-memory Qdrant)
-- [ ] User machine: files in place, tests pass, golden set validated
-- [ ] User machine: Qdrant up; full experiment run with real BGE-small embeddings
-- [ ] Findings written in `docs/experiments/chunking.md`
+- [x] User machine: files in place, tests pass, golden set validated
+- [x] User machine: Qdrant up; full experiment run with real BGE-small embeddings (2026-11-15)
+- [x] Findings written in `docs/experiments/chunking.md`
 
 ## Documents (planned)
 | Document | Issuer | Applies to | Effective | Status |

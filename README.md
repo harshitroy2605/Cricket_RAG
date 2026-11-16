@@ -30,16 +30,22 @@ so experiments select implementations by name from a YAML config.
 |---|---|---|
 | Loading | PDF → clean text (PyMuPDF); PDF → Markdown (pymupdf4llm) | `src/third_umpire/rag/loading.py` |
 | **Chunking** | `fixed_token` · `recursive` · `markdown_header` · `semantic` · `clause` · `parent_child` | `src/third_umpire/rag/chunking/` |
-| Embedding | BGE-small via FastEmbed (own LangChain `Embeddings` wrapper) | `src/third_umpire/rag/embedding/` |
-| Indexing | Qdrant, dense or hybrid (dense + BM25), payload filters | `src/third_umpire/rag/indexing/` |
-| Evaluation | Golden set, strategy-agnostic relevance, Hit@k / MRR / nDCG, MLflow | `src/third_umpire/rag/evaluation/` |
-| Retrieval, re-ranking | _Phase 4_ | |
+| **Embedding** | 8 CPU models via FastEmbed (static, MiniLM, BGE small/base, Arctic, Granite, Nomic) with model-specific prefixes; BM25 and SPLADE sparse encoders | `src/third_umpire/rag/embedding/` |
+| Indexing | Qdrant named vectors (`dense` + `bm25` + `splade`), format filters, collections cached by config fingerprint | `src/third_umpire/rag/indexing/` |
+| **Retrieval** | `dense` · `sparse` (BM25/SPLADE) · `hybrid` (RRF/DBSF in Qdrant) · `weighted` (own alpha fusion) | `src/third_umpire/rag/retrieval/` |
+| **Re-ranking** | `none` · `mmr` (own) · `cross_encoder` (MiniLM L6/L12, Jina turbo, BGE base) | `src/third_umpire/rag/reranking/` |
+| Evaluation | Golden set, strategy-agnostic relevance, Hit@k / MRR / nDCG, Wilson intervals, McNemar test, one experiment engine, MLflow | `src/third_umpire/rag/evaluation/` |
 
 ## Experiments
 
 | # | Question | Write-up |
 |---|---|---|
-| 1 | Which chunking strategy retrieves best, at what cost? | [docs/experiments/chunking.md](docs/experiments/chunking.md) |
+| 1 | Which chunking strategy retrieves best, at what cost? **Winner: clause** (Hit@5 0.87, MRR 0.72) | [docs/experiments/chunking.md](docs/experiments/chunking.md) |
+| 2 | Which embedding model, at what CPU cost? | [docs/experiments/embedding.md](docs/experiments/embedding.md) |
+| 3 | Dense, sparse or hybrid retrieval, and how to fuse? | [docs/experiments/retrieval.md](docs/experiments/retrieval.md) |
+| 4 | Does re-ranking the top 20 pay for its latency? | [docs/experiments/reranking.md](docs/experiments/reranking.md) |
+
+Each experiment changes one component and holds the rest fixed; experiments run in order and each adopts the previous winners.
 
 ## Quick start
 
@@ -56,7 +62,7 @@ cd transform && uv run dbt build && cd ..
 uv run python scripts/download_rules.py
 docker compose up -d qdrant
 uv run python scripts/validate_golden.py
-uv run python scripts/run_chunking_experiment.py
+uv run python scripts/run_experiment.py experiments/chunking.yml   # or embedding / retrieval / reranking
 uv run mlflow ui --backend-store-uri sqlite:///mlflow.db
 ```
 

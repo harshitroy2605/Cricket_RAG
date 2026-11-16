@@ -1,0 +1,28 @@
+# Experiment 4 - re-ranking. Only the re-ranker changes.
+# Fixed: clause chunking, embedder and retriever below (set them to the winners of
+# experiments 2 and 3). The retriever returns 20 candidates; the re-ranker reorders
+# them and the top 10 are scored.
+#   uv run python scripts/run_experiment.py experiments/reranking.yml
+
+experiment: reranking-strategies
+component: reranker
+golden_set: eval/golden/rules_v1.jsonl
+k: 5
+search_k: 10
+relevance_threshold: 0.8
+
+base:
+  chunker:    {name: clause, max_chars: 1500}
+  embedder:   {model: BAAI/bge-small-en-v1.5}   # <- embedding winner
+  retriever:  {name: dense}                     # <- retrieval winner
+  candidates: 20
+
+baseline: none
+variants:
+  none:            {reranker: {name: none}}
+  mmr_07:          {reranker: {name: mmr, lambda_mult: 0.7}}
+  mmr_05:          {reranker: {name: mmr, lambda_mult: 0.5}}
+  minilm_l6_ce:    {reranker: {name: cross_encoder, model: Xenova/ms-marco-MiniLM-L-6-v2}}      # 0.08 GB
+  minilm_l12_ce:   {reranker: {name: cross_encoder, model: Xenova/ms-marco-MiniLM-L-12-v2}}     # 0.12 GB
+  jina_turbo_ce:   {reranker: {name: cross_encoder, model: jinaai/jina-reranker-v1-turbo-en}}   # 0.15 GB
+  bge_reranker_ce: {reranker: {name: cross_encoder, model: BAAI/bge-reranker-base}}             # 1.0 GB

@@ -1,63 +1,120 @@
-"""Qdrant collections for the RAG components.
+"""Qdrant indexes for the RAG components.
 
-One collection per configuration (e.g. `chunk_recursive`), so strategies are
-compared on identical infrastructure. A collection stores per chunk:
-- a dense vector (BGE-small, 384 dims)      -> semantic similarity
-- optionally a sparse BM25 vector (hybrid)  -> exact keyword matches (Phase 4)
-- the payload: chunk text + metadata        -> filters and citations
+One collection per (chunking strategy, embedding model, sparse encoders) combination.
+Each point holds:
+- a named dense vector "dense"                      -> semantic similarity
+- optional named sparse vectors ("bm25", "splade")  -> keyword-style matching
+- the payload: chunk text + metadata                -> filters and citations
+
+Collections are cached by a fingerprint of their configuration, so the retrieval and
+re-ranking experiments reuse one index instead of re-embedding for every variant.
 """
 
 from __future__ import annotations
 
-from langchain_core.embeddings import Embeddings
-from langchain_qdrant import FastEmbedSparse, QdrantVectorStore, RetrievalMode
-from qdrant_client import models
+import hashlib
+import json
+import time
+from dataclasses import dataclass
+
+from langchain_core.documents import Document
+from qdrant_client import QdrantClient, models
 
 from third_umpire.config import get_settings
+from third_umpire.rag.embedding.sparse import USES_IDF
 
-# metadata fields used in filters; indexing them keeps filtered search fast
+DENSE = "dense"
 PAYLOAD_INDEXES = {
     "metadata.doc_id": models.PayloadSchemaType.KEYWORD,
     "metadata.formats": models.PayloadSchemaType.KEYWORD,
     "metadata.gender": models.PayloadSchemaType.KEYWORD,
-    "metadata.strategy": models.PayloadSchemaType.KEYWORD,
 }
 
 
-def build_collection(
-    docs,
-    collection: str,
-    embedding: Embeddings,
-    mode: str = "dense",
-    location: str | None = None,
-    sparse=None,
-) -> QdrantVectorStore:
-    """(Re)create a collection. location=':memory:' runs Qdrant in-process (tests)."""
-    target = {"location": location} if location else {"url": get_settings().qdrant_url}
-    kwargs = {}
-    if mode == "hybrid":
-        kwargs = {
-            "sparse_embedding": sparse or FastEmbedSparse(model_name=get_settings().sparse_model),
-            "retrieval_mode": RetrievalMode.HYBRID,
-        }
-    store = QdrantVectorStore.from_documents(
-        docs,
-        embedding=embedding,
-        collection_name=collection,
-        force_recreate=True,
-        **kwargs,
-        **target,
+def get_client(location: str | None = None) -> QdrantClient:
+    """location=':memory:' runs Qdrant inside the process (tests); default = server."""
+    return (
+        QdrantClient(location=location) if location else QdrantClient(url=get_settings().qdrant_url)
     )
-    if not location:  # payload indexes exist only on a Qdrant server, not in-process
+
+
+def collection_name(chunker: dict, embedder: dict, sparse: list[str]) -> str:
+    """Readable prefix + short fingerprint of everything that changes the vectors."""
+    key = json.dumps({"c": chunker, "e": embedder, "s": sorted(sparse)}, sort_keys=True)
+    digest = hashlib.sha1(key.encode()).hexdigest()[:10]
+    model = embedder["model"].split("/")[-1].lower().replace(".", "")
+    return f"{chunker['name']}__{model}__{digest}"
+
+
+@dataclass
+class IndexStats:
+    name: str
+    points: int
+    seconds: float
+    reused: bool
+
+
+def ensure_index(
+    client: QdrantClient,
+    name: str,
+    chunks: list[Document],
+    embedder,
+    sparse_encoders: dict,
+    rebuild: bool = False,
+    batch: int = 256,
+) -> IndexStats:
+    """Create and fill the collection unless an identical one already exists."""
+    if client.collection_exists(name) and not rebuild:
+        return IndexStats(name, client.count(name).count, 0.0, True)
+
+    t0 = time.perf_counter()
+    texts = [c.page_content for c in chunks]
+    dense = embedder.embed_documents(texts)
+    sparse = {n: enc.encode_documents(texts) for n, enc in sparse_encoders.items()}
+
+    if client.collection_exists(name):
+        client.delete_collection(name)
+    client.create_collection(
+        name,
+        vectors_config={
+            DENSE: models.VectorParams(size=len(dense[0]), distance=models.Distance.COSINE)
+        },
+        sparse_vectors_config={
+            n: models.SparseVectorParams(modifier=models.Modifier.IDF if n in USES_IDF else None)
+            for n in sparse_encoders
+        },
+    )
+    points = [
+        models.PointStruct(
+            id=i,
+            vector={DENSE: dense[i], **{n: vecs[i] for n, vecs in sparse.items()}},
+            payload={"text": c.page_content, "metadata": c.metadata},
+        )
+        for i, c in enumerate(chunks)
+    ]
+    for start in range(0, len(points), batch):
+        client.upsert(name, points[start : start + batch])
+    if not _is_local(client):  # payload indexes exist only on a Qdrant server
         for field_name, schema in PAYLOAD_INDEXES.items():
-            store.client.create_payload_index(
-                collection, field_name=field_name, field_schema=schema
-            )
-    return store
+            client.create_payload_index(name, field_name=field_name, field_schema=schema)
+    return IndexStats(name, len(points), round(time.perf_counter() - t0, 2), False)
 
 
-def format_filter(fmt: str) -> models.Filter:
+def _is_local(client: QdrantClient) -> bool:
+    return type(client._client).__name__ == "QdrantLocal"
+
+
+def format_filter(fmt: str | None) -> models.Filter | None:
     """Only chunks from documents that apply to this format (e.g. 't20i')."""
+    if not fmt:
+        return None
     return models.Filter(
         must=[models.FieldCondition(key="metadata.formats", match=models.MatchValue(value=fmt))]
     )
+
+
+def point_to_document(p) -> Document:
+    meta = {**p.payload["metadata"], "score": p.score}
+    if p.vector:
+        meta["_dense"] = p.vector.get(DENSE) if isinstance(p.vector, dict) else p.vector
+    return Document(page_content=p.payload["text"], metadata=meta)

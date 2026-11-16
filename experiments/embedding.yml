@@ -1,0 +1,35 @@
+# Experiment 2 - embedding models. Only the embedder changes.
+# Fixed: clause chunking (winner of experiment 1), dense retrieval, no re-ranking.
+#   uv run python scripts/run_experiment.py experiments/embedding.yml
+#
+# All run on CPU via FastEmbed (ONNX). Size = download; dims = vector size (storage).
+# Query/document prefixes the models were trained with are added automatically
+# (src/third_umpire/rag/embedding/presets.py).
+
+experiment: embedding-models
+component: embedder
+golden_set: eval/golden/rules_v1.jsonl
+k: 5
+search_k: 10
+relevance_threshold: 0.8
+
+base:
+  chunker:   {name: clause, max_chars: 1500}
+  retriever: {name: dense}
+  reranker:  {name: none}
+
+baseline: bge_small
+variants:
+  # static embeddings: no transformer at query time, extremely fast, lower quality
+  potion_retrieval_32m: {embedder: {model: minishlab/potion-retrieval-32M}}          # 512d, 0.13 GB
+  # classic small sentence-transformer, 256-token limit (long clauses get truncated)
+  minilm_l6:            {embedder: {model: sentence-transformers/all-MiniLM-L6-v2}}  # 384d, 0.09 GB
+  # current small/base retrieval models, 512-token limit
+  bge_small:            {embedder: {model: BAAI/bge-small-en-v1.5}}                  # 384d, 0.07 GB
+  bge_base:             {embedder: {model: BAAI/bge-base-en-v1.5}}                   # 768d, 0.21 GB
+  arctic_m:             {embedder: {model: snowflake/snowflake-arctic-embed-m}}      # 768d, 0.43 GB
+  # long-context models (8k tokens): no truncation of long clauses
+  granite_small_r2:     {embedder: {model: ibm-granite/granite-embedding-small-english-r2}}  # 384d, 0.18 GB
+  nomic_v15:            {embedder: {model: nomic-ai/nomic-embed-text-v1.5}}          # 768d, 0.52 GB
+  # ablation: nomic WITHOUT its required prefixes, to measure what prefixes are worth
+  nomic_v15_no_prefix:  {embedder: {model: nomic-ai/nomic-embed-text-v1.5, query_prefix: "", document_prefix: ""}}

@@ -1,0 +1,28 @@
+# Experiment 3 - retrieval strategy. Only the retriever changes.
+# Fixed: clause chunking, embedding model below (set it to the winner of experiment 2),
+# no re-ranking. One index holds dense + BM25 + SPLADE vectors and serves every variant.
+#   uv run python scripts/run_experiment.py experiments/retrieval.yml
+
+experiment: retrieval-strategies
+component: retriever
+golden_set: eval/golden/rules_v1.jsonl
+k: 5
+search_k: 10
+relevance_threshold: 0.8
+
+base:
+  chunker:  {name: clause, max_chars: 1500}
+  embedder: {model: BAAI/bge-small-en-v1.5}   # <- replace with the embedding winner
+  reranker: {name: none}
+
+baseline: dense
+variants:
+  dense:            {retriever: {name: dense}}
+  bm25:             {retriever: {name: sparse, vector: bm25}}
+  splade:           {retriever: {name: sparse, vector: splade}}
+  hybrid_rrf:       {retriever: {name: hybrid, fusion: rrf, sparse_vector: bm25}}
+  hybrid_dbsf:      {retriever: {name: hybrid, fusion: dbsf, sparse_vector: bm25}}
+  hybrid_rrf_splade: {retriever: {name: hybrid, fusion: rrf, sparse_vector: splade}}
+  weighted_a03:     {retriever: {name: weighted, alpha: 0.3, sparse_vector: bm25}}
+  weighted_a05:     {retriever: {name: weighted, alpha: 0.5, sparse_vector: bm25}}
+  weighted_a07:     {retriever: {name: weighted, alpha: 0.7, sparse_vector: bm25}}
