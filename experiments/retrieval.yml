@@ -1,5 +1,5 @@
 # Experiment 3 - retrieval strategy. Only the retriever changes.
-# Fixed: clause chunking, embedding model below (set it to the winner of experiment 2),
+# Fixed: clause chunking, arctic-embed-m (winner of experiment 2),
 # no re-ranking. One index holds dense + BM25 + SPLADE vectors and serves every variant.
 #   uv run python scripts/run_experiment.py experiments/retrieval.yml
 
@@ -12,7 +12,7 @@ relevance_threshold: 0.8
 
 base:
   chunker:  {name: clause, max_chars: 1500}
-  embedder: {model: BAAI/bge-small-en-v1.5}   # <- replace with the embedding winner
+  embedder: {model: snowflake/snowflake-arctic-embed-m}   # winner of experiment 2
   reranker: {name: none}
 
 baseline: dense

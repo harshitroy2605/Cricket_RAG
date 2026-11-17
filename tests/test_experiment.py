@@ -68,6 +68,19 @@ def test_baseline_must_be_a_variant():
         )
 
 
+def test_reranking_reuses_the_retrieval_index():
+    rr = sparse_needed(load_config(PROJECT_ROOT / "experiments" / "reranking.yml"))
+    ret = sparse_needed(load_config(PROJECT_ROOT / "experiments" / "retrieval.yml"))
+    assert list(rr.values()) == list(ret.values()) == [{"bm25", "splade"}]
+
+
+def test_declared_index_must_cover_the_variants():
+    cfg = config({"v": {"retriever": {"name": "sparse", "vector": "splade"}}})
+    cfg.index_sparse = ["bm25"]
+    with pytest.raises(ValueError, match="splade"):
+        sparse_needed(cfg)
+
+
 def test_one_index_carries_every_sparse_vector_the_variants_need():
     cfg = load_config(PROJECT_ROOT / "experiments" / "retrieval.yml")
     assert list(sparse_needed(cfg).values()) == [{"bm25", "splade"}]
@@ -136,4 +149,6 @@ def test_baseline_comparison_adds_paired_stats(t20i_doc, synthetic_source, fakes
     ]
     compare_to_baseline(results, cfg)
     assert results[0].metrics["mcnemar_p"] == 1.0  # baseline vs itself
+    assert results[0].metrics["perm_p_mrr"] == 1.0
+    assert "mcnemar_p_hit1" in results[1].metrics
     assert results[1].metrics["index_reused"] == 1  # same chunker+embedder -> same index

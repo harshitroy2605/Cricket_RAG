@@ -4,7 +4,11 @@ from third_umpire.config import PROJECT_ROOT
 from third_umpire.rag.evaluation.golden import load_golden
 from third_umpire.rag.evaluation.matching import evidence_coverage, is_relevant
 from third_umpire.rag.evaluation.metrics import hit_at_k, ndcg_at_k, reciprocal_rank
-from third_umpire.rag.evaluation.stats import mcnemar_exact, wilson_interval
+from third_umpire.rag.evaluation.stats import (
+    mcnemar_exact,
+    paired_permutation_test,
+    wilson_interval,
+)
 
 
 def test_metrics():
@@ -44,3 +48,12 @@ def test_mcnemar_counts_only_disagreements():
     assert (only_a, only_b) == (8, 0)
     assert p < 0.01  # 8-0 split is very unlikely by chance
     assert mcnemar_exact(a, a)[2] == 1.0  # identical results: no evidence of difference
+
+
+def test_permutation_test_separates_real_gaps_from_noise():
+    better = [1.0] * 20 + [0.5] * 10
+    worse = [0.5] * 20 + [0.5] * 10
+    assert paired_permutation_test(better, worse) < 0.01
+    noisy_a = [1.0, 0.0] * 15
+    noisy_b = [0.0, 1.0] * 15
+    assert paired_permutation_test(noisy_a, noisy_b) == 1.0  # equal means

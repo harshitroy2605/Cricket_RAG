@@ -1,0 +1,9 @@
+variant,model,load_seconds,rss_before_load_mb,rss_after_load_mb,model_rss_mb,peak_rss_mb,docs_per_second,sample_chunks,query_ms_p50,query_ms_p95,max_tokens_applied,n_chunks,chunk_tokens_median,chunk_tokens_max,chunks_truncated,platform,processor,logical_cpus,ram_gb
+potion_retrieval_32m,minishlab/potion-retrieval-32M,0.14,173.0,307.3,134.3,376.7,8147.9,300,0.1,0.2,512,1859,113,576,4,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",12,15.3
+minilm_l6,sentence-transformers/all-MiniLM-L6-v2,0.17,172.8,274.3,101.5,936.3,50.1,300,2.8,5.0,256,1859,118,585,404,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",12,15.3
+bge_small,BAAI/bge-small-en-v1.5,0.23,172.1,293.6,121.5,1264.2,16.2,300,5.4,9.2,512,1859,118,585,4,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",12,15.3
+bge_base,BAAI/bge-base-en-v1.5,0.52,172.9,559.8,386.9,2533.4,5.9,300,14.9,19.4,512,1859,118,585,4,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",12,15.3
+arctic_m,snowflake/snowflake-arctic-embed-m,0.58,172.9,606.7,433.8,2199.5,6.5,300,18.4,29.2,512,1859,118,585,4,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",12,15.3
+granite_small_r2,ibm-granite/granite-embedding-small-english-r2,0.36,172.8,301.1,128.3,3336.4,13.7,300,6.9,10.5,8192,1859,130,578,0,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",12,15.3
+nomic_v15,nomic-ai/nomic-embed-text-v1.5,0.92,173.5,716.1,542.6,4270.5,4.7,300,23.5,32.1,8192,1859,122,589,0,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",12,15.3
+nomic_v15_no_prefix,nomic-ai/nomic-embed-text-v1.5,0.95,173.1,716.0,542.9,4164.7,4.8,300,20.6,27.1,8192,1859,118,585,0,Windows-11-10.0.26200-SP0,"AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",12,15.3

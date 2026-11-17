@@ -45,8 +45,12 @@ their order afterwards), so each batch pads to a similar length. Identical vecto
 
 ## What decides the winner
 
-1. MRR@10 and Hit@5. A gap is treated as real only when McNemar p < 0.05.
-2. If quality ties: the smaller model (cheaper hosting, faster queries, less vector storage).
+1. Among models whose MRR beats the baseline with `perm_p_mrr` < 0.05 (paired permutation
+   test on reciprocal rank), the one with the highest MRR.
+2. If none qualifies: the baseline `bge_small` (smallest, fastest; cheapest to host).
+
+The first run tested only hit@5 (McNemar). Hit@5 turned out saturated (0.86–0.91 for six
+models), so the rule above was fixed before the MRR and hit@1 tests were computed (P4-5).
 
 ## Results
 
@@ -54,4 +58,54 @@ Generated: [results/embedding-models.md](results/embedding-models.md) · MLflow 
 
 ## Findings
 
-_Pending the run on the user's laptop._
+Run on the user's laptop, 16 November 2026 (CPU, FastEmbed, Qdrant server). Index times are
+from the first run; the second run reused every index and added the MRR and hit@1 tests.
+
+| Model | Hit@1 | Hit@5 | MRR@10 | perm p (MRR) | Hit@1 win/loss vs baseline | Index time | Query p50 |
+|---|---|---|---|---|---|---|---|
+| **arctic_m** | **0.76** | 0.90 | **0.83** | **0.006** | **14 / 4 (p 0.03)** | 305 s | 29 ms |
+| bge_base | 0.67 | 0.91 | 0.77 | 0.17 | 9 / 5 | 294 s | 24 ms |
+| nomic_v15 | 0.61 | 0.90 | 0.73 | 0.61 | 6 / 6 | 473 s | 33 ms |
+| bge_small (baseline) | 0.61 | 0.87 | 0.72 | – | – | 97 s | 14 ms |
+| nomic_v15_no_prefix | 0.59 | 0.89 | 0.71 | 0.78 | 6 / 8 | 413 s | 30 ms |
+| granite_small_r2 | 0.60 | 0.86 | 0.69 | 0.47 | 6 / 7 | 151 s | 16 ms |
+| minilm_l6 | 0.57 | 0.83 | 0.69 | 0.47 | 7 / 10 | 47 s | 11 ms |
+| potion_retrieval_32m | 0.43 | 0.71 | 0.55 | 0.001 (worse) | 6 / 19 | 21 s | 8 ms |
+
+- **Winner: `arctic_m`.** It is the only model whose ranking gain over the baseline is
+  unlikely to be noise. It moves the correct rule to rank 1 on 14 questions and loses
+  it on 4. A model trained specifically for retrieval, with a query instruction, pays off.
+- **Getting the answer into the top 5 barely separates the models.** Six models land
+  between 0.86 and 0.91 Hit@5 with no significant differences. They differ in *ranking*,
+  which matters for citations, for a re-ranker's starting point, and for LLMs that weight
+  the first passages most.
+- **Bigger is not automatically better.** BGE-base (3x BGE-small) gains 0.05 MRR, not
+  significant. Long-context models (Granite, Nomic, 8k tokens) bring nothing, because
+  clause chunks are already short.
+- **Prefixes matter, modestly.** Nomic with its trained prefixes vs without: MRR 0.73 vs
+  0.71, Hit@1 0.61 vs 0.59. Same direction as the model card; too small to test here.
+- **Static embeddings are significantly worse** (potion: 11 top-5 losses, 0 wins,
+  p 0.001), despite indexing 4.5x faster. Speed is not worth that here.
+- **Method lesson:** the first run tested only hit@5, which is saturated, and would have
+  defaulted to BGE-small. The primary test now runs on MRR (decision P4-5, fixed before
+  those p-values were computed).
+
+**Cost of the choice (measured by `scripts/profile_embedders.py`):** Arctic adds 434 MB of
+memory once loaded (BGE-small: 122 MB), takes 18.4 ms to embed a question (5.4 ms) and
+embeds 6.5 chunks per second (16.2). Building its index took 305 s (97 s). Whether a specific
+free hosting tier fits has not been tested; that is checked in the deployment phase.
+
+**Caveats from the per-question analysis:**
+- Arctic beats the baseline significantly, but not BGE-base (MRR p = 0.099). It was chosen
+  because it alone passed the pre-set rule.
+- With a Bonferroni correction for 7 comparisons (threshold 0.0071), Arctic's MRR gain
+  (p = 0.0057) still passes; its Hit@1 gain (p = 0.031) alone would not.
+- Two questions defeat all eight models: "When is a six awarded?" (the chunk says
+  "boundary 6", never "six") and the five-day Test overs question (both Test documents are
+  tagged `test`, so the four-day rule, 98 overs, is retrieved instead of 90).
+- MiniLM truncates 404 of 1,859 chunks at 256 tokens; the 512-token models truncate 4.
+
+Full report: [Embedding model experiment report](https://claude.ai/artifact/1NGRwxHfv4HwpKxLTwjm3a).
+
+**Decision:** `snowflake/snowflake-arctic-embed-m` (with its query prefix) is the fixed
+embedder for experiments 3 and 4.

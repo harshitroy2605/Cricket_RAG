@@ -71,6 +71,20 @@ def test_vectors_returned_only_when_asked(index):
     assert "_dense" not in without[0].metadata
 
 
+def test_hybrid_returns_vectors_for_mmr(index):
+    client, emb, sparse = index
+    docs = get_retriever(
+        "hybrid",
+        client=client,
+        collection="t",
+        embedder=emb,
+        sparse=sparse,
+        sparse_vector="splade",
+        with_vectors=True,
+    ).invoke("bowling", k=2)
+    assert all(len(d.metadata["_dense"]) == 16 for d in docs)
+
+
 def test_index_is_reused_when_config_unchanged():
     client, emb = get_client(":memory:"), DeterministicFakeEmbedding(size=8)
     first = ensure_index(client, "c", DOCS, emb, {})

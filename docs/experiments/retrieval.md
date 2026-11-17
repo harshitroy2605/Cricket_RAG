@@ -45,4 +45,39 @@ Generated: [results/retrieval-strategies.md](results/retrieval-strategies.md) ·
 
 ## Findings
 
-_Pending the run on the user's laptop._
+Run on the user's laptop, 18 November 2026, with arctic-embed-m (winner of experiment 2).
+A first run on the same day accidentally used bge-small (config not yet updated); it is kept
+as a cross-check (`eval/results/retrieval-strategies_bge-small*.csv`).
+
+| Variant | Hit@1 | Hit@5 | Hit@10 | MRR@10 | perm p (MRR) | Hit@1 win/loss | Retrieve p50 |
+|---|---|---|---|---|---|---|---|
+| hybrid_rrf_splade | 0.757 | **0.943** | **1.000** | **0.848** | 0.25 | 2 / 2 | 56.1 ms |
+| **dense (baseline)** | **0.757** | 0.900 | 0.971 | 0.826 | – | – | 31.7 ms |
+| weighted_a07 | 0.714 | 0.943 | 0.986 | 0.806 | 0.23 | 0 / 3 | 40.4 ms |
+| splade | 0.700 | 0.929 | 0.957 | 0.783 | 0.32 | 7 / 11 | 32.6 ms |
+| hybrid_rrf (bm25) | 0.629 | 0.929 | 0.986 | 0.771 | 0.043 (worse) | 1 / 10 | 31.5 ms |
+| hybrid_dbsf (bm25) | 0.643 | 0.900 | 0.957 | 0.753 | 0.016 (worse) | 1 / 9 | 30.9 ms |
+| weighted_a05 | 0.629 | 0.929 | 0.986 | 0.748 | 0.010 (worse) | 1 / 10 | 41.3 ms |
+| weighted_a03 | 0.600 | 0.886 | 0.914 | 0.717 | 0.004 (worse) | 1 / 12 | 41.7 ms |
+| bm25 | 0.471 | 0.857 | 0.857 | 0.620 | 0.0004 (worse) | 3 / 23 | 7.2 ms |
+
+- **Winner by the pre-set rule: `dense`.** No strategy beats it on MRR with p < 0.05.
+  Dense + SPLADE (RRF) has the best scores (MRR 0.848, Hit@5 0.943) but p = 0.25.
+- **Mixing BM25 into Arctic hurts the top result.** Every BM25-based fusion except
+  alpha 0.7 is significantly worse than dense on MRR; each loses 9–12 rank-1 answers and
+  gains 1. Why BM25 displaces the right clause was not analysed.
+- **SPLADE is the better keyword partner.** Dense + SPLADE beats dense + BM25 (same RRF
+  fusion) with MRR p = 0.005.
+- **The sparse side recovers the two answers dense never finds.** "When is a six awarded?":
+  SPLADE ranks it 1st (BM25 and dense miss it; the chunk says "boundary 6"). "How many
+  overs is the powerplay in a T20I?": BM25 ranks it 1st, dense misses. Dense + SPLADE has
+  every answer in its top 10 (70/70); dense has 68/70.
+- **Hybrid matters more for a weaker embedder.** With bge-small, dense + SPLADE beat dense
+  significantly (MRR 0.803 vs 0.718, p = 0.003); with Arctic the gain shrinks to 0.022
+  (p = 0.25). Arctic + dense alone (0.826) beats bge-small + the best hybrid (0.803).
+- **Still unsolved:** the five-day Test question retrieves the four-day rule first in
+  every strategy except SPLADE alone (metadata, not retrieval).
+
+**Decision:** `dense` is the experiment-3 winner. Because re-ranking can only promote
+answers that are among its candidates, experiment 4 runs every re-ranker on both dense and
+dense + SPLADE candidates (decision P4-7).

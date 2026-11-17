@@ -41,8 +41,8 @@ so experiments select implementations by name from a YAML config.
 | # | Question | Write-up |
 |---|---|---|
 | 1 | Which chunking strategy retrieves best, at what cost? **Winner: clause** (Hit@5 0.87, MRR 0.72) | [docs/experiments/chunking.md](docs/experiments/chunking.md) |
-| 2 | Which embedding model, at what CPU cost? | [docs/experiments/embedding.md](docs/experiments/embedding.md) |
-| 3 | Dense, sparse or hybrid retrieval, and how to fuse? | [docs/experiments/retrieval.md](docs/experiments/retrieval.md) |
+| 2 | Which embedding model, at what CPU cost? **Winner: arctic-embed-m** (MRR 0.83 vs 0.72, p 0.006) | [docs/experiments/embedding.md](docs/experiments/embedding.md) |
+| 3 | Dense, sparse or hybrid retrieval, and how to fuse? **Winner: dense** (no fusion significantly better with Arctic; dense+SPLADE best MRR 0.848, p 0.25) | [docs/experiments/retrieval.md](docs/experiments/retrieval.md) |
 | 4 | Does re-ranking the top 20 pay for its latency? | [docs/experiments/reranking.md](docs/experiments/reranking.md) |
 
 Each experiment changes one component and holds the rest fixed; experiments run in order and each adopts the previous winners.

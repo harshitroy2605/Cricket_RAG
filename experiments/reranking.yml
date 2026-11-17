@@ -1,8 +1,13 @@
-# Experiment 4 - re-ranking. Only the re-ranker changes.
-# Fixed: clause chunking, embedder and retriever below (set them to the winners of
-# experiments 2 and 3). The retriever returns 20 candidates; the re-ranker reorders
-# them and the top 10 are scored.
+# Experiment 4 - re-ranking. The re-ranker changes; chunker and embedder are fixed.
+# Fixed: clause chunking, arctic-embed-m (winner of experiment 2).
 #   uv run python scripts/run_experiment.py experiments/reranking.yml
+#
+# Two candidate sources (decision P4-7). Experiment 3 kept dense retrieval by the
+# pre-set rule (no fusion beat it significantly on MRR). But a re-ranker can only promote
+# what it is given: dense finds the answer in its top 10 for 68 of 70 questions, dense +
+# SPLADE (RRF) for 70 of 70. So every re-ranker is run on both candidate sets, and the
+# winning combination must beat "dense, no re-ranking" with p < 0.05.
+# The retriever returns 20 candidates; the re-ranker reorders them; the top 10 are scored.
 
 experiment: reranking-strategies
 component: reranker
@@ -13,16 +18,26 @@ relevance_threshold: 0.8
 
 base:
   chunker:    {name: clause, max_chars: 1500}
-  embedder:   {model: BAAI/bge-small-en-v1.5}   # <- embedding winner
-  retriever:  {name: dense}                     # <- retrieval winner
+  embedder:   {model: snowflake/snowflake-arctic-embed-m}   # winner of experiment 2
   candidates: 20
 
-baseline: none
+index_sparse: [bm25, splade]   # reuse the experiment-3 index (no re-embedding)
+
+baseline: none_dense
 variants:
-  none:            {reranker: {name: none}}
-  mmr_07:          {reranker: {name: mmr, lambda_mult: 0.7}}
-  mmr_05:          {reranker: {name: mmr, lambda_mult: 0.5}}
-  minilm_l6_ce:    {reranker: {name: cross_encoder, model: Xenova/ms-marco-MiniLM-L-6-v2}}      # 0.08 GB
-  minilm_l12_ce:   {reranker: {name: cross_encoder, model: Xenova/ms-marco-MiniLM-L-12-v2}}     # 0.12 GB
-  jina_turbo_ce:   {reranker: {name: cross_encoder, model: jinaai/jina-reranker-v1-turbo-en}}   # 0.15 GB
-  bge_reranker_ce: {reranker: {name: cross_encoder, model: BAAI/bge-reranker-base}}             # 1.0 GB
+  # candidates from dense retrieval (winner of experiment 3)
+  none_dense:            {retriever: {name: dense}, reranker: {name: none}}
+  mmr_07_dense:          {retriever: {name: dense}, reranker: {name: mmr, lambda_mult: 0.7}}
+  mmr_05_dense:          {retriever: {name: dense}, reranker: {name: mmr, lambda_mult: 0.5}}
+  minilm_l6_ce_dense:    {retriever: {name: dense}, reranker: {name: cross_encoder, model: Xenova/ms-marco-MiniLM-L-6-v2}}
+  minilm_l12_ce_dense:   {retriever: {name: dense}, reranker: {name: cross_encoder, model: Xenova/ms-marco-MiniLM-L-12-v2}}
+  jina_turbo_ce_dense:   {retriever: {name: dense}, reranker: {name: cross_encoder, model: jinaai/jina-reranker-v1-turbo-en}}
+  bge_reranker_ce_dense: {retriever: {name: dense}, reranker: {name: cross_encoder, model: BAAI/bge-reranker-base}}
+  # candidates from dense + SPLADE fused with RRF (best MRR in experiment 3, 70/70 in top 10)
+  none_hybrid:            {retriever: {name: hybrid, fusion: rrf, sparse_vector: splade}, reranker: {name: none}}
+  mmr_07_hybrid:          {retriever: {name: hybrid, fusion: rrf, sparse_vector: splade}, reranker: {name: mmr, lambda_mult: 0.7}}
+  mmr_05_hybrid:          {retriever: {name: hybrid, fusion: rrf, sparse_vector: splade}, reranker: {name: mmr, lambda_mult: 0.5}}
+  minilm_l6_ce_hybrid:    {retriever: {name: hybrid, fusion: rrf, sparse_vector: splade}, reranker: {name: cross_encoder, model: Xenova/ms-marco-MiniLM-L-6-v2}}
+  minilm_l12_ce_hybrid:   {retriever: {name: hybrid, fusion: rrf, sparse_vector: splade}, reranker: {name: cross_encoder, model: Xenova/ms-marco-MiniLM-L-12-v2}}
+  jina_turbo_ce_hybrid:   {retriever: {name: hybrid, fusion: rrf, sparse_vector: splade}, reranker: {name: cross_encoder, model: jinaai/jina-reranker-v1-turbo-en}}
+  bge_reranker_ce_hybrid: {retriever: {name: hybrid, fusion: rrf, sparse_vector: splade}, reranker: {name: cross_encoder, model: BAAI/bge-reranker-base}}

@@ -4094,6 +4094,7 @@ dev = [
 ]
 experiments = [
     { name = "mlflow" },
+    { name = "psutil" },
 ]
 pipeline = [
     { name = "dbt-duckdb" },
@@ -4119,7 +4120,10 @@ dev = [
     { name = "pytest", specifier = ">=8.0" },
     { name = "ruff", specifier = ">=0.5" },
 ]
-experiments = [{ name = "mlflow", specifier = ">=3.18.0" }]
+experiments = [
+    { name = "mlflow", specifier = ">=3.18.0" },
+    { name = "psutil", specifier = ">=7.2.2" },
+]
 pipeline = [{ name = "dbt-duckdb", specifier = ">=1.11.1" }]
 
 [[package]]

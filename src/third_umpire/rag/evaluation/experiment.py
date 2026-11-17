@@ -29,7 +29,11 @@ from third_umpire.rag.embedding import FastEmbedSparseEncoder, get_embedder
 from third_umpire.rag.evaluation.golden import GoldenQuestion
 from third_umpire.rag.evaluation.matching import is_relevant
 from third_umpire.rag.evaluation.metrics import hit_at_k, ndcg_at_k, percentile, reciprocal_rank
-from third_umpire.rag.evaluation.stats import mcnemar_exact, wilson_interval
+from third_umpire.rag.evaluation.stats import (
+    mcnemar_exact,
+    paired_permutation_test,
+    wilson_interval,
+)
 from third_umpire.rag.indexing import collection_name, ensure_index, format_filter
 from third_umpire.rag.reranking import RERANKERS, get_reranker
 from third_umpire.rag.retrieval import RETRIEVERS, get_retriever
@@ -59,6 +63,10 @@ class ExperimentConfig(BaseModel):
     base: dict
     baseline: str
     variants: dict[str, dict]
+    # Sparse vectors the index must hold. Leave unset to derive them from the variants;
+    # set it to reuse an index built by an earlier experiment (same chunker + embedder +
+    # sparse set = same collection, no re-embedding).
+    index_sparse: list[str] | None = None
 
     @model_validator(mode="after")
     def _check(self):
@@ -109,6 +117,12 @@ def sparse_needed(cfg: ExperimentConfig) -> dict[str, set[str]]:
         key = repr((p.chunker, p.embedder))
         cls = RETRIEVERS[p.retriever["name"]]
         need.setdefault(key, set()).update(cls.required_sparse(p.params("retriever")))
+    if cfg.index_sparse is not None:
+        declared = set(cfg.index_sparse)
+        for key, required in need.items():
+            if missing := required - declared:
+                raise ValueError(f"index_sparse lacks {sorted(missing)} needed by the variants")
+            need[key] = declared
     return need
 
 
@@ -247,20 +261,38 @@ def _summarise(res, cfg, f, chunk_s, stats, retrieve_ms, rerank_ms, context_char
         m |= {
             "chunk_tokens_median": statistics.median(tokens),
             "chunk_tokens_max": max(tokens),
+            "chunks_over_256_tokens": sum(t > 256 for t in tokens),
             "chunks_over_512_tokens": sum(t > 512 for t in tokens),
         }
     return m
 
 
 def compare_to_baseline(results: list[VariantResult], cfg: ExperimentConfig) -> None:
-    """Add paired McNemar statistics (on hit@k) against the baseline to every result."""
+    """Paired tests against the baseline on the same questions.
+
+    - mcnemar_p      : hit@k (is the answer in what the LLM receives?)
+    - mcnemar_p_hit1 : hit@1 (is the answer ranked first?)
+    - perm_p_mrr     : reciprocal rank, paired permutation test (ranking quality overall)
+    """
     base = next(r for r in results if r.variant == cfg.baseline)
     key = f"hit@{cfg.k}"
-    a = [bool(r[key]) for r in base.per_question]
     for r in results:
-        only_variant, only_base, p = mcnemar_exact([bool(x[key]) for x in r.per_question], a)
+        wins, losses, p = mcnemar_exact(
+            [bool(x[key]) for x in r.per_question], [bool(x[key]) for x in base.per_question]
+        )
+        w1, l1, p1 = mcnemar_exact(
+            [bool(x["hit@1"]) for x in r.per_question],
+            [bool(x["hit@1"]) for x in base.per_question],
+        )
+        p_rr = paired_permutation_test(
+            [x["rr"] for x in r.per_question], [x["rr"] for x in base.per_question]
+        )
         r.metrics |= {
-            "wins_vs_baseline": only_variant,
-            "losses_vs_baseline": only_base,
+            "wins_vs_baseline": wins,
+            "losses_vs_baseline": losses,
             "mcnemar_p": round(p, 4),
+            "hit1_wins_vs_baseline": w1,
+            "hit1_losses_vs_baseline": l1,
+            "mcnemar_p_hit1": round(p1, 4),
+            "perm_p_mrr": round(p_rr, 4),
         }

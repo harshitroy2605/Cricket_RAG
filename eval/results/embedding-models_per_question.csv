@@ -1,0 +1,561 @@
+variant,id,kind,format,question,first_relevant_rank,hit@1,hit@5,rr,ndcg@5,top1_doc
+potion_retrieval_32m,g001,general,t20i,How many players are there in each team?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,g002,general,odi,What is the maximum length of a cricket bat?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_odi_pc_2026_10
+potion_retrieval_32m,g003,general,test,How long is the pitch?,3,0.0,1.0,0.3333333333333333,0.5437713091520254,icc_men_test_pc_2026_10
+potion_retrieval_32m,g004,general,t20i,How tall are the stumps?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,g005,general,odi,What counts as a short run?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+potion_retrieval_32m,g006,general,test,When is a six awarded?,,0.0,0.0,0.0,0.0,icc_men_test_4day_pc_2026_10
+potion_retrieval_32m,g007,general,t20i,"If an overthrow goes to the boundary, how many runs are scored?",3,0.0,1.0,0.3333333333333333,0.5,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,g008,general,odi,Is the ball dead if it gets stuck in the batter's clothing or equipment?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+potion_retrieval_32m,g009,general,test,Where must the bowler's back foot land in the delivery stride?,3,0.0,1.0,0.3333333333333333,0.5706417189553201,icc_men_test_pc_2026_10
+potion_retrieval_32m,g010,general,t20i,Is it a no ball if the delivery bounces more than once before reaching the batter?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,g011,general,odi,Is underarm bowling allowed?,6,0.0,0.0,0.16666666666666666,0.0,icc_men_odi_pc_2026_10
+potion_retrieval_32m,g012,general,t20i,When should the umpire call a wide?,,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,g013,general,odi,Is a ball that goes over the batter's head a wide?,,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+potion_retrieval_32m,g014,general,test,What are byes?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+potion_retrieval_32m,g015,general,t20i,Where must the wicket-keeper stay while the ball is being delivered?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,g016,general,odi,When is a batter out of his ground?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+potion_retrieval_32m,g017,general,test,Is the batter bowled if the ball hits his bat and then the stumps?,,0.0,0.0,0.0,0.0,icc_men_test_pc_2026_10
+potion_retrieval_32m,g018,general,t20i,Is it a fair catch if the fielder's hand holding the ball is touching the ground?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,g019,general,odi,When is a batter out hit wicket?,,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+potion_retrieval_32m,g020,general,test,Can a batter be out LBW if the ball pitched outside leg stump?,6,0.0,0.0,0.16666666666666666,0.0,icc_men_test_pc_2026_10
+potion_retrieval_32m,g021,general,t20i,Can a batter be run out off a no ball?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,g022,general,odi,When is a batter out stumped?,,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+potion_retrieval_32m,g023,general,test,Are players allowed to change the condition of the ball?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+potion_retrieval_32m,g024,general,t20i,Is a full toss above waist height a no ball?,,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,g025,general,odi,What is the Spirit of Cricket?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+potion_retrieval_32m,g026,general,t20i,When can a player with unserved penalty time come in to bat?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,g027,general,t20i,Can a team replace a player who suffers a concussion during the match?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,g028,general,odi,How does the umpire signal that a player has asked for a review?,,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+potion_retrieval_32m,g029,general,test,Can an umpire change a decision after giving it?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+potion_retrieval_32m,g030,general,t20i,When is a fielder considered grounded beyond the boundary?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,g031,general,odi,Can a substitute fielder bowl?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+potion_retrieval_32m,g032,general,test,Which fielders are allowed to wear gloves?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+potion_retrieval_32m,g033,general,t20i,When is the wicket considered broken?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,g034,general,odi,Can the umpire give a batter out without an appeal?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+potion_retrieval_32m,g035,general,test,When is a batter out obstructing the field?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+potion_retrieval_32m,g036,general,t20i,Can the bowler run out the non-striker for leaving the crease early?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,g037,general,odi,What happens if a fielder fakes a throw to deceive the batters?,,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+potion_retrieval_32m,g038,general,test,Is practice allowed on the pitch?,,0.0,0.0,0.0,0.0,icc_men_test_pc_2026_10
+potion_retrieval_32m,g039,general,t20i,How many scorers are appointed?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,g040,general,odi,What is umpire's call in DRS?,,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+potion_retrieval_32m,f001,format_specific,t20i,How many overs can one bowler bowl in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,f002,format_specific,odi,How many overs can one bowler bowl in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+potion_retrieval_32m,f003,format_specific,t20i,How long is the break between innings in a T20I?,,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,f004,format_specific,odi,How long is the break between innings in an ODI?,,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+potion_retrieval_32m,f005,format_specific,test,How long is the lunch interval in a Test match?,5,0.0,1.0,0.2,0.23719771276929622,icc_men_test_pc_2026_10
+potion_retrieval_32m,f006,format_specific,test,How long is the tea interval in a Test match?,5,0.0,1.0,0.2,0.23719771276929622,icc_men_test_pc_2026_10
+potion_retrieval_32m,f007,format_specific,t20i,Is there a drinks break in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,f008,format_specific,odi,How many drinks breaks are allowed in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+potion_retrieval_32m,f009,format_specific,t20i,How many new balls are used per innings in a T20I?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,f010,format_specific,odi,How many new balls are used in an ODI innings?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+potion_retrieval_32m,f011,format_specific,odi,What happens to the two balls after over 34 in an ODI?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+potion_retrieval_32m,f012,format_specific,test,When is a lost or damaged ball replaced with a new ball in a Test?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+potion_retrieval_32m,f013,format_specific,t20i,What is the minimum over rate in a T20I?,3,0.0,1.0,0.3333333333333333,0.3065735963827292,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,f014,format_specific,odi,What is the minimum over rate in an ODI?,2,0.0,1.0,0.5,0.5654495432396527,icc_men_odi_pc_2026_10
+potion_retrieval_32m,f015,format_specific,test,How many overs must be bowled in a day of a five-day Test?,10,0.0,0.0,0.1,0.0,icc_men_test_4day_pc_2026_10
+potion_retrieval_32m,f016,format_specific,test,How many overs must be bowled in a day of a four-day Test?,6,0.0,0.0,0.16666666666666666,0.0,icc_men_test_4day_pc_2026_10
+potion_retrieval_32m,f017,format_specific,test,What first-innings lead is needed to enforce the follow-on in a five-day Test?,5,0.0,1.0,0.2,0.38685280723454163,icc_men_test_4day_pc_2026_10
+potion_retrieval_32m,f018,format_specific,test,What first-innings lead is needed to enforce the follow-on in a four-day Test?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_4day_pc_2026_10
+potion_retrieval_32m,f019,format_specific,test,How many unsuccessful reviews does each team get per innings in a Test?,,0.0,0.0,0.0,0.0,icc_men_test_4day_pc_2026_10
+potion_retrieval_32m,f020,format_specific,t20i,How many unsuccessful reviews does each team get per innings in a T20I?,,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,f021,format_specific,t20i,What is a free hit?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,f022,format_specific,t20i,How many overs is the powerplay in a T20I?,,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,f023,format_specific,t20i,How many overs does each team bat in a T20I?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,f024,format_specific,odi,How many overs does each team bat in an ODI?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+potion_retrieval_32m,f025,format_specific,test,When can a captain declare an innings closed in a Test?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+potion_retrieval_32m,f026,format_specific,t20i,How many balls does each team face in a Super Over?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,f027,format_specific,t20i,What happens if a T20I ends in a tie?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,f028,format_specific,odi,What is the minimum number of overs for a revised DLS target in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+potion_retrieval_32m,f029,format_specific,t20i,How many fielders are allowed on the leg side in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,f030,format_specific,t20i,How long does an incoming batter have to be ready in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+minilm_l6,g001,general,t20i,How many players are there in each team?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+minilm_l6,g002,general,odi,What is the maximum length of a cricket bat?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+minilm_l6,g003,general,test,How long is the pitch?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+minilm_l6,g004,general,t20i,How tall are the stumps?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+minilm_l6,g005,general,odi,What counts as a short run?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+minilm_l6,g006,general,test,When is a six awarded?,,0.0,0.0,0.0,0.0,icc_men_test_4day_pc_2026_10
+minilm_l6,g007,general,t20i,"If an overthrow goes to the boundary, how many runs are scored?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+minilm_l6,g008,general,odi,Is the ball dead if it gets stuck in the batter's clothing or equipment?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+minilm_l6,g009,general,test,Where must the bowler's back foot land in the delivery stride?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+minilm_l6,g010,general,t20i,Is it a no ball if the delivery bounces more than once before reaching the batter?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+minilm_l6,g011,general,odi,Is underarm bowling allowed?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+minilm_l6,g012,general,t20i,When should the umpire call a wide?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_t20i_pc_2026_10
+minilm_l6,g013,general,odi,Is a ball that goes over the batter's head a wide?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+minilm_l6,g014,general,test,What are byes?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+minilm_l6,g015,general,t20i,Where must the wicket-keeper stay while the ball is being delivered?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+minilm_l6,g016,general,odi,When is a batter out of his ground?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+minilm_l6,g017,general,test,Is the batter bowled if the ball hits his bat and then the stumps?,1,1.0,1.0,1.0,0.9197207891481876,icc_men_test_4day_pc_2026_10
+minilm_l6,g018,general,t20i,Is it a fair catch if the fielder's hand holding the ball is touching the ground?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+minilm_l6,g019,general,odi,When is a batter out hit wicket?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+minilm_l6,g020,general,test,Can a batter be out LBW if the ball pitched outside leg stump?,,0.0,0.0,0.0,0.0,icc_men_test_pc_2026_10
+minilm_l6,g021,general,t20i,Can a batter be run out off a no ball?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+minilm_l6,g022,general,odi,When is a batter out stumped?,10,0.0,0.0,0.1,0.0,icc_men_odi_pc_2026_10
+minilm_l6,g023,general,test,Are players allowed to change the condition of the ball?,6,0.0,0.0,0.16666666666666666,0.0,icc_men_test_pc_2026_10
+minilm_l6,g024,general,t20i,Is a full toss above waist height a no ball?,4,0.0,1.0,0.25,0.5012658353418871,icc_men_t20i_pc_2026_10
+minilm_l6,g025,general,odi,What is the Spirit of Cricket?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+minilm_l6,g026,general,t20i,When can a player with unserved penalty time come in to bat?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+minilm_l6,g027,general,t20i,Can a team replace a player who suffers a concussion during the match?,7,0.0,0.0,0.14285714285714285,0.0,icc_men_t20i_pc_2026_10
+minilm_l6,g028,general,odi,How does the umpire signal that a player has asked for a review?,7,0.0,0.0,0.14285714285714285,0.0,icc_men_odi_pc_2026_10
+minilm_l6,g029,general,test,Can an umpire change a decision after giving it?,2,0.0,1.0,0.5,0.6934264036172708,icc_men_test_pc_2026_10
+minilm_l6,g030,general,t20i,When is a fielder considered grounded beyond the boundary?,1,1.0,1.0,1.0,0.9197207891481876,icc_men_t20i_pc_2026_10
+minilm_l6,g031,general,odi,Can a substitute fielder bowl?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+minilm_l6,g032,general,test,Which fielders are allowed to wear gloves?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+minilm_l6,g033,general,t20i,When is the wicket considered broken?,2,0.0,1.0,0.5,0.38685280723454163,icc_men_t20i_pc_2026_10
+minilm_l6,g034,general,odi,Can the umpire give a batter out without an appeal?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+minilm_l6,g035,general,test,When is a batter out obstructing the field?,,0.0,0.0,0.0,0.0,icc_men_test_4day_pc_2026_10
+minilm_l6,g036,general,t20i,Can the bowler run out the non-striker for leaving the crease early?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+minilm_l6,g037,general,odi,What happens if a fielder fakes a throw to deceive the batters?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_odi_pc_2026_10
+minilm_l6,g038,general,test,Is practice allowed on the pitch?,3,0.0,1.0,0.3333333333333333,0.5706417189553201,icc_men_test_pc_2026_10
+minilm_l6,g039,general,t20i,How many scorers are appointed?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+minilm_l6,g040,general,odi,What is umpire's call in DRS?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+minilm_l6,f001,format_specific,t20i,How many overs can one bowler bowl in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+minilm_l6,f002,format_specific,odi,How many overs can one bowler bowl in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+minilm_l6,f003,format_specific,t20i,How long is the break between innings in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+minilm_l6,f004,format_specific,odi,How long is the break between innings in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+minilm_l6,f005,format_specific,test,How long is the lunch interval in a Test match?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+minilm_l6,f006,format_specific,test,How long is the tea interval in a Test match?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+minilm_l6,f007,format_specific,t20i,Is there a drinks break in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+minilm_l6,f008,format_specific,odi,How many drinks breaks are allowed in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+minilm_l6,f009,format_specific,t20i,How many new balls are used per innings in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+minilm_l6,f010,format_specific,odi,How many new balls are used in an ODI innings?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+minilm_l6,f011,format_specific,odi,What happens to the two balls after over 34 in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+minilm_l6,f012,format_specific,test,When is a lost or damaged ball replaced with a new ball in a Test?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+minilm_l6,f013,format_specific,t20i,What is the minimum over rate in a T20I?,2,0.0,1.0,0.5,0.2960819109658652,icc_men_t20i_pc_2026_10
+minilm_l6,f014,format_specific,odi,What is the minimum over rate in an ODI?,2,0.0,1.0,0.5,0.3973220069685352,icc_men_odi_pc_2026_10
+minilm_l6,f015,format_specific,test,How many overs must be bowled in a day of a five-day Test?,10,0.0,0.0,0.1,0.0,icc_men_test_4day_pc_2026_10
+minilm_l6,f016,format_specific,test,How many overs must be bowled in a day of a four-day Test?,,0.0,0.0,0.0,0.0,icc_men_test_4day_pc_2026_10
+minilm_l6,f017,format_specific,test,What first-innings lead is needed to enforce the follow-on in a five-day Test?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+minilm_l6,f018,format_specific,test,What first-innings lead is needed to enforce the follow-on in a four-day Test?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+minilm_l6,f019,format_specific,test,How many unsuccessful reviews does each team get per innings in a Test?,3,0.0,1.0,0.3333333333333333,0.5706417189553201,icc_men_test_pc_2026_10
+minilm_l6,f020,format_specific,t20i,How many unsuccessful reviews does each team get per innings in a T20I?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+minilm_l6,f021,format_specific,t20i,What is a free hit?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+minilm_l6,f022,format_specific,t20i,How many overs is the powerplay in a T20I?,,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+minilm_l6,f023,format_specific,t20i,How many overs does each team bat in a T20I?,6,0.0,0.0,0.16666666666666666,0.0,icc_men_t20i_pc_2026_10
+minilm_l6,f024,format_specific,odi,How many overs does each team bat in an ODI?,,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+minilm_l6,f025,format_specific,test,When can a captain declare an innings closed in a Test?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+minilm_l6,f026,format_specific,t20i,How many balls does each team face in a Super Over?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_t20i_pc_2026_10
+minilm_l6,f027,format_specific,t20i,What happens if a T20I ends in a tie?,3,0.0,1.0,0.3333333333333333,0.3065735963827292,icc_men_t20i_pc_2026_10
+minilm_l6,f028,format_specific,odi,What is the minimum number of overs for a revised DLS target in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+minilm_l6,f029,format_specific,t20i,How many fielders are allowed on the leg side in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+minilm_l6,f030,format_specific,t20i,How long does an incoming batter have to be ready in a T20I?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+bge_small,g001,general,t20i,How many players are there in each team?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_small,g002,general,odi,What is the maximum length of a cricket bat?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+bge_small,g003,general,test,How long is the pitch?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+bge_small,g004,general,t20i,How tall are the stumps?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+bge_small,g005,general,odi,What counts as a short run?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_small,g006,general,test,When is a six awarded?,,0.0,0.0,0.0,0.0,icc_men_test_pc_2026_10
+bge_small,g007,general,t20i,"If an overthrow goes to the boundary, how many runs are scored?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_small,g008,general,odi,Is the ball dead if it gets stuck in the batter's clothing or equipment?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+bge_small,g009,general,test,Where must the bowler's back foot land in the delivery stride?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+bge_small,g010,general,t20i,Is it a no ball if the delivery bounces more than once before reaching the batter?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_small,g011,general,odi,Is underarm bowling allowed?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+bge_small,g012,general,t20i,When should the umpire call a wide?,6,0.0,0.0,0.16666666666666666,0.0,icc_men_t20i_pc_2026_10
+bge_small,g013,general,odi,Is a ball that goes over the batter's head a wide?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_small,g014,general,test,What are byes?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+bge_small,g015,general,t20i,Where must the wicket-keeper stay while the ball is being delivered?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_small,g016,general,odi,When is a batter out of his ground?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_small,g017,general,test,Is the batter bowled if the ball hits his bat and then the stumps?,,0.0,0.0,0.0,0.0,icc_men_test_pc_2026_10
+bge_small,g018,general,t20i,Is it a fair catch if the fielder's hand holding the ball is touching the ground?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_small,g019,general,odi,When is a batter out hit wicket?,,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+bge_small,g020,general,test,Can a batter be out LBW if the ball pitched outside leg stump?,,0.0,0.0,0.0,0.0,icc_men_test_pc_2026_10
+bge_small,g021,general,t20i,Can a batter be run out off a no ball?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_t20i_pc_2026_10
+bge_small,g022,general,odi,When is a batter out stumped?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_odi_pc_2026_10
+bge_small,g023,general,test,Are players allowed to change the condition of the ball?,1,1.0,1.0,1.0,0.8503449055347546,icc_men_test_4day_pc_2026_10
+bge_small,g024,general,t20i,Is a full toss above waist height a no ball?,,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+bge_small,g025,general,odi,What is the Spirit of Cricket?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+bge_small,g026,general,t20i,When can a player with unserved penalty time come in to bat?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_small,g027,general,t20i,Can a team replace a player who suffers a concussion during the match?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_t20i_pc_2026_10
+bge_small,g028,general,odi,How does the umpire signal that a player has asked for a review?,9,0.0,0.0,0.1111111111111111,0.0,icc_men_odi_pc_2026_10
+bge_small,g029,general,test,Can an umpire change a decision after giving it?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+bge_small,g030,general,t20i,When is a fielder considered grounded beyond the boundary?,1,1.0,1.0,1.0,0.9197207891481876,icc_men_t20i_pc_2026_10
+bge_small,g031,general,odi,Can a substitute fielder bowl?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_small,g032,general,test,Which fielders are allowed to wear gloves?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+bge_small,g033,general,t20i,When is the wicket considered broken?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_small,g034,general,odi,Can the umpire give a batter out without an appeal?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_small,g035,general,test,When is a batter out obstructing the field?,5,0.0,1.0,0.2,0.23719771276929622,icc_men_test_4day_pc_2026_10
+bge_small,g036,general,t20i,Can the bowler run out the non-striker for leaving the crease early?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_small,g037,general,odi,What happens if a fielder fakes a throw to deceive the batters?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_small,g038,general,test,Is practice allowed on the pitch?,3,0.0,1.0,0.3333333333333333,0.5706417189553201,icc_men_test_4day_pc_2026_10
+bge_small,g039,general,t20i,How many scorers are appointed?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_small,g040,general,odi,What is umpire's call in DRS?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_small,f001,format_specific,t20i,How many overs can one bowler bowl in a T20I?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+bge_small,f002,format_specific,odi,How many overs can one bowler bowl in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_small,f003,format_specific,t20i,How long is the break between innings in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_small,f004,format_specific,odi,How long is the break between innings in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_small,f005,format_specific,test,How long is the lunch interval in a Test match?,1,1.0,1.0,1.0,0.8772153153380493,icc_men_test_4day_pc_2026_10
+bge_small,f006,format_specific,test,How long is the tea interval in a Test match?,3,0.0,1.0,0.3333333333333333,0.5706417189553201,icc_men_test_4day_pc_2026_10
+bge_small,f007,format_specific,t20i,Is there a drinks break in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_small,f008,format_specific,odi,How many drinks breaks are allowed in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_small,f009,format_specific,t20i,How many new balls are used per innings in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_small,f010,format_specific,odi,How many new balls are used in an ODI innings?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_small,f011,format_specific,odi,What happens to the two balls after over 34 in an ODI?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_odi_pc_2026_10
+bge_small,f012,format_specific,test,When is a lost or damaged ball replaced with a new ball in a Test?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+bge_small,f013,format_specific,t20i,What is the minimum over rate in a T20I?,1,1.0,1.0,1.0,0.46927872602275644,icc_men_t20i_pc_2026_10
+bge_small,f014,format_specific,odi,What is the minimum over rate in an ODI?,1,1.0,1.0,1.0,0.6508205185601091,icc_men_odi_pc_2026_10
+bge_small,f015,format_specific,test,How many overs must be bowled in a day of a five-day Test?,,0.0,0.0,0.0,0.0,icc_men_test_4day_pc_2026_10
+bge_small,f016,format_specific,test,How many overs must be bowled in a day of a four-day Test?,9,0.0,0.0,0.1111111111111111,0.0,icc_men_test_4day_pc_2026_10
+bge_small,f017,format_specific,test,What first-innings lead is needed to enforce the follow-on in a five-day Test?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_4day_pc_2026_10
+bge_small,f018,format_specific,test,What first-innings lead is needed to enforce the follow-on in a four-day Test?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+bge_small,f019,format_specific,test,How many unsuccessful reviews does each team get per innings in a Test?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+bge_small,f020,format_specific,t20i,How many unsuccessful reviews does each team get per innings in a T20I?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+bge_small,f021,format_specific,t20i,What is a free hit?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_small,f022,format_specific,t20i,How many overs is the powerplay in a T20I?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_t20i_pc_2026_10
+bge_small,f023,format_specific,t20i,How many overs does each team bat in a T20I?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_t20i_pc_2026_10
+bge_small,f024,format_specific,odi,How many overs does each team bat in an ODI?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+bge_small,f025,format_specific,test,When can a captain declare an innings closed in a Test?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+bge_small,f026,format_specific,t20i,How many balls does each team face in a Super Over?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_small,f027,format_specific,t20i,What happens if a T20I ends in a tie?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_small,f028,format_specific,odi,What is the minimum number of overs for a revised DLS target in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_small,f029,format_specific,t20i,How many fielders are allowed on the leg side in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_small,f030,format_specific,t20i,How long does an incoming batter have to be ready in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_base,g001,general,t20i,How many players are there in each team?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_base,g002,general,odi,What is the maximum length of a cricket bat?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_base,g003,general,test,How long is the pitch?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+bge_base,g004,general,t20i,How tall are the stumps?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_base,g005,general,odi,What counts as a short run?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_base,g006,general,test,When is a six awarded?,,0.0,0.0,0.0,0.0,icc_men_test_pc_2026_10
+bge_base,g007,general,t20i,"If an overthrow goes to the boundary, how many runs are scored?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_base,g008,general,odi,Is the ball dead if it gets stuck in the batter's clothing or equipment?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_base,g009,general,test,Where must the bowler's back foot land in the delivery stride?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+bge_base,g010,general,t20i,Is it a no ball if the delivery bounces more than once before reaching the batter?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_base,g011,general,odi,Is underarm bowling allowed?,5,0.0,1.0,0.2,0.38685280723454163,icc_men_odi_pc_2026_10
+bge_base,g012,general,t20i,When should the umpire call a wide?,6,0.0,0.0,0.16666666666666666,0.0,icc_men_t20i_pc_2026_10
+bge_base,g013,general,odi,Is a ball that goes over the batter's head a wide?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+bge_base,g014,general,test,What are byes?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+bge_base,g015,general,t20i,Where must the wicket-keeper stay while the ball is being delivered?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_base,g016,general,odi,When is a batter out of his ground?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_base,g017,general,test,Is the batter bowled if the ball hits his bat and then the stumps?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+bge_base,g018,general,t20i,Is it a fair catch if the fielder's hand holding the ball is touching the ground?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_base,g019,general,odi,When is a batter out hit wicket?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_base,g020,general,test,Can a batter be out LBW if the ball pitched outside leg stump?,3,0.0,1.0,0.3333333333333333,0.5706417189553201,icc_men_test_4day_pc_2026_10
+bge_base,g021,general,t20i,Can a batter be run out off a no ball?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_base,g022,general,odi,When is a batter out stumped?,2,0.0,1.0,0.5,0.38685280723454163,icc_men_odi_pc_2026_10
+bge_base,g023,general,test,Are players allowed to change the condition of the ball?,5,0.0,1.0,0.2,0.23719771276929622,icc_men_test_pc_2026_10
+bge_base,g024,general,t20i,Is a full toss above waist height a no ball?,,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+bge_base,g025,general,odi,What is the Spirit of Cricket?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+bge_base,g026,general,t20i,When can a player with unserved penalty time come in to bat?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_base,g027,general,t20i,Can a team replace a player who suffers a concussion during the match?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_t20i_pc_2026_10
+bge_base,g028,general,odi,How does the umpire signal that a player has asked for a review?,8,0.0,0.0,0.125,0.0,icc_men_odi_pc_2026_10
+bge_base,g029,general,test,Can an umpire change a decision after giving it?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+bge_base,g030,general,t20i,When is a fielder considered grounded beyond the boundary?,1,1.0,1.0,1.0,0.9197207891481876,icc_men_t20i_pc_2026_10
+bge_base,g031,general,odi,Can a substitute fielder bowl?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_base,g032,general,test,Which fielders are allowed to wear gloves?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+bge_base,g033,general,t20i,When is the wicket considered broken?,1,1.0,1.0,1.0,0.9197207891481876,icc_men_t20i_pc_2026_10
+bge_base,g034,general,odi,Can the umpire give a batter out without an appeal?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_base,g035,general,test,When is a batter out obstructing the field?,5,0.0,1.0,0.2,0.23719771276929622,icc_men_test_4day_pc_2026_10
+bge_base,g036,general,t20i,Can the bowler run out the non-striker for leaving the crease early?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_base,g037,general,odi,What happens if a fielder fakes a throw to deceive the batters?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+bge_base,g038,general,test,Is practice allowed on the pitch?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+bge_base,g039,general,t20i,How many scorers are appointed?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_base,g040,general,odi,What is umpire's call in DRS?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_base,f001,format_specific,t20i,How many overs can one bowler bowl in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_base,f002,format_specific,odi,How many overs can one bowler bowl in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_base,f003,format_specific,t20i,How long is the break between innings in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_base,f004,format_specific,odi,How long is the break between innings in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_base,f005,format_specific,test,How long is the lunch interval in a Test match?,5,0.0,1.0,0.2,0.23719771276929622,icc_men_test_pc_2026_10
+bge_base,f006,format_specific,test,How long is the tea interval in a Test match?,5,0.0,1.0,0.2,0.23719771276929622,icc_men_test_pc_2026_10
+bge_base,f007,format_specific,t20i,Is there a drinks break in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_base,f008,format_specific,odi,How many drinks breaks are allowed in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_base,f009,format_specific,t20i,How many new balls are used per innings in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_base,f010,format_specific,odi,How many new balls are used in an ODI innings?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_base,f011,format_specific,odi,What happens to the two balls after over 34 in an ODI?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+bge_base,f012,format_specific,test,When is a lost or damaged ball replaced with a new ball in a Test?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+bge_base,f013,format_specific,t20i,What is the minimum over rate in a T20I?,1,1.0,1.0,1.0,0.6508205185601091,icc_men_t20i_pc_2026_10
+bge_base,f014,format_specific,odi,What is the minimum over rate in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_base,f015,format_specific,test,How many overs must be bowled in a day of a five-day Test?,9,0.0,0.0,0.1111111111111111,0.0,icc_men_test_4day_pc_2026_10
+bge_base,f016,format_specific,test,How many overs must be bowled in a day of a four-day Test?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_test_4day_pc_2026_10
+bge_base,f017,format_specific,test,What first-innings lead is needed to enforce the follow-on in a five-day Test?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_4day_pc_2026_10
+bge_base,f018,format_specific,test,What first-innings lead is needed to enforce the follow-on in a four-day Test?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+bge_base,f019,format_specific,test,How many unsuccessful reviews does each team get per innings in a Test?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+bge_base,f020,format_specific,t20i,How many unsuccessful reviews does each team get per innings in a T20I?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+bge_base,f021,format_specific,t20i,What is a free hit?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_base,f022,format_specific,t20i,How many overs is the powerplay in a T20I?,,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+bge_base,f023,format_specific,t20i,How many overs does each team bat in a T20I?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+bge_base,f024,format_specific,odi,How many overs does each team bat in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_base,f025,format_specific,test,When can a captain declare an innings closed in a Test?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+bge_base,f026,format_specific,t20i,How many balls does each team face in a Super Over?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+bge_base,f027,format_specific,t20i,What happens if a T20I ends in a tie?,1,1.0,1.0,1.0,0.6131471927654584,icc_men_t20i_pc_2026_10
+bge_base,f028,format_specific,odi,What is the minimum number of overs for a revised DLS target in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_base,f029,format_specific,t20i,How many fielders are allowed on the leg side in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_base,f030,format_specific,t20i,How long does an incoming batter have to be ready in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+arctic_m,g001,general,t20i,How many players are there in each team?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+arctic_m,g002,general,odi,What is the maximum length of a cricket bat?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+arctic_m,g003,general,test,How long is the pitch?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+arctic_m,g004,general,t20i,How tall are the stumps?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+arctic_m,g005,general,odi,What counts as a short run?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+arctic_m,g006,general,test,When is a six awarded?,,0.0,0.0,0.0,0.0,icc_men_test_pc_2026_10
+arctic_m,g007,general,t20i,"If an overthrow goes to the boundary, how many runs are scored?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+arctic_m,g008,general,odi,Is the ball dead if it gets stuck in the batter's clothing or equipment?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+arctic_m,g009,general,test,Where must the bowler's back foot land in the delivery stride?,5,0.0,1.0,0.2,0.23719771276929622,icc_men_test_pc_2026_10
+arctic_m,g010,general,t20i,Is it a no ball if the delivery bounces more than once before reaching the batter?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+arctic_m,g011,general,odi,Is underarm bowling allowed?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+arctic_m,g012,general,t20i,When should the umpire call a wide?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_t20i_pc_2026_10
+arctic_m,g013,general,odi,Is a ball that goes over the batter's head a wide?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+arctic_m,g014,general,test,What are byes?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+arctic_m,g015,general,t20i,Where must the wicket-keeper stay while the ball is being delivered?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+arctic_m,g016,general,odi,When is a batter out of his ground?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+arctic_m,g017,general,test,Is the batter bowled if the ball hits his bat and then the stumps?,4,0.0,1.0,0.25,0.2640681225725909,icc_men_test_4day_pc_2026_10
+arctic_m,g018,general,t20i,Is it a fair catch if the fielder's hand holding the ball is touching the ground?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+arctic_m,g019,general,odi,When is a batter out hit wicket?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+arctic_m,g020,general,test,Can a batter be out LBW if the ball pitched outside leg stump?,6,0.0,0.0,0.16666666666666666,0.0,icc_men_test_pc_2026_10
+arctic_m,g021,general,t20i,Can a batter be run out off a no ball?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+arctic_m,g022,general,odi,When is a batter out stumped?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+arctic_m,g023,general,test,Are players allowed to change the condition of the ball?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+arctic_m,g024,general,t20i,Is a full toss above waist height a no ball?,6,0.0,0.0,0.16666666666666666,0.0,icc_men_t20i_pc_2026_10
+arctic_m,g025,general,odi,What is the Spirit of Cricket?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+arctic_m,g026,general,t20i,When can a player with unserved penalty time come in to bat?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+arctic_m,g027,general,t20i,Can a team replace a player who suffers a concussion during the match?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+arctic_m,g028,general,odi,How does the umpire signal that a player has asked for a review?,6,0.0,0.0,0.16666666666666666,0.0,icc_men_odi_pc_2026_10
+arctic_m,g029,general,test,Can an umpire change a decision after giving it?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+arctic_m,g030,general,t20i,When is a fielder considered grounded beyond the boundary?,1,1.0,1.0,1.0,0.9197207891481876,icc_men_t20i_pc_2026_10
+arctic_m,g031,general,odi,Can a substitute fielder bowl?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+arctic_m,g032,general,test,Which fielders are allowed to wear gloves?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+arctic_m,g033,general,t20i,When is the wicket considered broken?,1,1.0,1.0,1.0,0.8772153153380493,icc_men_t20i_pc_2026_10
+arctic_m,g034,general,odi,Can the umpire give a batter out without an appeal?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+arctic_m,g035,general,test,When is a batter out obstructing the field?,7,0.0,0.0,0.14285714285714285,0.0,icc_men_test_4day_pc_2026_10
+arctic_m,g036,general,t20i,Can the bowler run out the non-striker for leaving the crease early?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+arctic_m,g037,general,odi,What happens if a fielder fakes a throw to deceive the batters?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+arctic_m,g038,general,test,Is practice allowed on the pitch?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+arctic_m,g039,general,t20i,How many scorers are appointed?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+arctic_m,g040,general,odi,What is umpire's call in DRS?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+arctic_m,f001,format_specific,t20i,How many overs can one bowler bowl in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+arctic_m,f002,format_specific,odi,How many overs can one bowler bowl in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+arctic_m,f003,format_specific,t20i,How long is the break between innings in a T20I?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+arctic_m,f004,format_specific,odi,How long is the break between innings in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+arctic_m,f005,format_specific,test,How long is the lunch interval in a Test match?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+arctic_m,f006,format_specific,test,How long is the tea interval in a Test match?,1,1.0,1.0,1.0,0.8772153153380493,icc_men_test_pc_2026_10
+arctic_m,f007,format_specific,t20i,Is there a drinks break in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+arctic_m,f008,format_specific,odi,How many drinks breaks are allowed in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+arctic_m,f009,format_specific,t20i,How many new balls are used per innings in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+arctic_m,f010,format_specific,odi,How many new balls are used in an ODI innings?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+arctic_m,f011,format_specific,odi,What happens to the two balls after over 34 in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+arctic_m,f012,format_specific,test,When is a lost or damaged ball replaced with a new ball in a Test?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+arctic_m,f013,format_specific,t20i,What is the minimum over rate in a T20I?,1,1.0,1.0,1.0,0.5855700749881525,icc_men_t20i_pc_2026_10
+arctic_m,f014,format_specific,odi,What is the minimum over rate in an ODI?,1,1.0,1.0,1.0,0.5585075862632192,icc_men_odi_pc_2026_10
+arctic_m,f015,format_specific,test,How many overs must be bowled in a day of a five-day Test?,7,0.0,0.0,0.14285714285714285,0.0,icc_men_test_4day_pc_2026_10
+arctic_m,f016,format_specific,test,How many overs must be bowled in a day of a four-day Test?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+arctic_m,f017,format_specific,test,What first-innings lead is needed to enforce the follow-on in a five-day Test?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_4day_pc_2026_10
+arctic_m,f018,format_specific,test,What first-innings lead is needed to enforce the follow-on in a four-day Test?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+arctic_m,f019,format_specific,test,How many unsuccessful reviews does each team get per innings in a Test?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+arctic_m,f020,format_specific,t20i,How many unsuccessful reviews does each team get per innings in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+arctic_m,f021,format_specific,t20i,What is a free hit?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+arctic_m,f022,format_specific,t20i,How many overs is the powerplay in a T20I?,,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+arctic_m,f023,format_specific,t20i,How many overs does each team bat in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+arctic_m,f024,format_specific,odi,How many overs does each team bat in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+arctic_m,f025,format_specific,test,When can a captain declare an innings closed in a Test?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+arctic_m,f026,format_specific,t20i,How many balls does each team face in a Super Over?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_t20i_pc_2026_10
+arctic_m,f027,format_specific,t20i,What happens if a T20I ends in a tie?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+arctic_m,f028,format_specific,odi,What is the minimum number of overs for a revised DLS target in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+arctic_m,f029,format_specific,t20i,How many fielders are allowed on the leg side in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+arctic_m,f030,format_specific,t20i,How long does an incoming batter have to be ready in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+granite_small_r2,g001,general,t20i,How many players are there in each team?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+granite_small_r2,g002,general,odi,What is the maximum length of a cricket bat?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+granite_small_r2,g003,general,test,How long is the pitch?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+granite_small_r2,g004,general,t20i,How tall are the stumps?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+granite_small_r2,g005,general,odi,What counts as a short run?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+granite_small_r2,g006,general,test,When is a six awarded?,,0.0,0.0,0.0,0.0,icc_men_test_pc_2026_10
+granite_small_r2,g007,general,t20i,"If an overthrow goes to the boundary, how many runs are scored?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+granite_small_r2,g008,general,odi,Is the ball dead if it gets stuck in the batter's clothing or equipment?,5,0.0,1.0,0.2,0.38685280723454163,icc_men_odi_pc_2026_10
+granite_small_r2,g009,general,test,Where must the bowler's back foot land in the delivery stride?,6,0.0,0.0,0.16666666666666666,0.0,icc_men_test_pc_2026_10
+granite_small_r2,g010,general,t20i,Is it a no ball if the delivery bounces more than once before reaching the batter?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+granite_small_r2,g011,general,odi,Is underarm bowling allowed?,6,0.0,0.0,0.16666666666666666,0.0,icc_men_odi_pc_2026_10
+granite_small_r2,g012,general,t20i,When should the umpire call a wide?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+granite_small_r2,g013,general,odi,Is a ball that goes over the batter's head a wide?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+granite_small_r2,g014,general,test,What are byes?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+granite_small_r2,g015,general,t20i,Where must the wicket-keeper stay while the ball is being delivered?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+granite_small_r2,g016,general,odi,When is a batter out of his ground?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+granite_small_r2,g017,general,test,Is the batter bowled if the ball hits his bat and then the stumps?,9,0.0,0.0,0.1111111111111111,0.0,icc_men_test_pc_2026_10
+granite_small_r2,g018,general,t20i,Is it a fair catch if the fielder's hand holding the ball is touching the ground?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+granite_small_r2,g019,general,odi,When is a batter out hit wicket?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+granite_small_r2,g020,general,test,Can a batter be out LBW if the ball pitched outside leg stump?,6,0.0,0.0,0.16666666666666666,0.0,icc_men_test_pc_2026_10
+granite_small_r2,g021,general,t20i,Can a batter be run out off a no ball?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+granite_small_r2,g022,general,odi,When is a batter out stumped?,3,0.0,1.0,0.3333333333333333,0.3065735963827292,icc_men_odi_pc_2026_10
+granite_small_r2,g023,general,test,Are players allowed to change the condition of the ball?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+granite_small_r2,g024,general,t20i,Is a full toss above waist height a no ball?,,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+granite_small_r2,g025,general,odi,What is the Spirit of Cricket?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+granite_small_r2,g026,general,t20i,When can a player with unserved penalty time come in to bat?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+granite_small_r2,g027,general,t20i,Can a team replace a player who suffers a concussion during the match?,5,0.0,1.0,0.2,0.38685280723454163,icc_men_t20i_pc_2026_10
+granite_small_r2,g028,general,odi,How does the umpire signal that a player has asked for a review?,,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+granite_small_r2,g029,general,test,Can an umpire change a decision after giving it?,3,0.0,1.0,0.3333333333333333,0.5706417189553201,icc_men_test_pc_2026_10
+granite_small_r2,g030,general,t20i,When is a fielder considered grounded beyond the boundary?,1,1.0,1.0,1.0,0.9197207891481876,icc_men_t20i_pc_2026_10
+granite_small_r2,g031,general,odi,Can a substitute fielder bowl?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+granite_small_r2,g032,general,test,Which fielders are allowed to wear gloves?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+granite_small_r2,g033,general,t20i,When is the wicket considered broken?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+granite_small_r2,g034,general,odi,Can the umpire give a batter out without an appeal?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+granite_small_r2,g035,general,test,When is a batter out obstructing the field?,4,0.0,1.0,0.25,0.5012658353418871,icc_men_test_4day_pc_2026_10
+granite_small_r2,g036,general,t20i,Can the bowler run out the non-striker for leaving the crease early?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+granite_small_r2,g037,general,odi,What happens if a fielder fakes a throw to deceive the batters?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_odi_pc_2026_10
+granite_small_r2,g038,general,test,Is practice allowed on the pitch?,3,0.0,1.0,0.3333333333333333,0.5437713091520254,icc_men_test_pc_2026_10
+granite_small_r2,g039,general,t20i,How many scorers are appointed?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+granite_small_r2,g040,general,odi,What is umpire's call in DRS?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+granite_small_r2,f001,format_specific,t20i,How many overs can one bowler bowl in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+granite_small_r2,f002,format_specific,odi,How many overs can one bowler bowl in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+granite_small_r2,f003,format_specific,t20i,How long is the break between innings in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+granite_small_r2,f004,format_specific,odi,How long is the break between innings in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+granite_small_r2,f005,format_specific,test,How long is the lunch interval in a Test match?,3,0.0,1.0,0.3333333333333333,0.5706417189553201,icc_men_test_pc_2026_10
+granite_small_r2,f006,format_specific,test,How long is the tea interval in a Test match?,3,0.0,1.0,0.3333333333333333,0.5706417189553201,icc_men_test_pc_2026_10
+granite_small_r2,f007,format_specific,t20i,Is there a drinks break in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+granite_small_r2,f008,format_specific,odi,How many drinks breaks are allowed in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+granite_small_r2,f009,format_specific,t20i,How many new balls are used per innings in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+granite_small_r2,f010,format_specific,odi,How many new balls are used in an ODI innings?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+granite_small_r2,f011,format_specific,odi,What happens to the two balls after over 34 in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+granite_small_r2,f012,format_specific,test,When is a lost or damaged ball replaced with a new ball in a Test?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+granite_small_r2,f013,format_specific,t20i,What is the minimum over rate in a T20I?,1,1.0,1.0,1.0,0.6131471927654584,icc_men_t20i_pc_2026_10
+granite_small_r2,f014,format_specific,odi,What is the minimum over rate in an ODI?,1,1.0,1.0,1.0,0.6508205185601091,icc_men_odi_pc_2026_10
+granite_small_r2,f015,format_specific,test,How many overs must be bowled in a day of a five-day Test?,,0.0,0.0,0.0,0.0,icc_men_test_4day_pc_2026_10
+granite_small_r2,f016,format_specific,test,How many overs must be bowled in a day of a four-day Test?,,0.0,0.0,0.0,0.0,icc_men_test_4day_pc_2026_10
+granite_small_r2,f017,format_specific,test,What first-innings lead is needed to enforce the follow-on in a five-day Test?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_test_4day_pc_2026_10
+granite_small_r2,f018,format_specific,test,What first-innings lead is needed to enforce the follow-on in a four-day Test?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+granite_small_r2,f019,format_specific,test,How many unsuccessful reviews does each team get per innings in a Test?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+granite_small_r2,f020,format_specific,t20i,How many unsuccessful reviews does each team get per innings in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+granite_small_r2,f021,format_specific,t20i,What is a free hit?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+granite_small_r2,f022,format_specific,t20i,How many overs is the powerplay in a T20I?,,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+granite_small_r2,f023,format_specific,t20i,How many overs does each team bat in a T20I?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_t20i_pc_2026_10
+granite_small_r2,f024,format_specific,odi,How many overs does each team bat in an ODI?,5,0.0,1.0,0.2,0.38685280723454163,icc_men_odi_pc_2026_10
+granite_small_r2,f025,format_specific,test,When can a captain declare an innings closed in a Test?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+granite_small_r2,f026,format_specific,t20i,How many balls does each team face in a Super Over?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+granite_small_r2,f027,format_specific,t20i,What happens if a T20I ends in a tie?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+granite_small_r2,f028,format_specific,odi,What is the minimum number of overs for a revised DLS target in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+granite_small_r2,f029,format_specific,t20i,How many fielders are allowed on the leg side in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+granite_small_r2,f030,format_specific,t20i,How long does an incoming batter have to be ready in a T20I?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_t20i_pc_2026_10
+nomic_v15,g001,general,t20i,How many players are there in each team?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15,g002,general,odi,What is the maximum length of a cricket bat?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+nomic_v15,g003,general,test,How long is the pitch?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+nomic_v15,g004,general,t20i,How tall are the stumps?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15,g005,general,odi,What counts as a short run?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+nomic_v15,g006,general,test,When is a six awarded?,,0.0,0.0,0.0,0.0,icc_men_test_4day_pc_2026_10
+nomic_v15,g007,general,t20i,"If an overthrow goes to the boundary, how many runs are scored?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15,g008,general,odi,Is the ball dead if it gets stuck in the batter's clothing or equipment?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+nomic_v15,g009,general,test,Where must the bowler's back foot land in the delivery stride?,3,0.0,1.0,0.3333333333333333,0.5706417189553201,icc_men_test_pc_2026_10
+nomic_v15,g010,general,t20i,Is it a no ball if the delivery bounces more than once before reaching the batter?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15,g011,general,odi,Is underarm bowling allowed?,5,0.0,1.0,0.2,0.38685280723454163,icc_men_odi_pc_2026_10
+nomic_v15,g012,general,t20i,When should the umpire call a wide?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+nomic_v15,g013,general,odi,Is a ball that goes over the batter's head a wide?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+nomic_v15,g014,general,test,What are byes?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+nomic_v15,g015,general,t20i,Where must the wicket-keeper stay while the ball is being delivered?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15,g016,general,odi,When is a batter out of his ground?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+nomic_v15,g017,general,test,Is the batter bowled if the ball hits his bat and then the stumps?,5,0.0,1.0,0.2,0.23719771276929622,icc_men_test_pc_2026_10
+nomic_v15,g018,general,t20i,Is it a fair catch if the fielder's hand holding the ball is touching the ground?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15,g019,general,odi,When is a batter out hit wicket?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+nomic_v15,g020,general,test,Can a batter be out LBW if the ball pitched outside leg stump?,2,0.0,1.0,0.5,0.6934264036172708,icc_men_test_4day_pc_2026_10
+nomic_v15,g021,general,t20i,Can a batter be run out off a no ball?,8,0.0,0.0,0.125,0.0,icc_men_t20i_pc_2026_10
+nomic_v15,g022,general,odi,When is a batter out stumped?,3,0.0,1.0,0.3333333333333333,0.5706417189553201,icc_men_odi_pc_2026_10
+nomic_v15,g023,general,test,Are players allowed to change the condition of the ball?,3,0.0,1.0,0.3333333333333333,0.3065735963827292,icc_men_test_pc_2026_10
+nomic_v15,g024,general,t20i,Is a full toss above waist height a no ball?,6,0.0,0.0,0.16666666666666666,0.0,icc_men_t20i_pc_2026_10
+nomic_v15,g025,general,odi,What is the Spirit of Cricket?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+nomic_v15,g026,general,t20i,When can a player with unserved penalty time come in to bat?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15,g027,general,t20i,Can a team replace a player who suffers a concussion during the match?,7,0.0,0.0,0.14285714285714285,0.0,icc_men_t20i_pc_2026_10
+nomic_v15,g028,general,odi,How does the umpire signal that a player has asked for a review?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+nomic_v15,g029,general,test,Can an umpire change a decision after giving it?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+nomic_v15,g030,general,t20i,When is a fielder considered grounded beyond the boundary?,1,1.0,1.0,1.0,0.9197207891481876,icc_men_t20i_pc_2026_10
+nomic_v15,g031,general,odi,Can a substitute fielder bowl?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+nomic_v15,g032,general,test,Which fielders are allowed to wear gloves?,3,0.0,1.0,0.3333333333333333,0.5706417189553201,icc_men_test_pc_2026_10
+nomic_v15,g033,general,t20i,When is the wicket considered broken?,1,1.0,1.0,1.0,0.8503449055347546,icc_men_t20i_pc_2026_10
+nomic_v15,g034,general,odi,Can the umpire give a batter out without an appeal?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+nomic_v15,g035,general,test,When is a batter out obstructing the field?,4,0.0,1.0,0.25,0.5012658353418871,icc_men_test_pc_2026_10
+nomic_v15,g036,general,t20i,Can the bowler run out the non-striker for leaving the crease early?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15,g037,general,odi,What happens if a fielder fakes a throw to deceive the batters?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+nomic_v15,g038,general,test,Is practice allowed on the pitch?,3,0.0,1.0,0.3333333333333333,0.3065735963827292,icc_men_test_pc_2026_10
+nomic_v15,g039,general,t20i,How many scorers are appointed?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15,g040,general,odi,What is umpire's call in DRS?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+nomic_v15,f001,format_specific,t20i,How many overs can one bowler bowl in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15,f002,format_specific,odi,How many overs can one bowler bowl in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+nomic_v15,f003,format_specific,t20i,How long is the break between innings in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15,f004,format_specific,odi,How long is the break between innings in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+nomic_v15,f005,format_specific,test,How long is the lunch interval in a Test match?,1,1.0,1.0,1.0,0.9197207891481876,icc_men_test_pc_2026_10
+nomic_v15,f006,format_specific,test,How long is the tea interval in a Test match?,2,0.0,1.0,0.5,0.6509209298071326,icc_men_test_pc_2026_10
+nomic_v15,f007,format_specific,t20i,Is there a drinks break in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15,f008,format_specific,odi,How many drinks breaks are allowed in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+nomic_v15,f009,format_specific,t20i,How many new balls are used per innings in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15,f010,format_specific,odi,How many new balls are used in an ODI innings?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+nomic_v15,f011,format_specific,odi,What happens to the two balls after over 34 in an ODI?,,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+nomic_v15,f012,format_specific,test,When is a lost or damaged ball replaced with a new ball in a Test?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+nomic_v15,f013,format_specific,t20i,What is the minimum over rate in a T20I?,1,1.0,1.0,1.0,0.5413996682199069,icc_men_t20i_pc_2026_10
+nomic_v15,f014,format_specific,odi,What is the minimum over rate in an ODI?,1,1.0,1.0,1.0,0.3903800499921017,icc_men_odi_pc_2026_10
+nomic_v15,f015,format_specific,test,How many overs must be bowled in a day of a five-day Test?,,0.0,0.0,0.0,0.0,icc_men_test_4day_pc_2026_10
+nomic_v15,f016,format_specific,test,How many overs must be bowled in a day of a four-day Test?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_4day_pc_2026_10
+nomic_v15,f017,format_specific,test,What first-innings lead is needed to enforce the follow-on in a five-day Test?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_4day_pc_2026_10
+nomic_v15,f018,format_specific,test,What first-innings lead is needed to enforce the follow-on in a four-day Test?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+nomic_v15,f019,format_specific,test,How many unsuccessful reviews does each team get per innings in a Test?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+nomic_v15,f020,format_specific,t20i,How many unsuccessful reviews does each team get per innings in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15,f021,format_specific,t20i,What is a free hit?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15,f022,format_specific,t20i,How many overs is the powerplay in a T20I?,,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+nomic_v15,f023,format_specific,t20i,How many overs does each team bat in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15,f024,format_specific,odi,How many overs does each team bat in an ODI?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+nomic_v15,f025,format_specific,test,When can a captain declare an innings closed in a Test?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+nomic_v15,f026,format_specific,t20i,How many balls does each team face in a Super Over?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15,f027,format_specific,t20i,What happens if a T20I ends in a tie?,1,1.0,1.0,1.0,0.8772153153380493,icc_men_t20i_pc_2026_10
+nomic_v15,f028,format_specific,odi,What is the minimum number of overs for a revised DLS target in an ODI?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+nomic_v15,f029,format_specific,t20i,How many fielders are allowed on the leg side in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15,f030,format_specific,t20i,How long does an incoming batter have to be ready in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,g001,general,t20i,How many players are there in each team?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,g002,general,odi,What is the maximum length of a cricket bat?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+nomic_v15_no_prefix,g003,general,test,How long is the pitch?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+nomic_v15_no_prefix,g004,general,t20i,How tall are the stumps?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,g005,general,odi,What counts as a short run?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+nomic_v15_no_prefix,g006,general,test,When is a six awarded?,,0.0,0.0,0.0,0.0,icc_men_test_4day_pc_2026_10
+nomic_v15_no_prefix,g007,general,t20i,"If an overthrow goes to the boundary, how many runs are scored?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,g008,general,odi,Is the ball dead if it gets stuck in the batter's clothing or equipment?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+nomic_v15_no_prefix,g009,general,test,Where must the bowler's back foot land in the delivery stride?,5,0.0,1.0,0.2,0.23719771276929622,icc_men_test_4day_pc_2026_10
+nomic_v15_no_prefix,g010,general,t20i,Is it a no ball if the delivery bounces more than once before reaching the batter?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,g011,general,odi,Is underarm bowling allowed?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+nomic_v15_no_prefix,g012,general,t20i,When should the umpire call a wide?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,g013,general,odi,Is a ball that goes over the batter's head a wide?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+nomic_v15_no_prefix,g014,general,test,What are byes?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+nomic_v15_no_prefix,g015,general,t20i,Where must the wicket-keeper stay while the ball is being delivered?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,g016,general,odi,When is a batter out of his ground?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+nomic_v15_no_prefix,g017,general,test,Is the batter bowled if the ball hits his bat and then the stumps?,2,0.0,1.0,0.5,0.6240505200038379,icc_men_test_4day_pc_2026_10
+nomic_v15_no_prefix,g018,general,t20i,Is it a fair catch if the fielder's hand holding the ball is touching the ground?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,g019,general,odi,When is a batter out hit wicket?,7,0.0,0.0,0.14285714285714285,0.0,icc_men_odi_pc_2026_10
+nomic_v15_no_prefix,g020,general,test,Can a batter be out LBW if the ball pitched outside leg stump?,5,0.0,1.0,0.2,0.23719771276929622,icc_men_test_4day_pc_2026_10
+nomic_v15_no_prefix,g021,general,t20i,Can a batter be run out off a no ball?,6,0.0,0.0,0.16666666666666666,0.0,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,g022,general,odi,When is a batter out stumped?,5,0.0,1.0,0.2,0.23719771276929622,icc_men_odi_pc_2026_10
+nomic_v15_no_prefix,g023,general,test,Are players allowed to change the condition of the ball?,3,0.0,1.0,0.3333333333333333,0.3065735963827292,icc_men_test_pc_2026_10
+nomic_v15_no_prefix,g024,general,t20i,Is a full toss above waist height a no ball?,10,0.0,0.0,0.1,0.0,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,g025,general,odi,What is the Spirit of Cricket?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+nomic_v15_no_prefix,g026,general,t20i,When can a player with unserved penalty time come in to bat?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,g027,general,t20i,Can a team replace a player who suffers a concussion during the match?,5,0.0,1.0,0.2,0.38685280723454163,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,g028,general,odi,How does the umpire signal that a player has asked for a review?,7,0.0,0.0,0.14285714285714285,0.0,icc_men_odi_pc_2026_10
+nomic_v15_no_prefix,g029,general,test,Can an umpire change a decision after giving it?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+nomic_v15_no_prefix,g030,general,t20i,When is a fielder considered grounded beyond the boundary?,1,1.0,1.0,1.0,0.9197207891481876,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,g031,general,odi,Can a substitute fielder bowl?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+nomic_v15_no_prefix,g032,general,test,Which fielders are allowed to wear gloves?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+nomic_v15_no_prefix,g033,general,t20i,When is the wicket considered broken?,1,1.0,1.0,1.0,0.6131471927654584,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,g034,general,odi,Can the umpire give a batter out without an appeal?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+nomic_v15_no_prefix,g035,general,test,When is a batter out obstructing the field?,1,1.0,1.0,1.0,0.9197207891481876,icc_men_test_pc_2026_10
+nomic_v15_no_prefix,g036,general,t20i,Can the bowler run out the non-striker for leaving the crease early?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,g037,general,odi,What happens if a fielder fakes a throw to deceive the batters?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+nomic_v15_no_prefix,g038,general,test,Is practice allowed on the pitch?,3,0.0,1.0,0.3333333333333333,0.3065735963827292,icc_men_test_pc_2026_10
+nomic_v15_no_prefix,g039,general,t20i,How many scorers are appointed?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,g040,general,odi,What is umpire's call in DRS?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+nomic_v15_no_prefix,f001,format_specific,t20i,How many overs can one bowler bowl in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,f002,format_specific,odi,How many overs can one bowler bowl in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+nomic_v15_no_prefix,f003,format_specific,t20i,How long is the break between innings in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,f004,format_specific,odi,How long is the break between innings in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+nomic_v15_no_prefix,f005,format_specific,test,How long is the lunch interval in a Test match?,2,0.0,1.0,0.5,0.6509209298071326,icc_men_test_pc_2026_10
+nomic_v15_no_prefix,f006,format_specific,test,How long is the tea interval in a Test match?,2,0.0,1.0,0.5,0.6509209298071326,icc_men_test_pc_2026_10
+nomic_v15_no_prefix,f007,format_specific,t20i,Is there a drinks break in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,f008,format_specific,odi,How many drinks breaks are allowed in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+nomic_v15_no_prefix,f009,format_specific,t20i,How many new balls are used per innings in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,f010,format_specific,odi,How many new balls are used in an ODI innings?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+nomic_v15_no_prefix,f011,format_specific,odi,What happens to the two balls after over 34 in an ODI?,8,0.0,0.0,0.125,0.0,icc_men_odi_pc_2026_10
+nomic_v15_no_prefix,f012,format_specific,test,When is a lost or damaged ball replaced with a new ball in a Test?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+nomic_v15_no_prefix,f013,format_specific,t20i,What is the minimum over rate in a T20I?,1,1.0,1.0,1.0,0.46927872602275644,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,f014,format_specific,odi,What is the minimum over rate in an ODI?,1,1.0,1.0,1.0,0.46927872602275644,icc_men_odi_pc_2026_10
+nomic_v15_no_prefix,f015,format_specific,test,How many overs must be bowled in a day of a five-day Test?,10,0.0,0.0,0.1,0.0,icc_men_test_4day_pc_2026_10
+nomic_v15_no_prefix,f016,format_specific,test,How many overs must be bowled in a day of a four-day Test?,5,0.0,1.0,0.2,0.38685280723454163,icc_men_test_4day_pc_2026_10
+nomic_v15_no_prefix,f017,format_specific,test,What first-innings lead is needed to enforce the follow-on in a five-day Test?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_4day_pc_2026_10
+nomic_v15_no_prefix,f018,format_specific,test,What first-innings lead is needed to enforce the follow-on in a four-day Test?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+nomic_v15_no_prefix,f019,format_specific,test,How many unsuccessful reviews does each team get per innings in a Test?,5,0.0,1.0,0.2,0.23719771276929622,icc_men_test_4day_pc_2026_10
+nomic_v15_no_prefix,f020,format_specific,t20i,How many unsuccessful reviews does each team get per innings in a T20I?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,f021,format_specific,t20i,What is a free hit?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,f022,format_specific,t20i,How many overs is the powerplay in a T20I?,,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,f023,format_specific,t20i,How many overs does each team bat in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,f024,format_specific,odi,How many overs does each team bat in an ODI?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+nomic_v15_no_prefix,f025,format_specific,test,When can a captain declare an innings closed in a Test?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+nomic_v15_no_prefix,f026,format_specific,t20i,How many balls does each team face in a Super Over?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,f027,format_specific,t20i,What happens if a T20I ends in a tie?,1,1.0,1.0,1.0,0.6131471927654584,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,f028,format_specific,odi,What is the minimum number of overs for a revised DLS target in an ODI?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+nomic_v15_no_prefix,f029,format_specific,t20i,How many fielders are allowed on the leg side in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,f030,format_specific,t20i,How long does an incoming batter have to be ready in a T20I?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10

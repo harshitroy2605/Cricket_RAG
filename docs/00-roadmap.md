@@ -51,7 +51,7 @@ Historical Q&A over ball-by-ball data · rule book (MCC Laws + format playing co
 | D11 | 2026-11-08 | Fine-tune the embedding model (and optionally the re-ranker) on cricket-rules Q&A pairs; compare with the base model | Demonstrates model adaptation, not just API use |
 | D13 | 2026-11-14 | Every RAG component type (chunking, retrieval, re-ranking, ...) gets several implementations behind one interface, compared in a tracked experiment | Shows understanding and use of each technique; recruiter-readable repo structure |
 | D14 | 2026-11-14 | MLflow for experiment tracking | Industry-standard; appears in ML/MLOps job descriptions |
-| D15 | 2026-11-16 | Component experiments run in sequence (chunker → embedder → retriever → re-ranker), each fixing the previous winners; a winner needs McNemar p < 0.05 or else the cheaper option wins | Affordable greedy search with attributable results and honest statistics |
+| D15 | 2026-11-16 | Component experiments run in sequence (chunker → embedder → retriever → re-ranker), each fixing the previous winners; a winner needs p < 0.05 in a paired test on MRR (permutation test), or else the cheaper option wins | Affordable greedy search with attributable results and honest statistics |
 | D12 | 2026-11-08 | dbt Core 1.12 rather than dbt v2 | v2 is new (Sept 2026) with DuckDB feature gaps; v1 is what most teams run |
 
 ## Budget-tier reference (for client proposals)
