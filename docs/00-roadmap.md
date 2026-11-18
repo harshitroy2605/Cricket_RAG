@@ -30,7 +30,7 @@ Historical Q&A over ball-by-ball data · rule book (MCC Laws + format playing co
 | 1. Data acquisition and exploration | Day 1 | ✅ Complete | `phase-01-data.md` |
 | 2. Data pipeline: dbt medallion on DuckDB | Day 2 | ✅ Complete | `phase-02-stats-engine.md` |
 | 3. Rules corpus + chunking experiment (6 strategies, MLflow) | Day 3 | ✅ Complete (winner: clause) | `phase-03-rules-corpus.md` |
-| 4. Retrieval experiments: embedding models, dense/sparse/hybrid, re-rankers (each a component family + experiment) | Day 4 | 🟡 Built; awaiting user runs | `phase-04-retrieval.md` |
+| 4. Retrieval experiments: embedding models, dense/sparse/hybrid, re-rankers (each a component family + experiment) | Day 4 | ✅ Complete (clause → arctic-embed-m → dense, no re-ranker) | `phase-04-retrieval.md` |
 | 5. LangGraph agent: text-to-SQL, rules, claim tester, guardrails, Langfuse | Day 5 | ⚪ Pending | — |
 | 6. FastAPI + docker-compose + end-to-end eval | Day 6 | ⚪ Pending | — |
 | 7. CI/CD + Azure Container Apps deploy | Day 7 | ⚪ Pending | — |
@@ -70,6 +70,7 @@ Historical Q&A over ball-by-ball data · rule book (MCC Laws + format playing co
 ## Changelog
 | Date | Change |
 |---|---|
+| 2026-11-18 | Phase 4 complete: embedding winner arctic-embed-m; retrieval winner dense; no re-ranker (none significant; cross-encoders 1.1–7.2 s on CPU). |
 | 2026-11-16 | Phase 3 complete (clause wins). Phase 4 built: generic experiment engine, embedding/retrieval/re-ranking components (D15). |
 | 2026-11-14 | Phase 3 rebuilt as a six-strategy chunking experiment with MLflow (D13, D14). |
 | 2026-11-09 | Phase 2 complete on full data (58/58 tests, sanity check vs real records). |
