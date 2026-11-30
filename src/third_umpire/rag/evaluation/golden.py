@@ -28,3 +28,12 @@ class GoldenQuestion(BaseModel):
 def load_golden(path: Path) -> list[GoldenQuestion]:
     with open(path, encoding="utf-8") as f:
         return [GoldenQuestion.model_validate(json.loads(line)) for line in f if line.strip()]
+
+
+def load_golden_sets(paths: list[Path]) -> list[GoldenQuestion]:
+    """Several question files evaluated together; ids must be unique across them."""
+    questions = [q for p in paths for q in load_golden(p)]
+    ids = [q.id for q in questions]
+    if dupes := sorted({i for i in ids if ids.count(i) > 1}):
+        raise ValueError(f"duplicate question ids across files: {dupes[:10]}")
+    return questions

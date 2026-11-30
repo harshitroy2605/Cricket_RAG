@@ -1,0 +1,801 @@
+variant,id,kind,format,question,first_relevant_rank,hit@1,hit@5,rr,ndcg@5,top1_doc
+potion_retrieval_32m,gemini-x001,format_specific,t20i,How many backup fielders can each captain list on the team sheet before the coin toss in a T20I?,9,0.0,0.0,0.1111111111111111,0.0,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,gemini-x002,format_specific,test,"In a Test match, what is the deadline for lodging a formal request to bring in a concussion substitute after a head blow?",3,0.0,1.0,0.3333333333333333,0.5706417189553201,icc_men_test_pc_2026_10
+potion_retrieval_32m,gemini-x003,general,odi,"If a concussed player had already received an official caution or penalty minutes, does the substitute take those on in an ODI?",9,0.0,0.0,0.1111111111111111,0.0,icc_men_odi_pc_2026_10
+potion_retrieval_32m,gemini-x004,general,t20i,Can a team appeal if the Match Referee turns down their concussion sub application in a T20I?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,gemini-x005,format_specific,test,"In a Test match, how early before the scheduled start on day one must the officials arrive at the stadium?",1,1.0,1.0,1.0,0.6131471927654584,icc_men_test_4day_pc_2026_10
+potion_retrieval_32m,gemini-x006,general,odi,Are teams allowed to veto the appointment of an on-field official assigned to their ODI?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+potion_retrieval_32m,gemini-x007,general,t20i,Does a wet outfield or damp ball automatically mean conditions are unsafe or unfit to continue a T20I?,,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,gemini-x008,general,odi,"If a stadium roof casts a dark shadow across the strip during an ODI, should the officials halt play?",10,0.0,0.0,0.1,0.0,icc_men_odi_pc_2026_10
+potion_retrieval_32m,gemini-x009,general,test,Who has the final say on whether to restart or call off a Test match after a crowd invasion or security threat?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+potion_retrieval_32m,gemini-x010,general,t20i,"If the square-leg umpire wants to stand on the off side instead of the leg side in a T20I, who needs to be told?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,gemini-x011,format_specific,odi,How does an umpire signal a Free Hit to the scorers in an ODI?,,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+potion_retrieval_32m,gemini-x012,general,test,What is the permitted weight range for a brand-new cricket ball in Test matches?,,0.0,0.0,0.0,0.0,icc_men_test_pc_2026_10
+potion_retrieval_32m,gemini-x013,format_specific,odi,"How many new balls are used per innings in a standard 50-over ODI, and when is one of them discarded?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+potion_retrieval_32m,gemini-x014,format_specific,test,After how many overs can the bowling captain ask for a second new ball in a Test match?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+potion_retrieval_32m,gemini-x015,format_specific,test,"In a Test match, if the ball is lost after 115 overs have been bowled with it, what kind of ball replaces it?",3,0.0,1.0,0.3333333333333333,0.5706417189553201,icc_men_test_pc_2026_10
+potion_retrieval_32m,gemini-x016,general,t20i,What is the maximum allowed length of a cricket bat from top to bottom in T20Is?,5,0.0,1.0,0.2,0.38685280723454163,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,gemini-x017,general,odi,How thick can a protective toe guard be on a batter's willow in an ODI?,,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+potion_retrieval_32m,gemini-x018,general,test,What are the exact dimensions of the pitch rectangle in a Test match?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+potion_retrieval_32m,gemini-x019,general,t20i,"During an interval in a T20I, who is permitted to actually walk onto the playing surface of the strip?",,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,gemini-x020,format_specific,test,"If a Test pitch becomes too dangerous to continue and cannot be fixed, how is the match recorded?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+potion_retrieval_32m,gemini-x021,general,odi,Are ground staff allowed to use PVA glue when preparing a pitch for an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+potion_retrieval_32m,gemini-x022,general,t20i,How far in front of the bowling crease is the popping crease marked in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,gemini-x023,general,test,What is the required width of a set of three stumps in a Test match?,4,0.0,1.0,0.25,0.2640681225725909,icc_men_test_4day_pc_2026_10
+potion_retrieval_32m,gemini-x024,general,odi,"If strong wind keeps blowing the bails off in an ODI, can the umpires play without them at only one end?",,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+potion_retrieval_32m,gemini-x025,format_specific,t20i,For how many minutes can the batting captain ask to have the pitch rolled before the second innings of a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,gemini-x026,general,test,Can the ground staff sprinkle water on the match pitch during an interval in a Test match?,3,0.0,1.0,0.3333333333333333,0.5706417189553201,icc_men_test_pc_2026_10
+potion_retrieval_32m,gemini-x027,general,odi,How long before the scheduled start of play must sun covers or hessian be taken off the pitch in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+potion_retrieval_32m,gemini-x028,format_specific,test,What is the standard length of the lunch break in a Test match?,,0.0,0.0,0.0,0.0,icc_men_test_pc_2026_10
+potion_retrieval_32m,gemini-x029,format_specific,t20i,How long is the break between the two innings of a T20I?,,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,gemini-x030,format_specific,test,"In a Test match, if the 9th wicket falls two minutes before the scheduled tea break, what happens to the interval?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+potion_retrieval_32m,gemini-x031,format_specific,t20i,"In a rain-shortened T20I where each side only gets 14 overs, is there a scheduled drinks break?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,gemini-x032,general,odi,"At the start of a drinks interval in an ODI, do the umpires take the bails off the stumps?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+potion_retrieval_32m,gemini-x033,format_specific,test,How many hours of play are scheduled per day in a five-day Test match?,,0.0,0.0,0.0,0.0,icc_men_test_4day_pc_2026_10
+potion_retrieval_32m,gemini-x034,format_specific,test,What is the daily scheduled playing time in a four-day Test match?,,0.0,0.0,0.0,0.0,icc_men_test_4day_pc_2026_10
+potion_retrieval_32m,gemini-x035,format_specific,test,"On days 1 to 4 of a five-day Test, what is the minimum number of overs required to be bowled each day?",5,0.0,1.0,0.2,0.38685280723454163,icc_men_test_4day_pc_2026_10
+potion_retrieval_32m,gemini-x036,format_specific,test,"In a four-day Test match, what is the minimum daily over target on days 1, 2 and 3?",10,0.0,0.0,0.1,0.0,icc_men_test_4day_pc_2026_10
+potion_retrieval_32m,gemini-x037,format_specific,test,"When rain causes a delay in a four-day Test, what is the maximum extra time that can be added on that same day?",9,0.0,0.0,0.1111111111111111,0.0,icc_men_test_4day_pc_2026_10
+potion_retrieval_32m,gemini-x038,format_specific,test,"If rain washes out an hour on day two of a five-day Test and it cannot be recovered that evening, how much make-up time can be added to subsequent days?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+potion_retrieval_32m,gemini-x039,format_specific,test,"In a four-day Test, if rain prevents play and time cannot be made up on the same day, is extra time added to later days?",5,0.0,1.0,0.2,0.38685280723454163,icc_men_test_4day_pc_2026_10
+potion_retrieval_32m,gemini-x040,format_specific,odi,What minimum over rate per hour must the fielding team maintain in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+potion_retrieval_32m,gemini-x041,format_specific,test,"In a Test match, how much time allowance is given per wicket taken when calculating the fielding team's over rate?",3,0.0,1.0,0.3333333333333333,0.5706417189553201,icc_men_test_pc_2026_10
+potion_retrieval_32m,gemini-x042,format_specific,t20i,"When calculating over rates in a T20I, what extra time allowance is granted for wickets falling late in the innings?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,gemini-x043,format_specific,test,"In the final hour of a Test match, how many overs must be bowled as a minimum if there are no interruptions?",1,1.0,1.0,1.0,0.8772153153380493,icc_men_test_pc_2026_10
+potion_retrieval_32m,gemini-x044,general,t20i,"Once the winning captain tells the opposing skipper and umpires whether they will bat or bowl at the toss in a T20I, can they change their mind?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,gemini-x045,format_specific,odi,"In a rain-affected ODI, what is the fewest overs the chasing side must have the chance to face for a valid result?",10,0.0,0.0,0.1,0.0,icc_men_odi_pc_2026_10
+potion_retrieval_32m,gemini-x046,format_specific,t20i,"In a T20I, what is the minimum number of overs needed in the second innings for a result to stand?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,gemini-x047,format_specific,odi,What happens in an ODI if the bowling team fails to start the final over before the scheduled cut-off time?,,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+potion_retrieval_32m,gemini-x048,format_specific,t20i,"In a T20I shortened to 8 overs per side because of rain, what is the maximum overs any single bowler can bowl?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,gemini-x049,format_specific,test,What first-innings lead is required to enforce the follow-on in a five-day Test match?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_test_4day_pc_2026_10
+potion_retrieval_32m,gemini-x050,format_specific,test,How big a first-innings lead does a team need to make the opposition bat again in a four-day Test?,,0.0,0.0,0.0,0.0,icc_men_test_4day_pc_2026_10
+potion_retrieval_32m,gemini-x051,format_specific,test,"Can a captain forfeit their side's innings in a Test match, and if so, when must they do it?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+potion_retrieval_32m,gemini-x052,format_specific,t20i,"If a T20I ends with both sides level on runs, how is the winner decided?",,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,gemini-x053,format_specific,odi,"In an ODI tournament table, if a team is bowled out in 42 overs, how is their net run rate calculated?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+potion_retrieval_32m,gemini-x054,general,t20i,"If an umpire accidentally counts only five legal deliveries and calls Over in a T20I, is the sixth ball bowled?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,gemini-x055,general,odi,A bowler pulls a hamstring mid-over in an ODI and cannot continue; who is eligible to bowl the remaining balls?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+potion_retrieval_32m,gemini-x056,general,test,"During a three-run sprint in a Test match, both batters fail to ground their bats at the same turn; how many runs are deducted?",,0.0,0.0,0.0,0.0,icc_men_test_4day_pc_2026_10
+potion_retrieval_32m,gemini-x057,general,t20i,What is the penalty if batters deliberately try to trick the umpires by running a fake second run in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,gemini-x058,general,odi,What are the minimum and maximum distances allowed from the centre of the pitch to the boundary rope in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+potion_retrieval_32m,gemini-x059,general,test,How much run-off space is required between the boundary rope and the perimeter advertising boards in a Test match?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+potion_retrieval_32m,gemini-x060,general,t20i,"A fielder standing inside the rope leaps up, parries a six back into play while airborne, and lands outside the boundary before touching the ball again; is it a six?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,gemini-x061,general,odi,The batters have completed one run and have not yet crossed on the second when a fielder throws at the stumps and the ball goes for four overthrows; how many runs are scored in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+potion_retrieval_32m,gemini-x062,general,t20i,"In a T20I, a lofted drive hits the Spidercam cable above the pitch; what should the umpire call and do any runs count?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,gemini-x063,general,test,What happens if a batter is distracted by a sudden noise or movement from the crowd while the bowler is running in during a Test match?,,0.0,0.0,0.0,0.0,icc_men_test_pc_2026_10
+potion_retrieval_32m,gemini-x064,general,odi,How many degrees of elbow straightening are permitted before a bowler's action is considered illegal in an ODI?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+potion_retrieval_32m,gemini-x065,general,t20i,"Before releasing the ball, the bowler sees the striker advancing and hurls the ball toward the batter's end; is that a No ball in a T20I?",4,0.0,1.0,0.25,0.43067655807339306,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,gemini-x066,general,test,"In a Test match, what must happen with the bowler's back foot in the delivery stride for the ball to be legal?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+potion_retrieval_32m,gemini-x067,general,odi,Which dismissals can still happen off a No ball in an ODI?,,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+potion_retrieval_32m,gemini-x068,format_specific,t20i,"In a T20I, can the captain move fielders around before a Free Hit if the same batter is still on strike and there was no fielding restriction breach?",,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,gemini-x069,general,test,"If a delivery in a Test match bounces and goes higher than the batter's head while they are standing upright, how is it judged?",,0.0,0.0,0.0,0.0,icc_men_test_pc_2026_10
+potion_retrieval_32m,gemini-x070,format_specific,test,How are wides judged in a Test match when a spinner bowls into the rough outside a batter's leg stump?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+potion_retrieval_32m,gemini-x071,general,t20i,Can a batter be stumped off a Wide delivery in a T20I?,,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,gemini-x072,general,odi,"The ball hits the batter's pad without them playing a shot or trying to dodge it, and rolls to the boundary; are four leg byes awarded in an ODI?",,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+potion_retrieval_32m,gemini-x073,format_specific,t20i,What is the maximum penalty time a player can accumulate for being off the field in a T20I?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,gemini-x074,format_specific,test,"In a Test match, what is the cap on unexpired penalty time a player can owe after leaving the field?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+potion_retrieval_32m,gemini-x075,general,odi,"If a batter still has unserved penalty time when their team begins batting in an ODI, after how many wickets can they bat right away?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+potion_retrieval_32m,gemini-x076,general,t20i,Are injured batters allowed to use a runner to run between the wickets in a T20I?,,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,gemini-x077,general,test,When is the wicket-keeper allowed to move in front of the stumps at the striker's end in a Test match?,4,0.0,1.0,0.25,0.5012658353418871,icc_men_test_pc_2026_10
+potion_retrieval_32m,gemini-x078,general,odi,A fielder uses their cap to trap a rolling ball inside the boundary during an ODI; what is the penalty?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+potion_retrieval_32m,gemini-x079,general,t20i,Where on the field is the fielding team allowed to leave an unused helmet during play in a T20I?,,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,gemini-x080,general,test,How many fielders are allowed behind square on the leg side at the moment of delivery in a Test match?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+potion_retrieval_32m,gemini-x081,format_specific,odi,"In a 50-over ODI, how many fielders can stand outside the 30-yard circle during Powerplay 1, Powerplay 2 and Powerplay 3?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+potion_retrieval_32m,gemini-x082,format_specific,t20i,"During the first six overs of a 20-over T20I innings, how many fielders are permitted outside the inner circle?",7,0.0,0.0,0.14285714285714285,0.0,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,gemini-x083,format_specific,t20i,"After the Powerplay ends in a T20I, what is the maximum number of fielders allowed outside the 30-yard ring?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,gemini-x084,general,test,"If a bail falls off the top of the stumps and gets wedged between two stumps in a Test match, is the wicket considered broken?",9,0.0,0.0,0.1111111111111111,0.0,icc_men_test_pc_2026_10
+potion_retrieval_32m,gemini-x085,general,odi,"A batter dives for their crease, grounds their bat past the line, and then their bat bounces into the air right as the bails are whipped off; are they Run out in an ODI?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+potion_retrieval_32m,gemini-x086,general,t20i,Can the fielding captain take back an appeal after the umpire has already given the batter out in a T20I?,7,0.0,0.0,0.14285714285714285,0.0,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,gemini-x087,general,test,When is a catch officially considered completed by a fielder in a Test match?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+potion_retrieval_32m,gemini-x088,general,odi,"After edging a ball onto their pads, the batter kicks the ball away from rolling onto their stumps in an ODI; are they out Hit the ball twice?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+potion_retrieval_32m,gemini-x089,general,t20i,"In a T20I, a batter loses their balance after playing a shot and knocks the bails off while trying to steady themselves; is that Hit wicket?",9,0.0,0.0,0.1111111111111111,0.0,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,gemini-x090,general,test,"Under the LBW rule in a Test match, when can a batter be given out if the ball hits their pad outside the line of off stump?",,0.0,0.0,0.0,0.0,icc_men_test_pc_2026_10
+potion_retrieval_32m,gemini-x091,general,odi,"While running a single in an ODI, the batter veers sharply across the fielder's throw without good reason and blocks the ball; what is the decision?",4,0.0,1.0,0.25,0.43067655807339306,icc_men_odi_pc_2026_10
+potion_retrieval_32m,gemini-x092,general,t20i,Up to what exact moment in the bowling action can a bowler run out the non-striker for backing up too far in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,gemini-x093,format_specific,t20i,How long does an incoming batter have to be ready to face the next delivery before being Timed out in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,gemini-x094,general,test,What happens if the umpires spot a fielder applying saliva to the ball during a Test match?,6,0.0,0.0,0.16666666666666666,0.0,icc_men_test_pc_2026_10
+potion_retrieval_32m,gemini-x095,format_specific,t20i,How many fast short-pitched deliveries above shoulder height is a bowler allowed per over in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,gemini-x096,format_specific,odi,How many bouncers above the batter's shoulder can a bowler deliver in a single over of an ODI?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+potion_retrieval_32m,gemini-x097,general,t20i,"In a T20I, how many seconds does the fielding team have to be ready to start the next over once the previous over finishes?",3,0.0,1.0,0.3333333333333333,0.5,icc_men_t20i_pc_2026_10
+potion_retrieval_32m,gemini-x098,general,odi,What is the time window for a player to signal a 'T' for a DRS review after the ball goes dead in an ODI?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+potion_retrieval_32m,gemini-x099,format_specific,test,How many unsuccessful DRS player reviews does each team get per innings in a Test match?,,0.0,0.0,0.0,0.0,icc_men_test_pc_2026_10
+potion_retrieval_32m,gemini-x100,format_specific,t20i,"If a Super Over in a T20I is also tied and another Super Over is played, can a batter who got out in the first Super Over bat again?",1,1.0,1.0,1.0,0.9197207891481876,icc_men_t20i_pc_2026_10
+minilm_l6,gemini-x001,format_specific,t20i,How many backup fielders can each captain list on the team sheet before the coin toss in a T20I?,6,0.0,0.0,0.16666666666666666,0.0,icc_men_t20i_pc_2026_10
+minilm_l6,gemini-x002,format_specific,test,"In a Test match, what is the deadline for lodging a formal request to bring in a concussion substitute after a head blow?",3,0.0,1.0,0.3333333333333333,0.3065735963827292,icc_men_test_4day_pc_2026_10
+minilm_l6,gemini-x003,general,odi,"If a concussed player had already received an official caution or penalty minutes, does the substitute take those on in an ODI?",,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+minilm_l6,gemini-x004,general,t20i,Can a team appeal if the Match Referee turns down their concussion sub application in a T20I?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_t20i_pc_2026_10
+minilm_l6,gemini-x005,format_specific,test,"In a Test match, how early before the scheduled start on day one must the officials arrive at the stadium?",1,1.0,1.0,1.0,0.9197207891481876,icc_men_test_pc_2026_10
+minilm_l6,gemini-x006,general,odi,Are teams allowed to veto the appointment of an on-field official assigned to their ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+minilm_l6,gemini-x007,general,t20i,Does a wet outfield or damp ball automatically mean conditions are unsafe or unfit to continue a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+minilm_l6,gemini-x008,general,odi,"If a stadium roof casts a dark shadow across the strip during an ODI, should the officials halt play?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+minilm_l6,gemini-x009,general,test,Who has the final say on whether to restart or call off a Test match after a crowd invasion or security threat?,7,0.0,0.0,0.14285714285714285,0.0,icc_men_test_pc_2026_10
+minilm_l6,gemini-x010,general,t20i,"If the square-leg umpire wants to stand on the off side instead of the leg side in a T20I, who needs to be told?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+minilm_l6,gemini-x011,format_specific,odi,How does an umpire signal a Free Hit to the scorers in an ODI?,9,0.0,0.0,0.1111111111111111,0.0,icc_men_odi_pc_2026_10
+minilm_l6,gemini-x012,general,test,What is the permitted weight range for a brand-new cricket ball in Test matches?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+minilm_l6,gemini-x013,format_specific,odi,"How many new balls are used per innings in a standard 50-over ODI, and when is one of them discarded?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+minilm_l6,gemini-x014,format_specific,test,After how many overs can the bowling captain ask for a second new ball in a Test match?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+minilm_l6,gemini-x015,format_specific,test,"In a Test match, if the ball is lost after 115 overs have been bowled with it, what kind of ball replaces it?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+minilm_l6,gemini-x016,general,t20i,What is the maximum allowed length of a cricket bat from top to bottom in T20Is?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+minilm_l6,gemini-x017,general,odi,How thick can a protective toe guard be on a batter's willow in an ODI?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+minilm_l6,gemini-x018,general,test,What are the exact dimensions of the pitch rectangle in a Test match?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+minilm_l6,gemini-x019,general,t20i,"During an interval in a T20I, who is permitted to actually walk onto the playing surface of the strip?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+minilm_l6,gemini-x020,format_specific,test,"If a Test pitch becomes too dangerous to continue and cannot be fixed, how is the match recorded?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+minilm_l6,gemini-x021,general,odi,Are ground staff allowed to use PVA glue when preparing a pitch for an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+minilm_l6,gemini-x022,general,t20i,How far in front of the bowling crease is the popping crease marked in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+minilm_l6,gemini-x023,general,test,What is the required width of a set of three stumps in a Test match?,3,0.0,1.0,0.3333333333333333,0.5706417189553201,icc_men_test_pc_2026_10
+minilm_l6,gemini-x024,general,odi,"If strong wind keeps blowing the bails off in an ODI, can the umpires play without them at only one end?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+minilm_l6,gemini-x025,format_specific,t20i,For how many minutes can the batting captain ask to have the pitch rolled before the second innings of a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+minilm_l6,gemini-x026,general,test,Can the ground staff sprinkle water on the match pitch during an interval in a Test match?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+minilm_l6,gemini-x027,general,odi,How long before the scheduled start of play must sun covers or hessian be taken off the pitch in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+minilm_l6,gemini-x028,format_specific,test,What is the standard length of the lunch break in a Test match?,1,1.0,1.0,1.0,0.9197207891481876,icc_men_test_pc_2026_10
+minilm_l6,gemini-x029,format_specific,t20i,How long is the break between the two innings of a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+minilm_l6,gemini-x030,format_specific,test,"In a Test match, if the 9th wicket falls two minutes before the scheduled tea break, what happens to the interval?",1,1.0,1.0,1.0,0.8772153153380493,icc_men_test_pc_2026_10
+minilm_l6,gemini-x031,format_specific,t20i,"In a rain-shortened T20I where each side only gets 14 overs, is there a scheduled drinks break?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+minilm_l6,gemini-x032,general,odi,"At the start of a drinks interval in an ODI, do the umpires take the bails off the stumps?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+minilm_l6,gemini-x033,format_specific,test,How many hours of play are scheduled per day in a five-day Test match?,,0.0,0.0,0.0,0.0,icc_men_test_4day_pc_2026_10
+minilm_l6,gemini-x034,format_specific,test,What is the daily scheduled playing time in a four-day Test match?,,0.0,0.0,0.0,0.0,icc_men_test_4day_pc_2026_10
+minilm_l6,gemini-x035,format_specific,test,"On days 1 to 4 of a five-day Test, what is the minimum number of overs required to be bowled each day?",,0.0,0.0,0.0,0.0,icc_men_test_4day_pc_2026_10
+minilm_l6,gemini-x036,format_specific,test,"In a four-day Test match, what is the minimum daily over target on days 1, 2 and 3?",,0.0,0.0,0.0,0.0,icc_men_test_4day_pc_2026_10
+minilm_l6,gemini-x037,format_specific,test,"When rain causes a delay in a four-day Test, what is the maximum extra time that can be added on that same day?",1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+minilm_l6,gemini-x038,format_specific,test,"If rain washes out an hour on day two of a five-day Test and it cannot be recovered that evening, how much make-up time can be added to subsequent days?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+minilm_l6,gemini-x039,format_specific,test,"In a four-day Test, if rain prevents play and time cannot be made up on the same day, is extra time added to later days?",1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+minilm_l6,gemini-x040,format_specific,odi,What minimum over rate per hour must the fielding team maintain in an ODI?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+minilm_l6,gemini-x041,format_specific,test,"In a Test match, how much time allowance is given per wicket taken when calculating the fielding team's over rate?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+minilm_l6,gemini-x042,format_specific,t20i,"When calculating over rates in a T20I, what extra time allowance is granted for wickets falling late in the innings?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+minilm_l6,gemini-x043,format_specific,test,"In the final hour of a Test match, how many overs must be bowled as a minimum if there are no interruptions?",,0.0,0.0,0.0,0.0,icc_men_test_pc_2026_10
+minilm_l6,gemini-x044,general,t20i,"Once the winning captain tells the opposing skipper and umpires whether they will bat or bowl at the toss in a T20I, can they change their mind?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+minilm_l6,gemini-x045,format_specific,odi,"In a rain-affected ODI, what is the fewest overs the chasing side must have the chance to face for a valid result?",,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+minilm_l6,gemini-x046,format_specific,t20i,"In a T20I, what is the minimum number of overs needed in the second innings for a result to stand?",8,0.0,0.0,0.125,0.0,icc_men_t20i_pc_2026_10
+minilm_l6,gemini-x047,format_specific,odi,What happens in an ODI if the bowling team fails to start the final over before the scheduled cut-off time?,7,0.0,0.0,0.14285714285714285,0.0,icc_men_odi_pc_2026_10
+minilm_l6,gemini-x048,format_specific,t20i,"In a T20I shortened to 8 overs per side because of rain, what is the maximum overs any single bowler can bowl?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+minilm_l6,gemini-x049,format_specific,test,What first-innings lead is required to enforce the follow-on in a five-day Test match?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+minilm_l6,gemini-x050,format_specific,test,How big a first-innings lead does a team need to make the opposition bat again in a four-day Test?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+minilm_l6,gemini-x051,format_specific,test,"Can a captain forfeit their side's innings in a Test match, and if so, when must they do it?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+minilm_l6,gemini-x052,format_specific,t20i,"If a T20I ends with both sides level on runs, how is the winner decided?",,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+minilm_l6,gemini-x053,format_specific,odi,"In an ODI tournament table, if a team is bowled out in 42 overs, how is their net run rate calculated?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+minilm_l6,gemini-x054,general,t20i,"If an umpire accidentally counts only five legal deliveries and calls Over in a T20I, is the sixth ball bowled?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+minilm_l6,gemini-x055,general,odi,A bowler pulls a hamstring mid-over in an ODI and cannot continue; who is eligible to bowl the remaining balls?,,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+minilm_l6,gemini-x056,general,test,"During a three-run sprint in a Test match, both batters fail to ground their bats at the same turn; how many runs are deducted?",,0.0,0.0,0.0,0.0,icc_men_test_4day_pc_2026_10
+minilm_l6,gemini-x057,general,t20i,What is the penalty if batters deliberately try to trick the umpires by running a fake second run in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+minilm_l6,gemini-x058,general,odi,What are the minimum and maximum distances allowed from the centre of the pitch to the boundary rope in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+minilm_l6,gemini-x059,general,test,How much run-off space is required between the boundary rope and the perimeter advertising boards in a Test match?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+minilm_l6,gemini-x060,general,t20i,"A fielder standing inside the rope leaps up, parries a six back into play while airborne, and lands outside the boundary before touching the ball again; is it a six?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+minilm_l6,gemini-x061,general,odi,The batters have completed one run and have not yet crossed on the second when a fielder throws at the stumps and the ball goes for four overthrows; how many runs are scored in an ODI?,,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+minilm_l6,gemini-x062,general,t20i,"In a T20I, a lofted drive hits the Spidercam cable above the pitch; what should the umpire call and do any runs count?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+minilm_l6,gemini-x063,general,test,What happens if a batter is distracted by a sudden noise or movement from the crowd while the bowler is running in during a Test match?,,0.0,0.0,0.0,0.0,icc_men_test_pc_2026_10
+minilm_l6,gemini-x064,general,odi,How many degrees of elbow straightening are permitted before a bowler's action is considered illegal in an ODI?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+minilm_l6,gemini-x065,general,t20i,"Before releasing the ball, the bowler sees the striker advancing and hurls the ball toward the batter's end; is that a No ball in a T20I?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+minilm_l6,gemini-x066,general,test,"In a Test match, what must happen with the bowler's back foot in the delivery stride for the ball to be legal?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+minilm_l6,gemini-x067,general,odi,Which dismissals can still happen off a No ball in an ODI?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+minilm_l6,gemini-x068,format_specific,t20i,"In a T20I, can the captain move fielders around before a Free Hit if the same batter is still on strike and there was no fielding restriction breach?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+minilm_l6,gemini-x069,general,test,"If a delivery in a Test match bounces and goes higher than the batter's head while they are standing upright, how is it judged?",,0.0,0.0,0.0,0.0,icc_men_test_pc_2026_10
+minilm_l6,gemini-x070,format_specific,test,How are wides judged in a Test match when a spinner bowls into the rough outside a batter's leg stump?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+minilm_l6,gemini-x071,general,t20i,Can a batter be stumped off a Wide delivery in a T20I?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_t20i_pc_2026_10
+minilm_l6,gemini-x072,general,odi,"The ball hits the batter's pad without them playing a shot or trying to dodge it, and rolls to the boundary; are four leg byes awarded in an ODI?",4,0.0,1.0,0.25,0.43067655807339306,icc_men_odi_pc_2026_10
+minilm_l6,gemini-x073,format_specific,t20i,What is the maximum penalty time a player can accumulate for being off the field in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+minilm_l6,gemini-x074,format_specific,test,"In a Test match, what is the cap on unexpired penalty time a player can owe after leaving the field?",2,0.0,1.0,0.5,0.6509209298071326,icc_men_test_4day_pc_2026_10
+minilm_l6,gemini-x075,general,odi,"If a batter still has unserved penalty time when their team begins batting in an ODI, after how many wickets can they bat right away?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+minilm_l6,gemini-x076,general,t20i,Are injured batters allowed to use a runner to run between the wickets in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+minilm_l6,gemini-x077,general,test,When is the wicket-keeper allowed to move in front of the stumps at the striker's end in a Test match?,3,0.0,1.0,0.3333333333333333,0.5706417189553201,icc_men_test_pc_2026_10
+minilm_l6,gemini-x078,general,odi,A fielder uses their cap to trap a rolling ball inside the boundary during an ODI; what is the penalty?,,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+minilm_l6,gemini-x079,general,t20i,Where on the field is the fielding team allowed to leave an unused helmet during play in a T20I?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+minilm_l6,gemini-x080,general,test,How many fielders are allowed behind square on the leg side at the moment of delivery in a Test match?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+minilm_l6,gemini-x081,format_specific,odi,"In a 50-over ODI, how many fielders can stand outside the 30-yard circle during Powerplay 1, Powerplay 2 and Powerplay 3?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+minilm_l6,gemini-x082,format_specific,t20i,"During the first six overs of a 20-over T20I innings, how many fielders are permitted outside the inner circle?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+minilm_l6,gemini-x083,format_specific,t20i,"After the Powerplay ends in a T20I, what is the maximum number of fielders allowed outside the 30-yard ring?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+minilm_l6,gemini-x084,general,test,"If a bail falls off the top of the stumps and gets wedged between two stumps in a Test match, is the wicket considered broken?",9,0.0,0.0,0.1111111111111111,0.0,icc_men_test_pc_2026_10
+minilm_l6,gemini-x085,general,odi,"A batter dives for their crease, grounds their bat past the line, and then their bat bounces into the air right as the bails are whipped off; are they Run out in an ODI?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+minilm_l6,gemini-x086,general,t20i,Can the fielding captain take back an appeal after the umpire has already given the batter out in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+minilm_l6,gemini-x087,general,test,When is a catch officially considered completed by a fielder in a Test match?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+minilm_l6,gemini-x088,general,odi,"After edging a ball onto their pads, the batter kicks the ball away from rolling onto their stumps in an ODI; are they out Hit the ball twice?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+minilm_l6,gemini-x089,general,t20i,"In a T20I, a batter loses their balance after playing a shot and knocks the bails off while trying to steady themselves; is that Hit wicket?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+minilm_l6,gemini-x090,general,test,"Under the LBW rule in a Test match, when can a batter be given out if the ball hits their pad outside the line of off stump?",8,0.0,0.0,0.125,0.0,icc_men_test_pc_2026_10
+minilm_l6,gemini-x091,general,odi,"While running a single in an ODI, the batter veers sharply across the fielder's throw without good reason and blocks the ball; what is the decision?",5,0.0,1.0,0.2,0.38685280723454163,icc_men_odi_pc_2026_10
+minilm_l6,gemini-x092,general,t20i,Up to what exact moment in the bowling action can a bowler run out the non-striker for backing up too far in a T20I?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+minilm_l6,gemini-x093,format_specific,t20i,How long does an incoming batter have to be ready to face the next delivery before being Timed out in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+minilm_l6,gemini-x094,general,test,What happens if the umpires spot a fielder applying saliva to the ball during a Test match?,3,0.0,1.0,0.3333333333333333,0.3065735963827292,icc_men_test_pc_2026_10
+minilm_l6,gemini-x095,format_specific,t20i,How many fast short-pitched deliveries above shoulder height is a bowler allowed per over in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+minilm_l6,gemini-x096,format_specific,odi,How many bouncers above the batter's shoulder can a bowler deliver in a single over of an ODI?,,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+minilm_l6,gemini-x097,general,t20i,"In a T20I, how many seconds does the fielding team have to be ready to start the next over once the previous over finishes?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+minilm_l6,gemini-x098,general,odi,What is the time window for a player to signal a 'T' for a DRS review after the ball goes dead in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+minilm_l6,gemini-x099,format_specific,test,How many unsuccessful DRS player reviews does each team get per innings in a Test match?,3,0.0,1.0,0.3333333333333333,0.5706417189553201,icc_men_test_pc_2026_10
+minilm_l6,gemini-x100,format_specific,t20i,"If a Super Over in a T20I is also tied and another Super Over is played, can a batter who got out in the first Super Over bat again?",1,1.0,1.0,1.0,0.9197207891481876,icc_men_t20i_pc_2026_10
+bge_small,gemini-x001,format_specific,t20i,How many backup fielders can each captain list on the team sheet before the coin toss in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_small,gemini-x002,format_specific,test,"In a Test match, what is the deadline for lodging a formal request to bring in a concussion substitute after a head blow?",3,0.0,1.0,0.3333333333333333,0.5706417189553201,icc_men_test_4day_pc_2026_10
+bge_small,gemini-x003,general,odi,"If a concussed player had already received an official caution or penalty minutes, does the substitute take those on in an ODI?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+bge_small,gemini-x004,general,t20i,Can a team appeal if the Match Referee turns down their concussion sub application in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_small,gemini-x005,format_specific,test,"In a Test match, how early before the scheduled start on day one must the officials arrive at the stadium?",1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+bge_small,gemini-x006,general,odi,Are teams allowed to veto the appointment of an on-field official assigned to their ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_small,gemini-x007,general,t20i,Does a wet outfield or damp ball automatically mean conditions are unsafe or unfit to continue a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_small,gemini-x008,general,odi,"If a stadium roof casts a dark shadow across the strip during an ODI, should the officials halt play?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_small,gemini-x009,general,test,Who has the final say on whether to restart or call off a Test match after a crowd invasion or security threat?,5,0.0,1.0,0.2,0.23719771276929622,icc_men_test_pc_2026_10
+bge_small,gemini-x010,general,t20i,"If the square-leg umpire wants to stand on the off side instead of the leg side in a T20I, who needs to be told?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_small,gemini-x011,format_specific,odi,How does an umpire signal a Free Hit to the scorers in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_small,gemini-x012,general,test,What is the permitted weight range for a brand-new cricket ball in Test matches?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+bge_small,gemini-x013,format_specific,odi,"How many new balls are used per innings in a standard 50-over ODI, and when is one of them discarded?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_small,gemini-x014,format_specific,test,After how many overs can the bowling captain ask for a second new ball in a Test match?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+bge_small,gemini-x015,format_specific,test,"In a Test match, if the ball is lost after 115 overs have been bowled with it, what kind of ball replaces it?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+bge_small,gemini-x016,general,t20i,What is the maximum allowed length of a cricket bat from top to bottom in T20Is?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_t20i_pc_2026_10
+bge_small,gemini-x017,general,odi,How thick can a protective toe guard be on a batter's willow in an ODI?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_odi_pc_2026_10
+bge_small,gemini-x018,general,test,What are the exact dimensions of the pitch rectangle in a Test match?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+bge_small,gemini-x019,general,t20i,"During an interval in a T20I, who is permitted to actually walk onto the playing surface of the strip?",,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+bge_small,gemini-x020,format_specific,test,"If a Test pitch becomes too dangerous to continue and cannot be fixed, how is the match recorded?",3,0.0,1.0,0.3333333333333333,0.5706417189553201,icc_men_test_4day_pc_2026_10
+bge_small,gemini-x021,general,odi,Are ground staff allowed to use PVA glue when preparing a pitch for an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_small,gemini-x022,general,t20i,How far in front of the bowling crease is the popping crease marked in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_small,gemini-x023,general,test,What is the required width of a set of three stumps in a Test match?,5,0.0,1.0,0.2,0.23719771276929622,icc_men_test_4day_pc_2026_10
+bge_small,gemini-x024,general,odi,"If strong wind keeps blowing the bails off in an ODI, can the umpires play without them at only one end?",3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+bge_small,gemini-x025,format_specific,t20i,For how many minutes can the batting captain ask to have the pitch rolled before the second innings of a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_small,gemini-x026,general,test,Can the ground staff sprinkle water on the match pitch during an interval in a Test match?,4,0.0,1.0,0.25,0.2640681225725909,icc_men_test_4day_pc_2026_10
+bge_small,gemini-x027,general,odi,How long before the scheduled start of play must sun covers or hessian be taken off the pitch in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_small,gemini-x028,format_specific,test,What is the standard length of the lunch break in a Test match?,3,0.0,1.0,0.3333333333333333,0.5437713091520254,icc_men_test_4day_pc_2026_10
+bge_small,gemini-x029,format_specific,t20i,How long is the break between the two innings of a T20I?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+bge_small,gemini-x030,format_specific,test,"In a Test match, if the 9th wicket falls two minutes before the scheduled tea break, what happens to the interval?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+bge_small,gemini-x031,format_specific,t20i,"In a rain-shortened T20I where each side only gets 14 overs, is there a scheduled drinks break?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_small,gemini-x032,general,odi,"At the start of a drinks interval in an ODI, do the umpires take the bails off the stumps?",7,0.0,0.0,0.14285714285714285,0.0,icc_men_odi_pc_2026_10
+bge_small,gemini-x033,format_specific,test,How many hours of play are scheduled per day in a five-day Test match?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_test_4day_pc_2026_10
+bge_small,gemini-x034,format_specific,test,What is the daily scheduled playing time in a four-day Test match?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_4day_pc_2026_10
+bge_small,gemini-x035,format_specific,test,"On days 1 to 4 of a five-day Test, what is the minimum number of overs required to be bowled each day?",,0.0,0.0,0.0,0.0,icc_men_test_4day_pc_2026_10
+bge_small,gemini-x036,format_specific,test,"In a four-day Test match, what is the minimum daily over target on days 1, 2 and 3?",3,0.0,1.0,0.3333333333333333,0.5,icc_men_test_4day_pc_2026_10
+bge_small,gemini-x037,format_specific,test,"When rain causes a delay in a four-day Test, what is the maximum extra time that can be added on that same day?",3,0.0,1.0,0.3333333333333333,0.5,icc_men_test_4day_pc_2026_10
+bge_small,gemini-x038,format_specific,test,"If rain washes out an hour on day two of a five-day Test and it cannot be recovered that evening, how much make-up time can be added to subsequent days?",,0.0,0.0,0.0,0.0,icc_men_test_4day_pc_2026_10
+bge_small,gemini-x039,format_specific,test,"In a four-day Test, if rain prevents play and time cannot be made up on the same day, is extra time added to later days?",1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+bge_small,gemini-x040,format_specific,odi,What minimum over rate per hour must the fielding team maintain in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_small,gemini-x041,format_specific,test,"In a Test match, how much time allowance is given per wicket taken when calculating the fielding team's over rate?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+bge_small,gemini-x042,format_specific,t20i,"When calculating over rates in a T20I, what extra time allowance is granted for wickets falling late in the innings?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_small,gemini-x043,format_specific,test,"In the final hour of a Test match, how many overs must be bowled as a minimum if there are no interruptions?",6,0.0,0.0,0.16666666666666666,0.0,icc_men_test_4day_pc_2026_10
+bge_small,gemini-x044,general,t20i,"Once the winning captain tells the opposing skipper and umpires whether they will bat or bowl at the toss in a T20I, can they change their mind?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_small,gemini-x045,format_specific,odi,"In a rain-affected ODI, what is the fewest overs the chasing side must have the chance to face for a valid result?",,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+bge_small,gemini-x046,format_specific,t20i,"In a T20I, what is the minimum number of overs needed in the second innings for a result to stand?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+bge_small,gemini-x047,format_specific,odi,What happens in an ODI if the bowling team fails to start the final over before the scheduled cut-off time?,6,0.0,0.0,0.16666666666666666,0.0,icc_men_odi_pc_2026_10
+bge_small,gemini-x048,format_specific,t20i,"In a T20I shortened to 8 overs per side because of rain, what is the maximum overs any single bowler can bowl?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_small,gemini-x049,format_specific,test,What first-innings lead is required to enforce the follow-on in a five-day Test match?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_4day_pc_2026_10
+bge_small,gemini-x050,format_specific,test,How big a first-innings lead does a team need to make the opposition bat again in a four-day Test?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+bge_small,gemini-x051,format_specific,test,"Can a captain forfeit their side's innings in a Test match, and if so, when must they do it?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+bge_small,gemini-x052,format_specific,t20i,"If a T20I ends with both sides level on runs, how is the winner decided?",,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+bge_small,gemini-x053,format_specific,odi,"In an ODI tournament table, if a team is bowled out in 42 overs, how is their net run rate calculated?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_small,gemini-x054,general,t20i,"If an umpire accidentally counts only five legal deliveries and calls Over in a T20I, is the sixth ball bowled?",3,0.0,1.0,0.3333333333333333,0.5,icc_men_t20i_pc_2026_10
+bge_small,gemini-x055,general,odi,A bowler pulls a hamstring mid-over in an ODI and cannot continue; who is eligible to bowl the remaining balls?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+bge_small,gemini-x056,general,test,"During a three-run sprint in a Test match, both batters fail to ground their bats at the same turn; how many runs are deducted?",3,0.0,1.0,0.3333333333333333,0.3065735963827292,icc_men_test_4day_pc_2026_10
+bge_small,gemini-x057,general,t20i,What is the penalty if batters deliberately try to trick the umpires by running a fake second run in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_small,gemini-x058,general,odi,What are the minimum and maximum distances allowed from the centre of the pitch to the boundary rope in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_small,gemini-x059,general,test,How much run-off space is required between the boundary rope and the perimeter advertising boards in a Test match?,1,1.0,1.0,1.0,0.9197207891481876,icc_men_test_4day_pc_2026_10
+bge_small,gemini-x060,general,t20i,"A fielder standing inside the rope leaps up, parries a six back into play while airborne, and lands outside the boundary before touching the ball again; is it a six?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_small,gemini-x061,general,odi,The batters have completed one run and have not yet crossed on the second when a fielder throws at the stumps and the ball goes for four overthrows; how many runs are scored in an ODI?,8,0.0,0.0,0.125,0.0,icc_men_odi_pc_2026_10
+bge_small,gemini-x062,general,t20i,"In a T20I, a lofted drive hits the Spidercam cable above the pitch; what should the umpire call and do any runs count?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_small,gemini-x063,general,test,What happens if a batter is distracted by a sudden noise or movement from the crowd while the bowler is running in during a Test match?,,0.0,0.0,0.0,0.0,icc_men_test_4day_pc_2026_10
+bge_small,gemini-x064,general,odi,How many degrees of elbow straightening are permitted before a bowler's action is considered illegal in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_small,gemini-x065,general,t20i,"Before releasing the ball, the bowler sees the striker advancing and hurls the ball toward the batter's end; is that a No ball in a T20I?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_small,gemini-x066,general,test,"In a Test match, what must happen with the bowler's back foot in the delivery stride for the ball to be legal?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+bge_small,gemini-x067,general,odi,Which dismissals can still happen off a No ball in an ODI?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+bge_small,gemini-x068,format_specific,t20i,"In a T20I, can the captain move fielders around before a Free Hit if the same batter is still on strike and there was no fielding restriction breach?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_small,gemini-x069,general,test,"If a delivery in a Test match bounces and goes higher than the batter's head while they are standing upright, how is it judged?",,0.0,0.0,0.0,0.0,icc_men_test_4day_pc_2026_10
+bge_small,gemini-x070,format_specific,test,How are wides judged in a Test match when a spinner bowls into the rough outside a batter's leg stump?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+bge_small,gemini-x071,general,t20i,Can a batter be stumped off a Wide delivery in a T20I?,,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+bge_small,gemini-x072,general,odi,"The ball hits the batter's pad without them playing a shot or trying to dodge it, and rolls to the boundary; are four leg byes awarded in an ODI?",7,0.0,0.0,0.14285714285714285,0.0,icc_men_odi_pc_2026_10
+bge_small,gemini-x073,format_specific,t20i,What is the maximum penalty time a player can accumulate for being off the field in a T20I?,5,0.0,1.0,0.2,0.38685280723454163,icc_men_t20i_pc_2026_10
+bge_small,gemini-x074,format_specific,test,"In a Test match, what is the cap on unexpired penalty time a player can owe after leaving the field?",3,0.0,1.0,0.3333333333333333,0.5437713091520254,icc_men_test_pc_2026_10
+bge_small,gemini-x075,general,odi,"If a batter still has unserved penalty time when their team begins batting in an ODI, after how many wickets can they bat right away?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_small,gemini-x076,general,t20i,Are injured batters allowed to use a runner to run between the wickets in a T20I?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_t20i_pc_2026_10
+bge_small,gemini-x077,general,test,When is the wicket-keeper allowed to move in front of the stumps at the striker's end in a Test match?,2,0.0,1.0,0.5,0.6509209298071326,icc_men_test_4day_pc_2026_10
+bge_small,gemini-x078,general,odi,A fielder uses their cap to trap a rolling ball inside the boundary during an ODI; what is the penalty?,10,0.0,0.0,0.1,0.0,icc_men_odi_pc_2026_10
+bge_small,gemini-x079,general,t20i,Where on the field is the fielding team allowed to leave an unused helmet during play in a T20I?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+bge_small,gemini-x080,general,test,How many fielders are allowed behind square on the leg side at the moment of delivery in a Test match?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+bge_small,gemini-x081,format_specific,odi,"In a 50-over ODI, how many fielders can stand outside the 30-yard circle during Powerplay 1, Powerplay 2 and Powerplay 3?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_small,gemini-x082,format_specific,t20i,"During the first six overs of a 20-over T20I innings, how many fielders are permitted outside the inner circle?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_small,gemini-x083,format_specific,t20i,"After the Powerplay ends in a T20I, what is the maximum number of fielders allowed outside the 30-yard ring?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_small,gemini-x084,general,test,"If a bail falls off the top of the stumps and gets wedged between two stumps in a Test match, is the wicket considered broken?",2,0.0,1.0,0.5,0.6934264036172708,icc_men_test_pc_2026_10
+bge_small,gemini-x085,general,odi,"A batter dives for their crease, grounds their bat past the line, and then their bat bounces into the air right as the bails are whipped off; are they Run out in an ODI?",4,0.0,1.0,0.25,0.43067655807339306,icc_men_odi_pc_2026_10
+bge_small,gemini-x086,general,t20i,Can the fielding captain take back an appeal after the umpire has already given the batter out in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_small,gemini-x087,general,test,When is a catch officially considered completed by a fielder in a Test match?,2,0.0,1.0,0.5,0.6509209298071326,icc_men_test_4day_pc_2026_10
+bge_small,gemini-x088,general,odi,"After edging a ball onto their pads, the batter kicks the ball away from rolling onto their stumps in an ODI; are they out Hit the ball twice?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+bge_small,gemini-x089,general,t20i,"In a T20I, a batter loses their balance after playing a shot and knocks the bails off while trying to steady themselves; is that Hit wicket?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+bge_small,gemini-x090,general,test,"Under the LBW rule in a Test match, when can a batter be given out if the ball hits their pad outside the line of off stump?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+bge_small,gemini-x091,general,odi,"While running a single in an ODI, the batter veers sharply across the fielder's throw without good reason and blocks the ball; what is the decision?",,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+bge_small,gemini-x092,general,t20i,Up to what exact moment in the bowling action can a bowler run out the non-striker for backing up too far in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_small,gemini-x093,format_specific,t20i,How long does an incoming batter have to be ready to face the next delivery before being Timed out in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_small,gemini-x094,general,test,What happens if the umpires spot a fielder applying saliva to the ball during a Test match?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+bge_small,gemini-x095,format_specific,t20i,How many fast short-pitched deliveries above shoulder height is a bowler allowed per over in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_small,gemini-x096,format_specific,odi,How many bouncers above the batter's shoulder can a bowler deliver in a single over of an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_small,gemini-x097,general,t20i,"In a T20I, how many seconds does the fielding team have to be ready to start the next over once the previous over finishes?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_small,gemini-x098,general,odi,What is the time window for a player to signal a 'T' for a DRS review after the ball goes dead in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_small,gemini-x099,format_specific,test,How many unsuccessful DRS player reviews does each team get per innings in a Test match?,3,0.0,1.0,0.3333333333333333,0.5706417189553201,icc_men_test_pc_2026_10
+bge_small,gemini-x100,format_specific,t20i,"If a Super Over in a T20I is also tied and another Super Over is played, can a batter who got out in the first Super Over bat again?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_base,gemini-x001,format_specific,t20i,How many backup fielders can each captain list on the team sheet before the coin toss in a T20I?,5,0.0,1.0,0.2,0.38685280723454163,icc_men_t20i_pc_2026_10
+bge_base,gemini-x002,format_specific,test,"In a Test match, what is the deadline for lodging a formal request to bring in a concussion substitute after a head blow?",3,0.0,1.0,0.3333333333333333,0.5706417189553201,icc_men_test_4day_pc_2026_10
+bge_base,gemini-x003,general,odi,"If a concussed player had already received an official caution or penalty minutes, does the substitute take those on in an ODI?",10,0.0,0.0,0.1,0.0,icc_men_odi_pc_2026_10
+bge_base,gemini-x004,general,t20i,Can a team appeal if the Match Referee turns down their concussion sub application in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_base,gemini-x005,format_specific,test,"In a Test match, how early before the scheduled start on day one must the officials arrive at the stadium?",1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+bge_base,gemini-x006,general,odi,Are teams allowed to veto the appointment of an on-field official assigned to their ODI?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+bge_base,gemini-x007,general,t20i,Does a wet outfield or damp ball automatically mean conditions are unsafe or unfit to continue a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_base,gemini-x008,general,odi,"If a stadium roof casts a dark shadow across the strip during an ODI, should the officials halt play?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_base,gemini-x009,general,test,Who has the final say on whether to restart or call off a Test match after a crowd invasion or security threat?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+bge_base,gemini-x010,general,t20i,"If the square-leg umpire wants to stand on the off side instead of the leg side in a T20I, who needs to be told?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_base,gemini-x011,format_specific,odi,How does an umpire signal a Free Hit to the scorers in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_base,gemini-x012,general,test,What is the permitted weight range for a brand-new cricket ball in Test matches?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+bge_base,gemini-x013,format_specific,odi,"How many new balls are used per innings in a standard 50-over ODI, and when is one of them discarded?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_base,gemini-x014,format_specific,test,After how many overs can the bowling captain ask for a second new ball in a Test match?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+bge_base,gemini-x015,format_specific,test,"In a Test match, if the ball is lost after 115 overs have been bowled with it, what kind of ball replaces it?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+bge_base,gemini-x016,general,t20i,What is the maximum allowed length of a cricket bat from top to bottom in T20Is?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_base,gemini-x017,general,odi,How thick can a protective toe guard be on a batter's willow in an ODI?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_odi_pc_2026_10
+bge_base,gemini-x018,general,test,What are the exact dimensions of the pitch rectangle in a Test match?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+bge_base,gemini-x019,general,t20i,"During an interval in a T20I, who is permitted to actually walk onto the playing surface of the strip?",3,0.0,1.0,0.3333333333333333,0.5,icc_men_t20i_pc_2026_10
+bge_base,gemini-x020,format_specific,test,"If a Test pitch becomes too dangerous to continue and cannot be fixed, how is the match recorded?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+bge_base,gemini-x021,general,odi,Are ground staff allowed to use PVA glue when preparing a pitch for an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_base,gemini-x022,general,t20i,How far in front of the bowling crease is the popping crease marked in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_base,gemini-x023,general,test,What is the required width of a set of three stumps in a Test match?,3,0.0,1.0,0.3333333333333333,0.5706417189553201,icc_men_test_4day_pc_2026_10
+bge_base,gemini-x024,general,odi,"If strong wind keeps blowing the bails off in an ODI, can the umpires play without them at only one end?",3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+bge_base,gemini-x025,format_specific,t20i,For how many minutes can the batting captain ask to have the pitch rolled before the second innings of a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_base,gemini-x026,general,test,Can the ground staff sprinkle water on the match pitch during an interval in a Test match?,3,0.0,1.0,0.3333333333333333,0.5706417189553201,icc_men_test_pc_2026_10
+bge_base,gemini-x027,general,odi,How long before the scheduled start of play must sun covers or hessian be taken off the pitch in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_base,gemini-x028,format_specific,test,What is the standard length of the lunch break in a Test match?,5,0.0,1.0,0.2,0.23719771276929622,icc_men_test_pc_2026_10
+bge_base,gemini-x029,format_specific,t20i,How long is the break between the two innings of a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_base,gemini-x030,format_specific,test,"In a Test match, if the 9th wicket falls two minutes before the scheduled tea break, what happens to the interval?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+bge_base,gemini-x031,format_specific,t20i,"In a rain-shortened T20I where each side only gets 14 overs, is there a scheduled drinks break?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_base,gemini-x032,general,odi,"At the start of a drinks interval in an ODI, do the umpires take the bails off the stumps?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_base,gemini-x033,format_specific,test,How many hours of play are scheduled per day in a five-day Test match?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_test_pc_2026_10
+bge_base,gemini-x034,format_specific,test,What is the daily scheduled playing time in a four-day Test match?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_test_4day_pc_2026_10
+bge_base,gemini-x035,format_specific,test,"On days 1 to 4 of a five-day Test, what is the minimum number of overs required to be bowled each day?",5,0.0,1.0,0.2,0.38685280723454163,icc_men_test_4day_pc_2026_10
+bge_base,gemini-x036,format_specific,test,"In a four-day Test match, what is the minimum daily over target on days 1, 2 and 3?",3,0.0,1.0,0.3333333333333333,0.5,icc_men_test_4day_pc_2026_10
+bge_base,gemini-x037,format_specific,test,"When rain causes a delay in a four-day Test, what is the maximum extra time that can be added on that same day?",7,0.0,0.0,0.14285714285714285,0.0,icc_men_test_4day_pc_2026_10
+bge_base,gemini-x038,format_specific,test,"If rain washes out an hour on day two of a five-day Test and it cannot be recovered that evening, how much make-up time can be added to subsequent days?",5,0.0,1.0,0.2,0.38685280723454163,icc_men_test_4day_pc_2026_10
+bge_base,gemini-x039,format_specific,test,"In a four-day Test, if rain prevents play and time cannot be made up on the same day, is extra time added to later days?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_4day_pc_2026_10
+bge_base,gemini-x040,format_specific,odi,What minimum over rate per hour must the fielding team maintain in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_base,gemini-x041,format_specific,test,"In a Test match, how much time allowance is given per wicket taken when calculating the fielding team's over rate?",1,1.0,1.0,1.0,0.9197207891481876,icc_men_test_pc_2026_10
+bge_base,gemini-x042,format_specific,t20i,"When calculating over rates in a T20I, what extra time allowance is granted for wickets falling late in the innings?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_base,gemini-x043,format_specific,test,"In the final hour of a Test match, how many overs must be bowled as a minimum if there are no interruptions?",7,0.0,0.0,0.14285714285714285,0.0,icc_men_test_pc_2026_10
+bge_base,gemini-x044,general,t20i,"Once the winning captain tells the opposing skipper and umpires whether they will bat or bowl at the toss in a T20I, can they change their mind?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_base,gemini-x045,format_specific,odi,"In a rain-affected ODI, what is the fewest overs the chasing side must have the chance to face for a valid result?",,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+bge_base,gemini-x046,format_specific,t20i,"In a T20I, what is the minimum number of overs needed in the second innings for a result to stand?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_base,gemini-x047,format_specific,odi,What happens in an ODI if the bowling team fails to start the final over before the scheduled cut-off time?,,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+bge_base,gemini-x048,format_specific,t20i,"In a T20I shortened to 8 overs per side because of rain, what is the maximum overs any single bowler can bowl?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_base,gemini-x049,format_specific,test,What first-innings lead is required to enforce the follow-on in a five-day Test match?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+bge_base,gemini-x050,format_specific,test,How big a first-innings lead does a team need to make the opposition bat again in a four-day Test?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+bge_base,gemini-x051,format_specific,test,"Can a captain forfeit their side's innings in a Test match, and if so, when must they do it?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+bge_base,gemini-x052,format_specific,t20i,"If a T20I ends with both sides level on runs, how is the winner decided?",8,0.0,0.0,0.125,0.0,icc_men_t20i_pc_2026_10
+bge_base,gemini-x053,format_specific,odi,"In an ODI tournament table, if a team is bowled out in 42 overs, how is their net run rate calculated?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_base,gemini-x054,general,t20i,"If an umpire accidentally counts only five legal deliveries and calls Over in a T20I, is the sixth ball bowled?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_base,gemini-x055,general,odi,A bowler pulls a hamstring mid-over in an ODI and cannot continue; who is eligible to bowl the remaining balls?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_base,gemini-x056,general,test,"During a three-run sprint in a Test match, both batters fail to ground their bats at the same turn; how many runs are deducted?",,0.0,0.0,0.0,0.0,icc_men_test_4day_pc_2026_10
+bge_base,gemini-x057,general,t20i,What is the penalty if batters deliberately try to trick the umpires by running a fake second run in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_base,gemini-x058,general,odi,What are the minimum and maximum distances allowed from the centre of the pitch to the boundary rope in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_base,gemini-x059,general,test,How much run-off space is required between the boundary rope and the perimeter advertising boards in a Test match?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+bge_base,gemini-x060,general,t20i,"A fielder standing inside the rope leaps up, parries a six back into play while airborne, and lands outside the boundary before touching the ball again; is it a six?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_base,gemini-x061,general,odi,The batters have completed one run and have not yet crossed on the second when a fielder throws at the stumps and the ball goes for four overthrows; how many runs are scored in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_base,gemini-x062,general,t20i,"In a T20I, a lofted drive hits the Spidercam cable above the pitch; what should the umpire call and do any runs count?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_base,gemini-x063,general,test,What happens if a batter is distracted by a sudden noise or movement from the crowd while the bowler is running in during a Test match?,,0.0,0.0,0.0,0.0,icc_men_test_pc_2026_10
+bge_base,gemini-x064,general,odi,How many degrees of elbow straightening are permitted before a bowler's action is considered illegal in an ODI?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+bge_base,gemini-x065,general,t20i,"Before releasing the ball, the bowler sees the striker advancing and hurls the ball toward the batter's end; is that a No ball in a T20I?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_base,gemini-x066,general,test,"In a Test match, what must happen with the bowler's back foot in the delivery stride for the ball to be legal?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+bge_base,gemini-x067,general,odi,Which dismissals can still happen off a No ball in an ODI?,6,0.0,0.0,0.16666666666666666,0.0,icc_men_odi_pc_2026_10
+bge_base,gemini-x068,format_specific,t20i,"In a T20I, can the captain move fielders around before a Free Hit if the same batter is still on strike and there was no fielding restriction breach?",6,0.0,0.0,0.16666666666666666,0.0,icc_men_t20i_pc_2026_10
+bge_base,gemini-x069,general,test,"If a delivery in a Test match bounces and goes higher than the batter's head while they are standing upright, how is it judged?",9,0.0,0.0,0.1111111111111111,0.0,icc_men_test_pc_2026_10
+bge_base,gemini-x070,format_specific,test,How are wides judged in a Test match when a spinner bowls into the rough outside a batter's leg stump?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+bge_base,gemini-x071,general,t20i,Can a batter be stumped off a Wide delivery in a T20I?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+bge_base,gemini-x072,general,odi,"The ball hits the batter's pad without them playing a shot or trying to dodge it, and rolls to the boundary; are four leg byes awarded in an ODI?",3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+bge_base,gemini-x073,format_specific,t20i,What is the maximum penalty time a player can accumulate for being off the field in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_base,gemini-x074,format_specific,test,"In a Test match, what is the cap on unexpired penalty time a player can owe after leaving the field?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+bge_base,gemini-x075,general,odi,"If a batter still has unserved penalty time when their team begins batting in an ODI, after how many wickets can they bat right away?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_base,gemini-x076,general,t20i,Are injured batters allowed to use a runner to run between the wickets in a T20I?,6,0.0,0.0,0.16666666666666666,0.0,icc_men_t20i_pc_2026_10
+bge_base,gemini-x077,general,test,When is the wicket-keeper allowed to move in front of the stumps at the striker's end in a Test match?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+bge_base,gemini-x078,general,odi,A fielder uses their cap to trap a rolling ball inside the boundary during an ODI; what is the penalty?,5,0.0,1.0,0.2,0.38685280723454163,icc_men_odi_pc_2026_10
+bge_base,gemini-x079,general,t20i,Where on the field is the fielding team allowed to leave an unused helmet during play in a T20I?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+bge_base,gemini-x080,general,test,How many fielders are allowed behind square on the leg side at the moment of delivery in a Test match?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+bge_base,gemini-x081,format_specific,odi,"In a 50-over ODI, how many fielders can stand outside the 30-yard circle during Powerplay 1, Powerplay 2 and Powerplay 3?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_base,gemini-x082,format_specific,t20i,"During the first six overs of a 20-over T20I innings, how many fielders are permitted outside the inner circle?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_base,gemini-x083,format_specific,t20i,"After the Powerplay ends in a T20I, what is the maximum number of fielders allowed outside the 30-yard ring?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+bge_base,gemini-x084,general,test,"If a bail falls off the top of the stumps and gets wedged between two stumps in a Test match, is the wicket considered broken?",5,0.0,1.0,0.2,0.23719771276929622,icc_men_test_pc_2026_10
+bge_base,gemini-x085,general,odi,"A batter dives for their crease, grounds their bat past the line, and then their bat bounces into the air right as the bails are whipped off; are they Run out in an ODI?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_base,gemini-x086,general,t20i,Can the fielding captain take back an appeal after the umpire has already given the batter out in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_base,gemini-x087,general,test,When is a catch officially considered completed by a fielder in a Test match?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+bge_base,gemini-x088,general,odi,"After edging a ball onto their pads, the batter kicks the ball away from rolling onto their stumps in an ODI; are they out Hit the ball twice?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+bge_base,gemini-x089,general,t20i,"In a T20I, a batter loses their balance after playing a shot and knocks the bails off while trying to steady themselves; is that Hit wicket?",6,0.0,0.0,0.16666666666666666,0.0,icc_men_t20i_pc_2026_10
+bge_base,gemini-x090,general,test,"Under the LBW rule in a Test match, when can a batter be given out if the ball hits their pad outside the line of off stump?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+bge_base,gemini-x091,general,odi,"While running a single in an ODI, the batter veers sharply across the fielder's throw without good reason and blocks the ball; what is the decision?",4,0.0,1.0,0.25,0.43067655807339306,icc_men_odi_pc_2026_10
+bge_base,gemini-x092,general,t20i,Up to what exact moment in the bowling action can a bowler run out the non-striker for backing up too far in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_base,gemini-x093,format_specific,t20i,How long does an incoming batter have to be ready to face the next delivery before being Timed out in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_base,gemini-x094,general,test,What happens if the umpires spot a fielder applying saliva to the ball during a Test match?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+bge_base,gemini-x095,format_specific,t20i,How many fast short-pitched deliveries above shoulder height is a bowler allowed per over in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_base,gemini-x096,format_specific,odi,How many bouncers above the batter's shoulder can a bowler deliver in a single over of an ODI?,,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+bge_base,gemini-x097,general,t20i,"In a T20I, how many seconds does the fielding team have to be ready to start the next over once the previous over finishes?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bge_base,gemini-x098,general,odi,What is the time window for a player to signal a 'T' for a DRS review after the ball goes dead in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bge_base,gemini-x099,format_specific,test,How many unsuccessful DRS player reviews does each team get per innings in a Test match?,3,0.0,1.0,0.3333333333333333,0.5706417189553201,icc_men_test_pc_2026_10
+bge_base,gemini-x100,format_specific,t20i,"If a Super Over in a T20I is also tied and another Super Over is played, can a batter who got out in the first Super Over bat again?",2,0.0,1.0,0.5,0.6934264036172708,icc_men_t20i_pc_2026_10
+arctic_m,gemini-x001,format_specific,t20i,How many backup fielders can each captain list on the team sheet before the coin toss in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+arctic_m,gemini-x002,format_specific,test,"In a Test match, what is the deadline for lodging a formal request to bring in a concussion substitute after a head blow?",5,0.0,1.0,0.2,0.23719771276929622,icc_men_test_pc_2026_10
+arctic_m,gemini-x003,general,odi,"If a concussed player had already received an official caution or penalty minutes, does the substitute take those on in an ODI?",4,0.0,1.0,0.25,0.43067655807339306,icc_men_odi_pc_2026_10
+arctic_m,gemini-x004,general,t20i,Can a team appeal if the Match Referee turns down their concussion sub application in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+arctic_m,gemini-x005,format_specific,test,"In a Test match, how early before the scheduled start on day one must the officials arrive at the stadium?",1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+arctic_m,gemini-x006,general,odi,Are teams allowed to veto the appointment of an on-field official assigned to their ODI?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+arctic_m,gemini-x007,general,t20i,Does a wet outfield or damp ball automatically mean conditions are unsafe or unfit to continue a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+arctic_m,gemini-x008,general,odi,"If a stadium roof casts a dark shadow across the strip during an ODI, should the officials halt play?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+arctic_m,gemini-x009,general,test,Who has the final say on whether to restart or call off a Test match after a crowd invasion or security threat?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+arctic_m,gemini-x010,general,t20i,"If the square-leg umpire wants to stand on the off side instead of the leg side in a T20I, who needs to be told?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+arctic_m,gemini-x011,format_specific,odi,How does an umpire signal a Free Hit to the scorers in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+arctic_m,gemini-x012,general,test,What is the permitted weight range for a brand-new cricket ball in Test matches?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+arctic_m,gemini-x013,format_specific,odi,"How many new balls are used per innings in a standard 50-over ODI, and when is one of them discarded?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+arctic_m,gemini-x014,format_specific,test,After how many overs can the bowling captain ask for a second new ball in a Test match?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+arctic_m,gemini-x015,format_specific,test,"In a Test match, if the ball is lost after 115 overs have been bowled with it, what kind of ball replaces it?",1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+arctic_m,gemini-x016,general,t20i,What is the maximum allowed length of a cricket bat from top to bottom in T20Is?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+arctic_m,gemini-x017,general,odi,How thick can a protective toe guard be on a batter's willow in an ODI?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+arctic_m,gemini-x018,general,test,What are the exact dimensions of the pitch rectangle in a Test match?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+arctic_m,gemini-x019,general,t20i,"During an interval in a T20I, who is permitted to actually walk onto the playing surface of the strip?",5,0.0,1.0,0.2,0.38685280723454163,icc_men_t20i_pc_2026_10
+arctic_m,gemini-x020,format_specific,test,"If a Test pitch becomes too dangerous to continue and cannot be fixed, how is the match recorded?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+arctic_m,gemini-x021,general,odi,Are ground staff allowed to use PVA glue when preparing a pitch for an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+arctic_m,gemini-x022,general,t20i,How far in front of the bowling crease is the popping crease marked in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+arctic_m,gemini-x023,general,test,What is the required width of a set of three stumps in a Test match?,3,0.0,1.0,0.3333333333333333,0.5706417189553201,icc_men_test_4day_pc_2026_10
+arctic_m,gemini-x024,general,odi,"If strong wind keeps blowing the bails off in an ODI, can the umpires play without them at only one end?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+arctic_m,gemini-x025,format_specific,t20i,For how many minutes can the batting captain ask to have the pitch rolled before the second innings of a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+arctic_m,gemini-x026,general,test,Can the ground staff sprinkle water on the match pitch during an interval in a Test match?,9,0.0,0.0,0.1111111111111111,0.0,icc_men_test_pc_2026_10
+arctic_m,gemini-x027,general,odi,How long before the scheduled start of play must sun covers or hessian be taken off the pitch in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+arctic_m,gemini-x028,format_specific,test,What is the standard length of the lunch break in a Test match?,1,1.0,1.0,1.0,0.9197207891481876,icc_men_test_pc_2026_10
+arctic_m,gemini-x029,format_specific,t20i,How long is the break between the two innings of a T20I?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+arctic_m,gemini-x030,format_specific,test,"In a Test match, if the 9th wicket falls two minutes before the scheduled tea break, what happens to the interval?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+arctic_m,gemini-x031,format_specific,t20i,"In a rain-shortened T20I where each side only gets 14 overs, is there a scheduled drinks break?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+arctic_m,gemini-x032,general,odi,"At the start of a drinks interval in an ODI, do the umpires take the bails off the stumps?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+arctic_m,gemini-x033,format_specific,test,How many hours of play are scheduled per day in a five-day Test match?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_test_4day_pc_2026_10
+arctic_m,gemini-x034,format_specific,test,What is the daily scheduled playing time in a four-day Test match?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_test_4day_pc_2026_10
+arctic_m,gemini-x035,format_specific,test,"On days 1 to 4 of a five-day Test, what is the minimum number of overs required to be bowled each day?",6,0.0,0.0,0.16666666666666666,0.0,icc_men_test_4day_pc_2026_10
+arctic_m,gemini-x036,format_specific,test,"In a four-day Test match, what is the minimum daily over target on days 1, 2 and 3?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_4day_pc_2026_10
+arctic_m,gemini-x037,format_specific,test,"When rain causes a delay in a four-day Test, what is the maximum extra time that can be added on that same day?",1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+arctic_m,gemini-x038,format_specific,test,"If rain washes out an hour on day two of a five-day Test and it cannot be recovered that evening, how much make-up time can be added to subsequent days?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_pc_2026_10
+arctic_m,gemini-x039,format_specific,test,"In a four-day Test, if rain prevents play and time cannot be made up on the same day, is extra time added to later days?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_4day_pc_2026_10
+arctic_m,gemini-x040,format_specific,odi,What minimum over rate per hour must the fielding team maintain in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+arctic_m,gemini-x041,format_specific,test,"In a Test match, how much time allowance is given per wicket taken when calculating the fielding team's over rate?",1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+arctic_m,gemini-x042,format_specific,t20i,"When calculating over rates in a T20I, what extra time allowance is granted for wickets falling late in the innings?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+arctic_m,gemini-x043,format_specific,test,"In the final hour of a Test match, how many overs must be bowled as a minimum if there are no interruptions?",,0.0,0.0,0.0,0.0,icc_men_test_4day_pc_2026_10
+arctic_m,gemini-x044,general,t20i,"Once the winning captain tells the opposing skipper and umpires whether they will bat or bowl at the toss in a T20I, can they change their mind?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+arctic_m,gemini-x045,format_specific,odi,"In a rain-affected ODI, what is the fewest overs the chasing side must have the chance to face for a valid result?",5,0.0,1.0,0.2,0.38685280723454163,icc_men_odi_pc_2026_10
+arctic_m,gemini-x046,format_specific,t20i,"In a T20I, what is the minimum number of overs needed in the second innings for a result to stand?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+arctic_m,gemini-x047,format_specific,odi,What happens in an ODI if the bowling team fails to start the final over before the scheduled cut-off time?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+arctic_m,gemini-x048,format_specific,t20i,"In a T20I shortened to 8 overs per side because of rain, what is the maximum overs any single bowler can bowl?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+arctic_m,gemini-x049,format_specific,test,What first-innings lead is required to enforce the follow-on in a five-day Test match?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_4day_pc_2026_10
+arctic_m,gemini-x050,format_specific,test,How big a first-innings lead does a team need to make the opposition bat again in a four-day Test?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+arctic_m,gemini-x051,format_specific,test,"Can a captain forfeit their side's innings in a Test match, and if so, when must they do it?",1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+arctic_m,gemini-x052,format_specific,t20i,"If a T20I ends with both sides level on runs, how is the winner decided?",7,0.0,0.0,0.14285714285714285,0.0,icc_men_t20i_pc_2026_10
+arctic_m,gemini-x053,format_specific,odi,"In an ODI tournament table, if a team is bowled out in 42 overs, how is their net run rate calculated?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+arctic_m,gemini-x054,general,t20i,"If an umpire accidentally counts only five legal deliveries and calls Over in a T20I, is the sixth ball bowled?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+arctic_m,gemini-x055,general,odi,A bowler pulls a hamstring mid-over in an ODI and cannot continue; who is eligible to bowl the remaining balls?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+arctic_m,gemini-x056,general,test,"During a three-run sprint in a Test match, both batters fail to ground their bats at the same turn; how many runs are deducted?",9,0.0,0.0,0.1111111111111111,0.0,icc_men_test_4day_pc_2026_10
+arctic_m,gemini-x057,general,t20i,What is the penalty if batters deliberately try to trick the umpires by running a fake second run in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+arctic_m,gemini-x058,general,odi,What are the minimum and maximum distances allowed from the centre of the pitch to the boundary rope in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+arctic_m,gemini-x059,general,test,How much run-off space is required between the boundary rope and the perimeter advertising boards in a Test match?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+arctic_m,gemini-x060,general,t20i,"A fielder standing inside the rope leaps up, parries a six back into play while airborne, and lands outside the boundary before touching the ball again; is it a six?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+arctic_m,gemini-x061,general,odi,The batters have completed one run and have not yet crossed on the second when a fielder throws at the stumps and the ball goes for four overthrows; how many runs are scored in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+arctic_m,gemini-x062,general,t20i,"In a T20I, a lofted drive hits the Spidercam cable above the pitch; what should the umpire call and do any runs count?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+arctic_m,gemini-x063,general,test,What happens if a batter is distracted by a sudden noise or movement from the crowd while the bowler is running in during a Test match?,,0.0,0.0,0.0,0.0,icc_men_test_pc_2026_10
+arctic_m,gemini-x064,general,odi,How many degrees of elbow straightening are permitted before a bowler's action is considered illegal in an ODI?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+arctic_m,gemini-x065,general,t20i,"Before releasing the ball, the bowler sees the striker advancing and hurls the ball toward the batter's end; is that a No ball in a T20I?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+arctic_m,gemini-x066,general,test,"In a Test match, what must happen with the bowler's back foot in the delivery stride for the ball to be legal?",5,0.0,1.0,0.2,0.23719771276929622,icc_men_test_pc_2026_10
+arctic_m,gemini-x067,general,odi,Which dismissals can still happen off a No ball in an ODI?,,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+arctic_m,gemini-x068,format_specific,t20i,"In a T20I, can the captain move fielders around before a Free Hit if the same batter is still on strike and there was no fielding restriction breach?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+arctic_m,gemini-x069,general,test,"If a delivery in a Test match bounces and goes higher than the batter's head while they are standing upright, how is it judged?",,0.0,0.0,0.0,0.0,icc_men_test_pc_2026_10
+arctic_m,gemini-x070,format_specific,test,How are wides judged in a Test match when a spinner bowls into the rough outside a batter's leg stump?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+arctic_m,gemini-x071,general,t20i,Can a batter be stumped off a Wide delivery in a T20I?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_t20i_pc_2026_10
+arctic_m,gemini-x072,general,odi,"The ball hits the batter's pad without them playing a shot or trying to dodge it, and rolls to the boundary; are four leg byes awarded in an ODI?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+arctic_m,gemini-x073,format_specific,t20i,What is the maximum penalty time a player can accumulate for being off the field in a T20I?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+arctic_m,gemini-x074,format_specific,test,"In a Test match, what is the cap on unexpired penalty time a player can owe after leaving the field?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+arctic_m,gemini-x075,general,odi,"If a batter still has unserved penalty time when their team begins batting in an ODI, after how many wickets can they bat right away?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+arctic_m,gemini-x076,general,t20i,Are injured batters allowed to use a runner to run between the wickets in a T20I?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_t20i_pc_2026_10
+arctic_m,gemini-x077,general,test,When is the wicket-keeper allowed to move in front of the stumps at the striker's end in a Test match?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+arctic_m,gemini-x078,general,odi,A fielder uses their cap to trap a rolling ball inside the boundary during an ODI; what is the penalty?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+arctic_m,gemini-x079,general,t20i,Where on the field is the fielding team allowed to leave an unused helmet during play in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+arctic_m,gemini-x080,general,test,How many fielders are allowed behind square on the leg side at the moment of delivery in a Test match?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+arctic_m,gemini-x081,format_specific,odi,"In a 50-over ODI, how many fielders can stand outside the 30-yard circle during Powerplay 1, Powerplay 2 and Powerplay 3?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+arctic_m,gemini-x082,format_specific,t20i,"During the first six overs of a 20-over T20I innings, how many fielders are permitted outside the inner circle?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+arctic_m,gemini-x083,format_specific,t20i,"After the Powerplay ends in a T20I, what is the maximum number of fielders allowed outside the 30-yard ring?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+arctic_m,gemini-x084,general,test,"If a bail falls off the top of the stumps and gets wedged between two stumps in a Test match, is the wicket considered broken?",1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+arctic_m,gemini-x085,general,odi,"A batter dives for their crease, grounds their bat past the line, and then their bat bounces into the air right as the bails are whipped off; are they Run out in an ODI?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+arctic_m,gemini-x086,general,t20i,Can the fielding captain take back an appeal after the umpire has already given the batter out in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+arctic_m,gemini-x087,general,test,When is a catch officially considered completed by a fielder in a Test match?,3,0.0,1.0,0.3333333333333333,0.5706417189553201,icc_men_test_pc_2026_10
+arctic_m,gemini-x088,general,odi,"After edging a ball onto their pads, the batter kicks the ball away from rolling onto their stumps in an ODI; are they out Hit the ball twice?",4,0.0,1.0,0.25,0.43067655807339306,icc_men_odi_pc_2026_10
+arctic_m,gemini-x089,general,t20i,"In a T20I, a batter loses their balance after playing a shot and knocks the bails off while trying to steady themselves; is that Hit wicket?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+arctic_m,gemini-x090,general,test,"Under the LBW rule in a Test match, when can a batter be given out if the ball hits their pad outside the line of off stump?",2,0.0,1.0,0.5,0.6934264036172708,icc_men_test_pc_2026_10
+arctic_m,gemini-x091,general,odi,"While running a single in an ODI, the batter veers sharply across the fielder's throw without good reason and blocks the ball; what is the decision?",8,0.0,0.0,0.125,0.0,icc_men_odi_pc_2026_10
+arctic_m,gemini-x092,general,t20i,Up to what exact moment in the bowling action can a bowler run out the non-striker for backing up too far in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+arctic_m,gemini-x093,format_specific,t20i,How long does an incoming batter have to be ready to face the next delivery before being Timed out in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+arctic_m,gemini-x094,general,test,What happens if the umpires spot a fielder applying saliva to the ball during a Test match?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+arctic_m,gemini-x095,format_specific,t20i,How many fast short-pitched deliveries above shoulder height is a bowler allowed per over in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+arctic_m,gemini-x096,format_specific,odi,How many bouncers above the batter's shoulder can a bowler deliver in a single over of an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+arctic_m,gemini-x097,general,t20i,"In a T20I, how many seconds does the fielding team have to be ready to start the next over once the previous over finishes?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+arctic_m,gemini-x098,general,odi,What is the time window for a player to signal a 'T' for a DRS review after the ball goes dead in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+arctic_m,gemini-x099,format_specific,test,How many unsuccessful DRS player reviews does each team get per innings in a Test match?,2,0.0,1.0,0.5,0.6509209298071326,icc_men_test_4day_pc_2026_10
+arctic_m,gemini-x100,format_specific,t20i,"If a Super Over in a T20I is also tied and another Super Over is played, can a batter who got out in the first Super Over bat again?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+granite_small_r2,gemini-x001,format_specific,t20i,How many backup fielders can each captain list on the team sheet before the coin toss in a T20I?,5,0.0,1.0,0.2,0.38685280723454163,icc_men_t20i_pc_2026_10
+granite_small_r2,gemini-x002,format_specific,test,"In a Test match, what is the deadline for lodging a formal request to bring in a concussion substitute after a head blow?",3,0.0,1.0,0.3333333333333333,0.5706417189553201,icc_men_test_pc_2026_10
+granite_small_r2,gemini-x003,general,odi,"If a concussed player had already received an official caution or penalty minutes, does the substitute take those on in an ODI?",4,0.0,1.0,0.25,0.43067655807339306,icc_men_odi_pc_2026_10
+granite_small_r2,gemini-x004,general,t20i,Can a team appeal if the Match Referee turns down their concussion sub application in a T20I?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_t20i_pc_2026_10
+granite_small_r2,gemini-x005,format_specific,test,"In a Test match, how early before the scheduled start on day one must the officials arrive at the stadium?",3,0.0,1.0,0.3333333333333333,0.5706417189553201,icc_men_test_pc_2026_10
+granite_small_r2,gemini-x006,general,odi,Are teams allowed to veto the appointment of an on-field official assigned to their ODI?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+granite_small_r2,gemini-x007,general,t20i,Does a wet outfield or damp ball automatically mean conditions are unsafe or unfit to continue a T20I?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_t20i_pc_2026_10
+granite_small_r2,gemini-x008,general,odi,"If a stadium roof casts a dark shadow across the strip during an ODI, should the officials halt play?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+granite_small_r2,gemini-x009,general,test,Who has the final say on whether to restart or call off a Test match after a crowd invasion or security threat?,3,0.0,1.0,0.3333333333333333,0.3065735963827292,icc_men_test_pc_2026_10
+granite_small_r2,gemini-x010,general,t20i,"If the square-leg umpire wants to stand on the off side instead of the leg side in a T20I, who needs to be told?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+granite_small_r2,gemini-x011,format_specific,odi,How does an umpire signal a Free Hit to the scorers in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+granite_small_r2,gemini-x012,general,test,What is the permitted weight range for a brand-new cricket ball in Test matches?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+granite_small_r2,gemini-x013,format_specific,odi,"How many new balls are used per innings in a standard 50-over ODI, and when is one of them discarded?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+granite_small_r2,gemini-x014,format_specific,test,After how many overs can the bowling captain ask for a second new ball in a Test match?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+granite_small_r2,gemini-x015,format_specific,test,"In a Test match, if the ball is lost after 115 overs have been bowled with it, what kind of ball replaces it?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+granite_small_r2,gemini-x016,general,t20i,What is the maximum allowed length of a cricket bat from top to bottom in T20Is?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+granite_small_r2,gemini-x017,general,odi,How thick can a protective toe guard be on a batter's willow in an ODI?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_odi_pc_2026_10
+granite_small_r2,gemini-x018,general,test,What are the exact dimensions of the pitch rectangle in a Test match?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+granite_small_r2,gemini-x019,general,t20i,"During an interval in a T20I, who is permitted to actually walk onto the playing surface of the strip?",,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+granite_small_r2,gemini-x020,format_specific,test,"If a Test pitch becomes too dangerous to continue and cannot be fixed, how is the match recorded?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+granite_small_r2,gemini-x021,general,odi,Are ground staff allowed to use PVA glue when preparing a pitch for an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+granite_small_r2,gemini-x022,general,t20i,How far in front of the bowling crease is the popping crease marked in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+granite_small_r2,gemini-x023,general,test,What is the required width of a set of three stumps in a Test match?,5,0.0,1.0,0.2,0.23719771276929622,icc_men_test_pc_2026_10
+granite_small_r2,gemini-x024,general,odi,"If strong wind keeps blowing the bails off in an ODI, can the umpires play without them at only one end?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+granite_small_r2,gemini-x025,format_specific,t20i,For how many minutes can the batting captain ask to have the pitch rolled before the second innings of a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+granite_small_r2,gemini-x026,general,test,Can the ground staff sprinkle water on the match pitch during an interval in a Test match?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+granite_small_r2,gemini-x027,general,odi,How long before the scheduled start of play must sun covers or hessian be taken off the pitch in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+granite_small_r2,gemini-x028,format_specific,test,What is the standard length of the lunch break in a Test match?,3,0.0,1.0,0.3333333333333333,0.5706417189553201,icc_men_test_pc_2026_10
+granite_small_r2,gemini-x029,format_specific,t20i,How long is the break between the two innings of a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+granite_small_r2,gemini-x030,format_specific,test,"In a Test match, if the 9th wicket falls two minutes before the scheduled tea break, what happens to the interval?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+granite_small_r2,gemini-x031,format_specific,t20i,"In a rain-shortened T20I where each side only gets 14 overs, is there a scheduled drinks break?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+granite_small_r2,gemini-x032,general,odi,"At the start of a drinks interval in an ODI, do the umpires take the bails off the stumps?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+granite_small_r2,gemini-x033,format_specific,test,How many hours of play are scheduled per day in a five-day Test match?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_test_4day_pc_2026_10
+granite_small_r2,gemini-x034,format_specific,test,What is the daily scheduled playing time in a four-day Test match?,,0.0,0.0,0.0,0.0,icc_men_test_4day_pc_2026_10
+granite_small_r2,gemini-x035,format_specific,test,"On days 1 to 4 of a five-day Test, what is the minimum number of overs required to be bowled each day?",,0.0,0.0,0.0,0.0,icc_men_test_4day_pc_2026_10
+granite_small_r2,gemini-x036,format_specific,test,"In a four-day Test match, what is the minimum daily over target on days 1, 2 and 3?",5,0.0,1.0,0.2,0.38685280723454163,icc_men_test_4day_pc_2026_10
+granite_small_r2,gemini-x037,format_specific,test,"When rain causes a delay in a four-day Test, what is the maximum extra time that can be added on that same day?",5,0.0,1.0,0.2,0.38685280723454163,icc_men_test_4day_pc_2026_10
+granite_small_r2,gemini-x038,format_specific,test,"If rain washes out an hour on day two of a five-day Test and it cannot be recovered that evening, how much make-up time can be added to subsequent days?",6,0.0,0.0,0.16666666666666666,0.0,icc_men_test_pc_2026_10
+granite_small_r2,gemini-x039,format_specific,test,"In a four-day Test, if rain prevents play and time cannot be made up on the same day, is extra time added to later days?",1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+granite_small_r2,gemini-x040,format_specific,odi,What minimum over rate per hour must the fielding team maintain in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+granite_small_r2,gemini-x041,format_specific,test,"In a Test match, how much time allowance is given per wicket taken when calculating the fielding team's over rate?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+granite_small_r2,gemini-x042,format_specific,t20i,"When calculating over rates in a T20I, what extra time allowance is granted for wickets falling late in the innings?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+granite_small_r2,gemini-x043,format_specific,test,"In the final hour of a Test match, how many overs must be bowled as a minimum if there are no interruptions?",2,0.0,1.0,0.5,0.6509209298071326,icc_men_test_pc_2026_10
+granite_small_r2,gemini-x044,general,t20i,"Once the winning captain tells the opposing skipper and umpires whether they will bat or bowl at the toss in a T20I, can they change their mind?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+granite_small_r2,gemini-x045,format_specific,odi,"In a rain-affected ODI, what is the fewest overs the chasing side must have the chance to face for a valid result?",,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+granite_small_r2,gemini-x046,format_specific,t20i,"In a T20I, what is the minimum number of overs needed in the second innings for a result to stand?",4,0.0,1.0,0.25,0.43067655807339306,icc_men_t20i_pc_2026_10
+granite_small_r2,gemini-x047,format_specific,odi,What happens in an ODI if the bowling team fails to start the final over before the scheduled cut-off time?,,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+granite_small_r2,gemini-x048,format_specific,t20i,"In a T20I shortened to 8 overs per side because of rain, what is the maximum overs any single bowler can bowl?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+granite_small_r2,gemini-x049,format_specific,test,What first-innings lead is required to enforce the follow-on in a five-day Test match?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+granite_small_r2,gemini-x050,format_specific,test,How big a first-innings lead does a team need to make the opposition bat again in a four-day Test?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+granite_small_r2,gemini-x051,format_specific,test,"Can a captain forfeit their side's innings in a Test match, and if so, when must they do it?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+granite_small_r2,gemini-x052,format_specific,t20i,"If a T20I ends with both sides level on runs, how is the winner decided?",,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+granite_small_r2,gemini-x053,format_specific,odi,"In an ODI tournament table, if a team is bowled out in 42 overs, how is their net run rate calculated?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+granite_small_r2,gemini-x054,general,t20i,"If an umpire accidentally counts only five legal deliveries and calls Over in a T20I, is the sixth ball bowled?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+granite_small_r2,gemini-x055,general,odi,A bowler pulls a hamstring mid-over in an ODI and cannot continue; who is eligible to bowl the remaining balls?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+granite_small_r2,gemini-x056,general,test,"During a three-run sprint in a Test match, both batters fail to ground their bats at the same turn; how many runs are deducted?",,0.0,0.0,0.0,0.0,icc_men_test_pc_2026_10
+granite_small_r2,gemini-x057,general,t20i,What is the penalty if batters deliberately try to trick the umpires by running a fake second run in a T20I?,5,0.0,1.0,0.2,0.38685280723454163,icc_men_t20i_pc_2026_10
+granite_small_r2,gemini-x058,general,odi,What are the minimum and maximum distances allowed from the centre of the pitch to the boundary rope in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+granite_small_r2,gemini-x059,general,test,How much run-off space is required between the boundary rope and the perimeter advertising boards in a Test match?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+granite_small_r2,gemini-x060,general,t20i,"A fielder standing inside the rope leaps up, parries a six back into play while airborne, and lands outside the boundary before touching the ball again; is it a six?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+granite_small_r2,gemini-x061,general,odi,The batters have completed one run and have not yet crossed on the second when a fielder throws at the stumps and the ball goes for four overthrows; how many runs are scored in an ODI?,,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+granite_small_r2,gemini-x062,general,t20i,"In a T20I, a lofted drive hits the Spidercam cable above the pitch; what should the umpire call and do any runs count?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+granite_small_r2,gemini-x063,general,test,What happens if a batter is distracted by a sudden noise or movement from the crowd while the bowler is running in during a Test match?,,0.0,0.0,0.0,0.0,icc_men_test_pc_2026_10
+granite_small_r2,gemini-x064,general,odi,How many degrees of elbow straightening are permitted before a bowler's action is considered illegal in an ODI?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+granite_small_r2,gemini-x065,general,t20i,"Before releasing the ball, the bowler sees the striker advancing and hurls the ball toward the batter's end; is that a No ball in a T20I?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+granite_small_r2,gemini-x066,general,test,"In a Test match, what must happen with the bowler's back foot in the delivery stride for the ball to be legal?",4,0.0,1.0,0.25,0.2640681225725909,icc_men_test_pc_2026_10
+granite_small_r2,gemini-x067,general,odi,Which dismissals can still happen off a No ball in an ODI?,6,0.0,0.0,0.16666666666666666,0.0,icc_men_odi_pc_2026_10
+granite_small_r2,gemini-x068,format_specific,t20i,"In a T20I, can the captain move fielders around before a Free Hit if the same batter is still on strike and there was no fielding restriction breach?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+granite_small_r2,gemini-x069,general,test,"If a delivery in a Test match bounces and goes higher than the batter's head while they are standing upright, how is it judged?",,0.0,0.0,0.0,0.0,icc_men_test_pc_2026_10
+granite_small_r2,gemini-x070,format_specific,test,How are wides judged in a Test match when a spinner bowls into the rough outside a batter's leg stump?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+granite_small_r2,gemini-x071,general,t20i,Can a batter be stumped off a Wide delivery in a T20I?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_t20i_pc_2026_10
+granite_small_r2,gemini-x072,general,odi,"The ball hits the batter's pad without them playing a shot or trying to dodge it, and rolls to the boundary; are four leg byes awarded in an ODI?",3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+granite_small_r2,gemini-x073,format_specific,t20i,What is the maximum penalty time a player can accumulate for being off the field in a T20I?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+granite_small_r2,gemini-x074,format_specific,test,"In a Test match, what is the cap on unexpired penalty time a player can owe after leaving the field?",4,0.0,1.0,0.25,0.2640681225725909,icc_men_test_pc_2026_10
+granite_small_r2,gemini-x075,general,odi,"If a batter still has unserved penalty time when their team begins batting in an ODI, after how many wickets can they bat right away?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+granite_small_r2,gemini-x076,general,t20i,Are injured batters allowed to use a runner to run between the wickets in a T20I?,8,0.0,0.0,0.125,0.0,icc_men_t20i_pc_2026_10
+granite_small_r2,gemini-x077,general,test,When is the wicket-keeper allowed to move in front of the stumps at the striker's end in a Test match?,4,0.0,1.0,0.25,0.2640681225725909,icc_men_test_pc_2026_10
+granite_small_r2,gemini-x078,general,odi,A fielder uses their cap to trap a rolling ball inside the boundary during an ODI; what is the penalty?,,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+granite_small_r2,gemini-x079,general,t20i,Where on the field is the fielding team allowed to leave an unused helmet during play in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+granite_small_r2,gemini-x080,general,test,How many fielders are allowed behind square on the leg side at the moment of delivery in a Test match?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+granite_small_r2,gemini-x081,format_specific,odi,"In a 50-over ODI, how many fielders can stand outside the 30-yard circle during Powerplay 1, Powerplay 2 and Powerplay 3?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+granite_small_r2,gemini-x082,format_specific,t20i,"During the first six overs of a 20-over T20I innings, how many fielders are permitted outside the inner circle?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+granite_small_r2,gemini-x083,format_specific,t20i,"After the Powerplay ends in a T20I, what is the maximum number of fielders allowed outside the 30-yard ring?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+granite_small_r2,gemini-x084,general,test,"If a bail falls off the top of the stumps and gets wedged between two stumps in a Test match, is the wicket considered broken?",3,0.0,1.0,0.3333333333333333,0.5437713091520254,icc_men_test_pc_2026_10
+granite_small_r2,gemini-x085,general,odi,"A batter dives for their crease, grounds their bat past the line, and then their bat bounces into the air right as the bails are whipped off; are they Run out in an ODI?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+granite_small_r2,gemini-x086,general,t20i,Can the fielding captain take back an appeal after the umpire has already given the batter out in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+granite_small_r2,gemini-x087,general,test,When is a catch officially considered completed by a fielder in a Test match?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+granite_small_r2,gemini-x088,general,odi,"After edging a ball onto their pads, the batter kicks the ball away from rolling onto their stumps in an ODI; are they out Hit the ball twice?",3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+granite_small_r2,gemini-x089,general,t20i,"In a T20I, a batter loses their balance after playing a shot and knocks the bails off while trying to steady themselves; is that Hit wicket?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+granite_small_r2,gemini-x090,general,test,"Under the LBW rule in a Test match, when can a batter be given out if the ball hits their pad outside the line of off stump?",4,0.0,1.0,0.25,0.5012658353418871,icc_men_test_pc_2026_10
+granite_small_r2,gemini-x091,general,odi,"While running a single in an ODI, the batter veers sharply across the fielder's throw without good reason and blocks the ball; what is the decision?",4,0.0,1.0,0.25,0.43067655807339306,icc_men_odi_pc_2026_10
+granite_small_r2,gemini-x092,general,t20i,Up to what exact moment in the bowling action can a bowler run out the non-striker for backing up too far in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+granite_small_r2,gemini-x093,format_specific,t20i,How long does an incoming batter have to be ready to face the next delivery before being Timed out in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+granite_small_r2,gemini-x094,general,test,What happens if the umpires spot a fielder applying saliva to the ball during a Test match?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+granite_small_r2,gemini-x095,format_specific,t20i,How many fast short-pitched deliveries above shoulder height is a bowler allowed per over in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+granite_small_r2,gemini-x096,format_specific,odi,How many bouncers above the batter's shoulder can a bowler deliver in a single over of an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+granite_small_r2,gemini-x097,general,t20i,"In a T20I, how many seconds does the fielding team have to be ready to start the next over once the previous over finishes?",3,0.0,1.0,0.3333333333333333,0.5,icc_men_t20i_pc_2026_10
+granite_small_r2,gemini-x098,general,odi,What is the time window for a player to signal a 'T' for a DRS review after the ball goes dead in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+granite_small_r2,gemini-x099,format_specific,test,How many unsuccessful DRS player reviews does each team get per innings in a Test match?,3,0.0,1.0,0.3333333333333333,0.5437713091520254,icc_men_test_pc_2026_10
+granite_small_r2,gemini-x100,format_specific,t20i,"If a Super Over in a T20I is also tied and another Super Over is played, can a batter who got out in the first Super Over bat again?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15,gemini-x001,format_specific,t20i,How many backup fielders can each captain list on the team sheet before the coin toss in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15,gemini-x002,format_specific,test,"In a Test match, what is the deadline for lodging a formal request to bring in a concussion substitute after a head blow?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+nomic_v15,gemini-x003,general,odi,"If a concussed player had already received an official caution or penalty minutes, does the substitute take those on in an ODI?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+nomic_v15,gemini-x004,general,t20i,Can a team appeal if the Match Referee turns down their concussion sub application in a T20I?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+nomic_v15,gemini-x005,format_specific,test,"In a Test match, how early before the scheduled start on day one must the officials arrive at the stadium?",1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+nomic_v15,gemini-x006,general,odi,Are teams allowed to veto the appointment of an on-field official assigned to their ODI?,8,0.0,0.0,0.125,0.0,icc_men_odi_pc_2026_10
+nomic_v15,gemini-x007,general,t20i,Does a wet outfield or damp ball automatically mean conditions are unsafe or unfit to continue a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15,gemini-x008,general,odi,"If a stadium roof casts a dark shadow across the strip during an ODI, should the officials halt play?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+nomic_v15,gemini-x009,general,test,Who has the final say on whether to restart or call off a Test match after a crowd invasion or security threat?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+nomic_v15,gemini-x010,general,t20i,"If the square-leg umpire wants to stand on the off side instead of the leg side in a T20I, who needs to be told?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15,gemini-x011,format_specific,odi,How does an umpire signal a Free Hit to the scorers in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+nomic_v15,gemini-x012,general,test,What is the permitted weight range for a brand-new cricket ball in Test matches?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+nomic_v15,gemini-x013,format_specific,odi,"How many new balls are used per innings in a standard 50-over ODI, and when is one of them discarded?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+nomic_v15,gemini-x014,format_specific,test,After how many overs can the bowling captain ask for a second new ball in a Test match?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+nomic_v15,gemini-x015,format_specific,test,"In a Test match, if the ball is lost after 115 overs have been bowled with it, what kind of ball replaces it?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+nomic_v15,gemini-x016,general,t20i,What is the maximum allowed length of a cricket bat from top to bottom in T20Is?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15,gemini-x017,general,odi,How thick can a protective toe guard be on a batter's willow in an ODI?,,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+nomic_v15,gemini-x018,general,test,What are the exact dimensions of the pitch rectangle in a Test match?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+nomic_v15,gemini-x019,general,t20i,"During an interval in a T20I, who is permitted to actually walk onto the playing surface of the strip?",,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+nomic_v15,gemini-x020,format_specific,test,"If a Test pitch becomes too dangerous to continue and cannot be fixed, how is the match recorded?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+nomic_v15,gemini-x021,general,odi,Are ground staff allowed to use PVA glue when preparing a pitch for an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+nomic_v15,gemini-x022,general,t20i,How far in front of the bowling crease is the popping crease marked in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15,gemini-x023,general,test,What is the required width of a set of three stumps in a Test match?,5,0.0,1.0,0.2,0.23719771276929622,icc_men_test_4day_pc_2026_10
+nomic_v15,gemini-x024,general,odi,"If strong wind keeps blowing the bails off in an ODI, can the umpires play without them at only one end?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+nomic_v15,gemini-x025,format_specific,t20i,For how many minutes can the batting captain ask to have the pitch rolled before the second innings of a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15,gemini-x026,general,test,Can the ground staff sprinkle water on the match pitch during an interval in a Test match?,,0.0,0.0,0.0,0.0,icc_men_test_pc_2026_10
+nomic_v15,gemini-x027,general,odi,How long before the scheduled start of play must sun covers or hessian be taken off the pitch in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+nomic_v15,gemini-x028,format_specific,test,What is the standard length of the lunch break in a Test match?,1,1.0,1.0,1.0,0.9197207891481876,icc_men_test_pc_2026_10
+nomic_v15,gemini-x029,format_specific,t20i,How long is the break between the two innings of a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15,gemini-x030,format_specific,test,"In a Test match, if the 9th wicket falls two minutes before the scheduled tea break, what happens to the interval?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+nomic_v15,gemini-x031,format_specific,t20i,"In a rain-shortened T20I where each side only gets 14 overs, is there a scheduled drinks break?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15,gemini-x032,general,odi,"At the start of a drinks interval in an ODI, do the umpires take the bails off the stumps?",,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+nomic_v15,gemini-x033,format_specific,test,How many hours of play are scheduled per day in a five-day Test match?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+nomic_v15,gemini-x034,format_specific,test,What is the daily scheduled playing time in a four-day Test match?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+nomic_v15,gemini-x035,format_specific,test,"On days 1 to 4 of a five-day Test, what is the minimum number of overs required to be bowled each day?",,0.0,0.0,0.0,0.0,icc_men_test_4day_pc_2026_10
+nomic_v15,gemini-x036,format_specific,test,"In a four-day Test match, what is the minimum daily over target on days 1, 2 and 3?",1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+nomic_v15,gemini-x037,format_specific,test,"When rain causes a delay in a four-day Test, what is the maximum extra time that can be added on that same day?",1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+nomic_v15,gemini-x038,format_specific,test,"If rain washes out an hour on day two of a five-day Test and it cannot be recovered that evening, how much make-up time can be added to subsequent days?",6,0.0,0.0,0.16666666666666666,0.0,icc_men_test_4day_pc_2026_10
+nomic_v15,gemini-x039,format_specific,test,"In a four-day Test, if rain prevents play and time cannot be made up on the same day, is extra time added to later days?",5,0.0,1.0,0.2,0.38685280723454163,icc_men_test_4day_pc_2026_10
+nomic_v15,gemini-x040,format_specific,odi,What minimum over rate per hour must the fielding team maintain in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+nomic_v15,gemini-x041,format_specific,test,"In a Test match, how much time allowance is given per wicket taken when calculating the fielding team's over rate?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+nomic_v15,gemini-x042,format_specific,t20i,"When calculating over rates in a T20I, what extra time allowance is granted for wickets falling late in the innings?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15,gemini-x043,format_specific,test,"In the final hour of a Test match, how many overs must be bowled as a minimum if there are no interruptions?",2,0.0,1.0,0.5,0.38685280723454163,icc_men_test_pc_2026_10
+nomic_v15,gemini-x044,general,t20i,"Once the winning captain tells the opposing skipper and umpires whether they will bat or bowl at the toss in a T20I, can they change their mind?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15,gemini-x045,format_specific,odi,"In a rain-affected ODI, what is the fewest overs the chasing side must have the chance to face for a valid result?",,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+nomic_v15,gemini-x046,format_specific,t20i,"In a T20I, what is the minimum number of overs needed in the second innings for a result to stand?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15,gemini-x047,format_specific,odi,What happens in an ODI if the bowling team fails to start the final over before the scheduled cut-off time?,,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+nomic_v15,gemini-x048,format_specific,t20i,"In a T20I shortened to 8 overs per side because of rain, what is the maximum overs any single bowler can bowl?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15,gemini-x049,format_specific,test,What first-innings lead is required to enforce the follow-on in a five-day Test match?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+nomic_v15,gemini-x050,format_specific,test,How big a first-innings lead does a team need to make the opposition bat again in a four-day Test?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+nomic_v15,gemini-x051,format_specific,test,"Can a captain forfeit their side's innings in a Test match, and if so, when must they do it?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+nomic_v15,gemini-x052,format_specific,t20i,"If a T20I ends with both sides level on runs, how is the winner decided?",6,0.0,0.0,0.16666666666666666,0.0,icc_men_t20i_pc_2026_10
+nomic_v15,gemini-x053,format_specific,odi,"In an ODI tournament table, if a team is bowled out in 42 overs, how is their net run rate calculated?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+nomic_v15,gemini-x054,general,t20i,"If an umpire accidentally counts only five legal deliveries and calls Over in a T20I, is the sixth ball bowled?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15,gemini-x055,general,odi,A bowler pulls a hamstring mid-over in an ODI and cannot continue; who is eligible to bowl the remaining balls?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+nomic_v15,gemini-x056,general,test,"During a three-run sprint in a Test match, both batters fail to ground their bats at the same turn; how many runs are deducted?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_pc_2026_10
+nomic_v15,gemini-x057,general,t20i,What is the penalty if batters deliberately try to trick the umpires by running a fake second run in a T20I?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+nomic_v15,gemini-x058,general,odi,What are the minimum and maximum distances allowed from the centre of the pitch to the boundary rope in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+nomic_v15,gemini-x059,general,test,How much run-off space is required between the boundary rope and the perimeter advertising boards in a Test match?,3,0.0,1.0,0.3333333333333333,0.5437713091520254,icc_men_test_pc_2026_10
+nomic_v15,gemini-x060,general,t20i,"A fielder standing inside the rope leaps up, parries a six back into play while airborne, and lands outside the boundary before touching the ball again; is it a six?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15,gemini-x061,general,odi,The batters have completed one run and have not yet crossed on the second when a fielder throws at the stumps and the ball goes for four overthrows; how many runs are scored in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+nomic_v15,gemini-x062,general,t20i,"In a T20I, a lofted drive hits the Spidercam cable above the pitch; what should the umpire call and do any runs count?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+nomic_v15,gemini-x063,general,test,What happens if a batter is distracted by a sudden noise or movement from the crowd while the bowler is running in during a Test match?,,0.0,0.0,0.0,0.0,icc_men_test_pc_2026_10
+nomic_v15,gemini-x064,general,odi,How many degrees of elbow straightening are permitted before a bowler's action is considered illegal in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+nomic_v15,gemini-x065,general,t20i,"Before releasing the ball, the bowler sees the striker advancing and hurls the ball toward the batter's end; is that a No ball in a T20I?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15,gemini-x066,general,test,"In a Test match, what must happen with the bowler's back foot in the delivery stride for the ball to be legal?",3,0.0,1.0,0.3333333333333333,0.5706417189553201,icc_men_test_pc_2026_10
+nomic_v15,gemini-x067,general,odi,Which dismissals can still happen off a No ball in an ODI?,,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+nomic_v15,gemini-x068,format_specific,t20i,"In a T20I, can the captain move fielders around before a Free Hit if the same batter is still on strike and there was no fielding restriction breach?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+nomic_v15,gemini-x069,general,test,"If a delivery in a Test match bounces and goes higher than the batter's head while they are standing upright, how is it judged?",10,0.0,0.0,0.1,0.0,icc_men_test_pc_2026_10
+nomic_v15,gemini-x070,format_specific,test,How are wides judged in a Test match when a spinner bowls into the rough outside a batter's leg stump?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+nomic_v15,gemini-x071,general,t20i,Can a batter be stumped off a Wide delivery in a T20I?,6,0.0,0.0,0.16666666666666666,0.0,icc_men_t20i_pc_2026_10
+nomic_v15,gemini-x072,general,odi,"The ball hits the batter's pad without them playing a shot or trying to dodge it, and rolls to the boundary; are four leg byes awarded in an ODI?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+nomic_v15,gemini-x073,format_specific,t20i,What is the maximum penalty time a player can accumulate for being off the field in a T20I?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+nomic_v15,gemini-x074,format_specific,test,"In a Test match, what is the cap on unexpired penalty time a player can owe after leaving the field?",1,1.0,1.0,1.0,0.8772153153380493,icc_men_test_pc_2026_10
+nomic_v15,gemini-x075,general,odi,"If a batter still has unserved penalty time when their team begins batting in an ODI, after how many wickets can they bat right away?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+nomic_v15,gemini-x076,general,t20i,Are injured batters allowed to use a runner to run between the wickets in a T20I?,,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+nomic_v15,gemini-x077,general,test,When is the wicket-keeper allowed to move in front of the stumps at the striker's end in a Test match?,1,1.0,1.0,1.0,0.9197207891481876,icc_men_test_pc_2026_10
+nomic_v15,gemini-x078,general,odi,A fielder uses their cap to trap a rolling ball inside the boundary during an ODI; what is the penalty?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_odi_pc_2026_10
+nomic_v15,gemini-x079,general,t20i,Where on the field is the fielding team allowed to leave an unused helmet during play in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15,gemini-x080,general,test,How many fielders are allowed behind square on the leg side at the moment of delivery in a Test match?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+nomic_v15,gemini-x081,format_specific,odi,"In a 50-over ODI, how many fielders can stand outside the 30-yard circle during Powerplay 1, Powerplay 2 and Powerplay 3?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+nomic_v15,gemini-x082,format_specific,t20i,"During the first six overs of a 20-over T20I innings, how many fielders are permitted outside the inner circle?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15,gemini-x083,format_specific,t20i,"After the Powerplay ends in a T20I, what is the maximum number of fielders allowed outside the 30-yard ring?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15,gemini-x084,general,test,"If a bail falls off the top of the stumps and gets wedged between two stumps in a Test match, is the wicket considered broken?",4,0.0,1.0,0.25,0.5012658353418871,icc_men_test_pc_2026_10
+nomic_v15,gemini-x085,general,odi,"A batter dives for their crease, grounds their bat past the line, and then their bat bounces into the air right as the bails are whipped off; are they Run out in an ODI?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+nomic_v15,gemini-x086,general,t20i,Can the fielding captain take back an appeal after the umpire has already given the batter out in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15,gemini-x087,general,test,When is a catch officially considered completed by a fielder in a Test match?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+nomic_v15,gemini-x088,general,odi,"After edging a ball onto their pads, the batter kicks the ball away from rolling onto their stumps in an ODI; are they out Hit the ball twice?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+nomic_v15,gemini-x089,general,t20i,"In a T20I, a batter loses their balance after playing a shot and knocks the bails off while trying to steady themselves; is that Hit wicket?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+nomic_v15,gemini-x090,general,test,"Under the LBW rule in a Test match, when can a batter be given out if the ball hits their pad outside the line of off stump?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+nomic_v15,gemini-x091,general,odi,"While running a single in an ODI, the batter veers sharply across the fielder's throw without good reason and blocks the ball; what is the decision?",,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+nomic_v15,gemini-x092,general,t20i,Up to what exact moment in the bowling action can a bowler run out the non-striker for backing up too far in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15,gemini-x093,format_specific,t20i,How long does an incoming batter have to be ready to face the next delivery before being Timed out in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15,gemini-x094,general,test,What happens if the umpires spot a fielder applying saliva to the ball during a Test match?,7,0.0,0.0,0.14285714285714285,0.0,icc_men_test_pc_2026_10
+nomic_v15,gemini-x095,format_specific,t20i,How many fast short-pitched deliveries above shoulder height is a bowler allowed per over in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15,gemini-x096,format_specific,odi,How many bouncers above the batter's shoulder can a bowler deliver in a single over of an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+nomic_v15,gemini-x097,general,t20i,"In a T20I, how many seconds does the fielding team have to be ready to start the next over once the previous over finishes?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15,gemini-x098,general,odi,What is the time window for a player to signal a 'T' for a DRS review after the ball goes dead in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+nomic_v15,gemini-x099,format_specific,test,How many unsuccessful DRS player reviews does each team get per innings in a Test match?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+nomic_v15,gemini-x100,format_specific,t20i,"If a Super Over in a T20I is also tied and another Super Over is played, can a batter who got out in the first Super Over bat again?",2,0.0,1.0,0.5,0.6934264036172708,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,gemini-x001,format_specific,t20i,How many backup fielders can each captain list on the team sheet before the coin toss in a T20I?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,gemini-x002,format_specific,test,"In a Test match, what is the deadline for lodging a formal request to bring in a concussion substitute after a head blow?",1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+nomic_v15_no_prefix,gemini-x003,general,odi,"If a concussed player had already received an official caution or penalty minutes, does the substitute take those on in an ODI?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+nomic_v15_no_prefix,gemini-x004,general,t20i,Can a team appeal if the Match Referee turns down their concussion sub application in a T20I?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,gemini-x005,format_specific,test,"In a Test match, how early before the scheduled start on day one must the officials arrive at the stadium?",1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+nomic_v15_no_prefix,gemini-x006,general,odi,Are teams allowed to veto the appointment of an on-field official assigned to their ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+nomic_v15_no_prefix,gemini-x007,general,t20i,Does a wet outfield or damp ball automatically mean conditions are unsafe or unfit to continue a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,gemini-x008,general,odi,"If a stadium roof casts a dark shadow across the strip during an ODI, should the officials halt play?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+nomic_v15_no_prefix,gemini-x009,general,test,Who has the final say on whether to restart or call off a Test match after a crowd invasion or security threat?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+nomic_v15_no_prefix,gemini-x010,general,t20i,"If the square-leg umpire wants to stand on the off side instead of the leg side in a T20I, who needs to be told?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,gemini-x011,format_specific,odi,How does an umpire signal a Free Hit to the scorers in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+nomic_v15_no_prefix,gemini-x012,general,test,What is the permitted weight range for a brand-new cricket ball in Test matches?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+nomic_v15_no_prefix,gemini-x013,format_specific,odi,"How many new balls are used per innings in a standard 50-over ODI, and when is one of them discarded?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+nomic_v15_no_prefix,gemini-x014,format_specific,test,After how many overs can the bowling captain ask for a second new ball in a Test match?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+nomic_v15_no_prefix,gemini-x015,format_specific,test,"In a Test match, if the ball is lost after 115 overs have been bowled with it, what kind of ball replaces it?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+nomic_v15_no_prefix,gemini-x016,general,t20i,What is the maximum allowed length of a cricket bat from top to bottom in T20Is?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,gemini-x017,general,odi,How thick can a protective toe guard be on a batter's willow in an ODI?,7,0.0,0.0,0.14285714285714285,0.0,icc_men_odi_pc_2026_10
+nomic_v15_no_prefix,gemini-x018,general,test,What are the exact dimensions of the pitch rectangle in a Test match?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+nomic_v15_no_prefix,gemini-x019,general,t20i,"During an interval in a T20I, who is permitted to actually walk onto the playing surface of the strip?",,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,gemini-x020,format_specific,test,"If a Test pitch becomes too dangerous to continue and cannot be fixed, how is the match recorded?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+nomic_v15_no_prefix,gemini-x021,general,odi,Are ground staff allowed to use PVA glue when preparing a pitch for an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+nomic_v15_no_prefix,gemini-x022,general,t20i,How far in front of the bowling crease is the popping crease marked in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,gemini-x023,general,test,What is the required width of a set of three stumps in a Test match?,4,0.0,1.0,0.25,0.2640681225725909,icc_men_test_4day_pc_2026_10
+nomic_v15_no_prefix,gemini-x024,general,odi,"If strong wind keeps blowing the bails off in an ODI, can the umpires play without them at only one end?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+nomic_v15_no_prefix,gemini-x025,format_specific,t20i,For how many minutes can the batting captain ask to have the pitch rolled before the second innings of a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,gemini-x026,general,test,Can the ground staff sprinkle water on the match pitch during an interval in a Test match?,4,0.0,1.0,0.25,0.2640681225725909,icc_men_test_4day_pc_2026_10
+nomic_v15_no_prefix,gemini-x027,general,odi,How long before the scheduled start of play must sun covers or hessian be taken off the pitch in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+nomic_v15_no_prefix,gemini-x028,format_specific,test,What is the standard length of the lunch break in a Test match?,2,0.0,1.0,0.5,0.6509209298071326,icc_men_test_pc_2026_10
+nomic_v15_no_prefix,gemini-x029,format_specific,t20i,How long is the break between the two innings of a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,gemini-x030,format_specific,test,"In a Test match, if the 9th wicket falls two minutes before the scheduled tea break, what happens to the interval?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+nomic_v15_no_prefix,gemini-x031,format_specific,t20i,"In a rain-shortened T20I where each side only gets 14 overs, is there a scheduled drinks break?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,gemini-x032,general,odi,"At the start of a drinks interval in an ODI, do the umpires take the bails off the stumps?",3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+nomic_v15_no_prefix,gemini-x033,format_specific,test,How many hours of play are scheduled per day in a five-day Test match?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_test_4day_pc_2026_10
+nomic_v15_no_prefix,gemini-x034,format_specific,test,What is the daily scheduled playing time in a four-day Test match?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_test_4day_pc_2026_10
+nomic_v15_no_prefix,gemini-x035,format_specific,test,"On days 1 to 4 of a five-day Test, what is the minimum number of overs required to be bowled each day?",7,0.0,0.0,0.14285714285714285,0.0,icc_men_test_4day_pc_2026_10
+nomic_v15_no_prefix,gemini-x036,format_specific,test,"In a four-day Test match, what is the minimum daily over target on days 1, 2 and 3?",1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+nomic_v15_no_prefix,gemini-x037,format_specific,test,"When rain causes a delay in a four-day Test, what is the maximum extra time that can be added on that same day?",1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+nomic_v15_no_prefix,gemini-x038,format_specific,test,"If rain washes out an hour on day two of a five-day Test and it cannot be recovered that evening, how much make-up time can be added to subsequent days?",3,0.0,1.0,0.3333333333333333,0.5,icc_men_test_4day_pc_2026_10
+nomic_v15_no_prefix,gemini-x039,format_specific,test,"In a four-day Test, if rain prevents play and time cannot be made up on the same day, is extra time added to later days?",1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+nomic_v15_no_prefix,gemini-x040,format_specific,odi,What minimum over rate per hour must the fielding team maintain in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+nomic_v15_no_prefix,gemini-x041,format_specific,test,"In a Test match, how much time allowance is given per wicket taken when calculating the fielding team's over rate?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+nomic_v15_no_prefix,gemini-x042,format_specific,t20i,"When calculating over rates in a T20I, what extra time allowance is granted for wickets falling late in the innings?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,gemini-x043,format_specific,test,"In the final hour of a Test match, how many overs must be bowled as a minimum if there are no interruptions?",4,0.0,1.0,0.25,0.2640681225725909,icc_men_test_pc_2026_10
+nomic_v15_no_prefix,gemini-x044,general,t20i,"Once the winning captain tells the opposing skipper and umpires whether they will bat or bowl at the toss in a T20I, can they change their mind?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,gemini-x045,format_specific,odi,"In a rain-affected ODI, what is the fewest overs the chasing side must have the chance to face for a valid result?",,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+nomic_v15_no_prefix,gemini-x046,format_specific,t20i,"In a T20I, what is the minimum number of overs needed in the second innings for a result to stand?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,gemini-x047,format_specific,odi,What happens in an ODI if the bowling team fails to start the final over before the scheduled cut-off time?,,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+nomic_v15_no_prefix,gemini-x048,format_specific,t20i,"In a T20I shortened to 8 overs per side because of rain, what is the maximum overs any single bowler can bowl?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,gemini-x049,format_specific,test,What first-innings lead is required to enforce the follow-on in a five-day Test match?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_4day_pc_2026_10
+nomic_v15_no_prefix,gemini-x050,format_specific,test,How big a first-innings lead does a team need to make the opposition bat again in a four-day Test?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+nomic_v15_no_prefix,gemini-x051,format_specific,test,"Can a captain forfeit their side's innings in a Test match, and if so, when must they do it?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+nomic_v15_no_prefix,gemini-x052,format_specific,t20i,"If a T20I ends with both sides level on runs, how is the winner decided?",6,0.0,0.0,0.16666666666666666,0.0,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,gemini-x053,format_specific,odi,"In an ODI tournament table, if a team is bowled out in 42 overs, how is their net run rate calculated?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+nomic_v15_no_prefix,gemini-x054,general,t20i,"If an umpire accidentally counts only five legal deliveries and calls Over in a T20I, is the sixth ball bowled?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,gemini-x055,general,odi,A bowler pulls a hamstring mid-over in an ODI and cannot continue; who is eligible to bowl the remaining balls?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+nomic_v15_no_prefix,gemini-x056,general,test,"During a three-run sprint in a Test match, both batters fail to ground their bats at the same turn; how many runs are deducted?",,0.0,0.0,0.0,0.0,icc_men_test_4day_pc_2026_10
+nomic_v15_no_prefix,gemini-x057,general,t20i,What is the penalty if batters deliberately try to trick the umpires by running a fake second run in a T20I?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,gemini-x058,general,odi,What are the minimum and maximum distances allowed from the centre of the pitch to the boundary rope in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+nomic_v15_no_prefix,gemini-x059,general,test,How much run-off space is required between the boundary rope and the perimeter advertising boards in a Test match?,1,1.0,1.0,1.0,0.9197207891481876,icc_men_test_pc_2026_10
+nomic_v15_no_prefix,gemini-x060,general,t20i,"A fielder standing inside the rope leaps up, parries a six back into play while airborne, and lands outside the boundary before touching the ball again; is it a six?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,gemini-x061,general,odi,The batters have completed one run and have not yet crossed on the second when a fielder throws at the stumps and the ball goes for four overthrows; how many runs are scored in an ODI?,,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+nomic_v15_no_prefix,gemini-x062,general,t20i,"In a T20I, a lofted drive hits the Spidercam cable above the pitch; what should the umpire call and do any runs count?",7,0.0,0.0,0.14285714285714285,0.0,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,gemini-x063,general,test,What happens if a batter is distracted by a sudden noise or movement from the crowd while the bowler is running in during a Test match?,,0.0,0.0,0.0,0.0,icc_men_test_pc_2026_10
+nomic_v15_no_prefix,gemini-x064,general,odi,How many degrees of elbow straightening are permitted before a bowler's action is considered illegal in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+nomic_v15_no_prefix,gemini-x065,general,t20i,"Before releasing the ball, the bowler sees the striker advancing and hurls the ball toward the batter's end; is that a No ball in a T20I?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,gemini-x066,general,test,"In a Test match, what must happen with the bowler's back foot in the delivery stride for the ball to be legal?",2,0.0,1.0,0.5,0.6240505200038379,icc_men_test_pc_2026_10
+nomic_v15_no_prefix,gemini-x067,general,odi,Which dismissals can still happen off a No ball in an ODI?,,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+nomic_v15_no_prefix,gemini-x068,format_specific,t20i,"In a T20I, can the captain move fielders around before a Free Hit if the same batter is still on strike and there was no fielding restriction breach?",8,0.0,0.0,0.125,0.0,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,gemini-x069,general,test,"If a delivery in a Test match bounces and goes higher than the batter's head while they are standing upright, how is it judged?",,0.0,0.0,0.0,0.0,icc_men_test_pc_2026_10
+nomic_v15_no_prefix,gemini-x070,format_specific,test,How are wides judged in a Test match when a spinner bowls into the rough outside a batter's leg stump?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+nomic_v15_no_prefix,gemini-x071,general,t20i,Can a batter be stumped off a Wide delivery in a T20I?,5,0.0,1.0,0.2,0.38685280723454163,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,gemini-x072,general,odi,"The ball hits the batter's pad without them playing a shot or trying to dodge it, and rolls to the boundary; are four leg byes awarded in an ODI?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+nomic_v15_no_prefix,gemini-x073,format_specific,t20i,What is the maximum penalty time a player can accumulate for being off the field in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,gemini-x074,format_specific,test,"In a Test match, what is the cap on unexpired penalty time a player can owe after leaving the field?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+nomic_v15_no_prefix,gemini-x075,general,odi,"If a batter still has unserved penalty time when their team begins batting in an ODI, after how many wickets can they bat right away?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+nomic_v15_no_prefix,gemini-x076,general,t20i,Are injured batters allowed to use a runner to run between the wickets in a T20I?,5,0.0,1.0,0.2,0.38685280723454163,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,gemini-x077,general,test,When is the wicket-keeper allowed to move in front of the stumps at the striker's end in a Test match?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+nomic_v15_no_prefix,gemini-x078,general,odi,A fielder uses their cap to trap a rolling ball inside the boundary during an ODI; what is the penalty?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_odi_pc_2026_10
+nomic_v15_no_prefix,gemini-x079,general,t20i,Where on the field is the fielding team allowed to leave an unused helmet during play in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,gemini-x080,general,test,How many fielders are allowed behind square on the leg side at the moment of delivery in a Test match?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+nomic_v15_no_prefix,gemini-x081,format_specific,odi,"In a 50-over ODI, how many fielders can stand outside the 30-yard circle during Powerplay 1, Powerplay 2 and Powerplay 3?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+nomic_v15_no_prefix,gemini-x082,format_specific,t20i,"During the first six overs of a 20-over T20I innings, how many fielders are permitted outside the inner circle?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,gemini-x083,format_specific,t20i,"After the Powerplay ends in a T20I, what is the maximum number of fielders allowed outside the 30-yard ring?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,gemini-x084,general,test,"If a bail falls off the top of the stumps and gets wedged between two stumps in a Test match, is the wicket considered broken?",5,0.0,1.0,0.2,0.23719771276929622,icc_men_test_pc_2026_10
+nomic_v15_no_prefix,gemini-x085,general,odi,"A batter dives for their crease, grounds their bat past the line, and then their bat bounces into the air right as the bails are whipped off; are they Run out in an ODI?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+nomic_v15_no_prefix,gemini-x086,general,t20i,Can the fielding captain take back an appeal after the umpire has already given the batter out in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,gemini-x087,general,test,When is a catch officially considered completed by a fielder in a Test match?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+nomic_v15_no_prefix,gemini-x088,general,odi,"After edging a ball onto their pads, the batter kicks the ball away from rolling onto their stumps in an ODI; are they out Hit the ball twice?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+nomic_v15_no_prefix,gemini-x089,general,t20i,"In a T20I, a batter loses their balance after playing a shot and knocks the bails off while trying to steady themselves; is that Hit wicket?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,gemini-x090,general,test,"Under the LBW rule in a Test match, when can a batter be given out if the ball hits their pad outside the line of off stump?",1,1.0,1.0,1.0,0.8772153153380493,icc_men_test_pc_2026_10
+nomic_v15_no_prefix,gemini-x091,general,odi,"While running a single in an ODI, the batter veers sharply across the fielder's throw without good reason and blocks the ball; what is the decision?",7,0.0,0.0,0.14285714285714285,0.0,icc_men_odi_pc_2026_10
+nomic_v15_no_prefix,gemini-x092,general,t20i,Up to what exact moment in the bowling action can a bowler run out the non-striker for backing up too far in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,gemini-x093,format_specific,t20i,How long does an incoming batter have to be ready to face the next delivery before being Timed out in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,gemini-x094,general,test,What happens if the umpires spot a fielder applying saliva to the ball during a Test match?,2,0.0,1.0,0.5,0.6934264036172708,icc_men_test_pc_2026_10
+nomic_v15_no_prefix,gemini-x095,format_specific,t20i,How many fast short-pitched deliveries above shoulder height is a bowler allowed per over in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,gemini-x096,format_specific,odi,How many bouncers above the batter's shoulder can a bowler deliver in a single over of an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+nomic_v15_no_prefix,gemini-x097,general,t20i,"In a T20I, how many seconds does the fielding team have to be ready to start the next over once the previous over finishes?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+nomic_v15_no_prefix,gemini-x098,general,odi,What is the time window for a player to signal a 'T' for a DRS review after the ball goes dead in an ODI?,5,0.0,1.0,0.2,0.38685280723454163,icc_men_odi_pc_2026_10
+nomic_v15_no_prefix,gemini-x099,format_specific,test,How many unsuccessful DRS player reviews does each team get per innings in a Test match?,5,0.0,1.0,0.2,0.23719771276929622,icc_men_test_4day_pc_2026_10
+nomic_v15_no_prefix,gemini-x100,format_specific,t20i,"If a Super Over in a T20I is also tied and another Super Over is played, can a batter who got out in the first Super Over bat again?",2,0.0,1.0,0.5,0.6934264036172708,icc_men_t20i_pc_2026_10

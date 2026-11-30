@@ -1,0 +1,901 @@
+variant,id,kind,format,question,first_relevant_rank,hit@1,hit@5,rr,ndcg@5,top1_doc
+dense,chatgpt-x001,format_specific,t20i,How many minutes long is the break between the two innings in a T20I?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+dense,chatgpt-x002,format_specific,t20i,"In a T20I, how long is the single drinks break each side gets during its innings?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+dense,chatgpt-x003,format_specific,t20i,"How long should each half of a T20I be, in playing time, under the hours of play rule?",5,0.0,1.0,0.2,0.38685280723454163,icc_men_t20i_pc_2026_10
+dense,chatgpt-x004,format_specific,t20i,What's the slowest over rate per hour a T20I fielding side is expected to stay above?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+dense,chatgpt-x005,format_specific,t20i,How many overs does each team face in a T20I when there's no rain or other disruption?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+dense,chatgpt-x006,format_specific,t20i,What's the most overs one bowler can send down in a full T20I innings?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+dense,chatgpt-x007,format_specific,t20i,Rain cuts both T20I innings down to eight overs a side. How many can one bowler bowl?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+dense,chatgpt-x008,format_specific,t20i,What's the minimum number of overs each side must have batted for a T20I to produce a result?,5,0.0,1.0,0.2,0.38685280723454163,icc_men_t20i_pc_2026_10
+dense,chatgpt-x009,format_specific,t20i,How many overs of fielding restrictions apply at the start of each innings in a T20I?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+dense,chatgpt-x010,format_specific,t20i,It's the third over of a T20I innings. How many fielders can be outside the 30-yard circle when the ball is bowled?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+dense,chatgpt-x011,format_specific,t20i,"Once the powerplay is over in a T20I, what's the cap on fielders outside the circle?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+dense,chatgpt-x012,format_specific,t20i,A T20I fielding side is behind the clock and misses the cut-off time for starting the next over. How does that restrict their field for the rest of the innings?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+dense,chatgpt-x013,format_specific,t20i,"After a wicket falls in a T20I, how long does the incoming batter have to be ready to face?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+dense,chatgpt-x014,general,t20i,Within what window before the scheduled start must the captains do the coin toss in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+dense,chatgpt-x015,general,t20i,"The captain who won the toss in a T20I said he'd bowl, then changes his mind after another look at the pitch. Can he switch?",3,0.0,1.0,0.3333333333333333,0.5,icc_men_t20i_pc_2026_10
+dense,chatgpt-x016,general,t20i,What gesture does a player make to ask for a DRS review in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+dense,chatgpt-x017,general,t20i,"In a T20I review of a not-out LBW, beyond what distance from the stumps does the impact point alone keep the not-out call standing even if the ball is hitting?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+dense,chatgpt-x018,general,t20i,How many legal deliveries make up an over in a T20I?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_t20i_pc_2026_10
+dense,chatgpt-x019,general,t20i,"Just before the batter can play at the ball, the bails drop off by themselves without anyone touching them. What does the umpire do?",,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+dense,chatgpt-x020,general,t20i,The bowler lets the ball slip out of his hand by accident in the middle of his run-up. What should the umpire call?,,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+dense,chatgpt-x021,general,t20i,How much can a bowler's arm straighten during delivery before the action is treated as illegal?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+dense,chatgpt-x022,general,t20i,A bowler lands with his toes lifted in the air but just behind the popping crease. Is his front-foot landing legal?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+dense,chatgpt-x023,general,t20i,What happens if a delivery pitches twice before it gets to the batter?,,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+dense,chatgpt-x024,general,t20i,"If a ball could be called both a wide and a no-ball, which call wins?",3,0.0,1.0,0.3333333333333333,0.5,icc_men_t20i_pc_2026_10
+dense,chatgpt-x025,general,t20i,What does the umpire do with their arm to show it's a free hit?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_t20i_pc_2026_10
+dense,chatgpt-x026,general,t20i,"On a free hit in a T20I, can the batter be given out stumped?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+dense,chatgpt-x027,general,t20i,A short ball bounces and sails over the head of a batter standing upright in his crease. Is it a wide?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+dense,chatgpt-x028,general,t20i,Can a batter be stumped off a wide ball?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+dense,chatgpt-x029,general,t20i,Where is the fielding side allowed to leave a spare helmet on the ground?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+dense,chatgpt-x030,general,t20i,How many fielders can stand on the leg side at the moment the bowler delivers?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+dense,chatgpt-x031,general,t20i,"The ball hits the batter's pad high, above bail height, but in line with the stumps and heading for them. Can that still be LBW?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+dense,chatgpt-x032,general,t20i,A batter's foot knocks off a bail while he scrambles to avoid being stumped. Is he out hit wicket?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_t20i_pc_2026_10
+dense,chatgpt-x033,general,t20i,"The batter hits the ball, it brushes the umpire, and then a fielder holds it. Is that a fair catch?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+dense,chatgpt-x034,general,t20i,How far on each side of the pitch do the covers have to extend?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+dense,chatgpt-x035,general,t20i,How early before the scheduled start do the covers have to come off if it isn't raining?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+dense,chatgpt-x036,format_specific,odi,How often are drinks breaks taken in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+dense,chatgpt-x037,format_specific,odi,"In an ODI, how long is each of the two playing sessions meant to last, and what's the gap between them?",6,0.0,0.0,0.16666666666666666,0.0,icc_men_odi_pc_2026_10
+dense,chatgpt-x038,format_specific,odi,What over rate per hour must an ODI fielding side maintain?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+dense,chatgpt-x039,format_specific,odi,How frequently does the third umpire have to report the fielding side's over-rate position in an ODI?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+dense,chatgpt-x040,format_specific,odi,How many overs does each side get in a complete ODI?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_odi_pc_2026_10
+dense,chatgpt-x041,format_specific,odi,"After a rain delay, what's the fewest overs the chasing side must face for an ODI to count as a match?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+dense,chatgpt-x042,format_specific,odi,"In a 50-over ODI innings, which overs make up the first powerplay?",5,0.0,1.0,0.2,0.38685280723454163,icc_men_odi_pc_2026_10
+dense,chatgpt-x043,format_specific,odi,Which overs of a 50-over ODI innings are covered by the final powerplay?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+dense,chatgpt-x044,format_specific,odi,"During the middle overs of an ODI, how many fielders may stand outside the fielding circle?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+dense,chatgpt-x045,format_specific,odi,How many unsuccessful DRS reviews can each ODI team use per innings?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+dense,chatgpt-x046,general,odi,How close to the scheduled start of an ODI can the toss take place at the very latest?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+dense,chatgpt-x047,general,odi,Can a fielder knock the bails off with his bare hand if the ball isn't in that hand?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+dense,chatgpt-x048,general,odi,One bail has already fallen off. What does a fielder need to do to break the wicket?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+dense,chatgpt-x049,general,odi,"Both batters are standing in the same crease, then one of them runs off. Whose crease is it now?",4,0.0,1.0,0.25,0.43067655807339306,icc_men_odi_pc_2026_10
+dense,chatgpt-x050,general,odi,How late can the fielding side still appeal after a delivery?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_odi_pc_2026_10
+dense,chatgpt-x051,general,odi,Which umpire gives the decision on a stumping appeal?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+dense,chatgpt-x052,general,odi,"A batter's stumps are hit, but he'd also have been out another way on that ball. Which dismissal is recorded?",,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+dense,chatgpt-x053,general,odi,"If a batter is both caught and could be given out another way, which dismissal goes in the book?",7,0.0,0.0,0.14285714285714285,0.0,icc_men_odi_pc_2026_10
+dense,chatgpt-x054,general,odi,A batter plays the ball a second time just to protect his stumps. Can the batters run?,6,0.0,0.0,0.16666666666666666,0.0,icc_men_odi_pc_2026_10
+dense,chatgpt-x055,general,odi,Can a batter be given out LBW off a no-ball?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+dense,chatgpt-x056,general,odi,"The ball pitches outside leg stump, then hits the batter's pad in front of the stumps. Can that be LBW?",3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+dense,chatgpt-x057,general,odi,What happens to the ball after a no-ball in an ODI?,,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+dense,chatgpt-x058,general,odi,A no-ball has just been bowled. Can the fielding captain rearrange his fielders for the free hit?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+dense,chatgpt-x059,general,odi,Where must a bowler's back foot land in his delivery stride?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+dense,chatgpt-x060,general,odi,Which umpire signals no-ball when a fielding restriction is broken in an ODI?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+dense,chatgpt-x061,general,odi,How many seconds does a player have to ask for a DRS review once the ball is dead?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+dense,chatgpt-x062,general,odi,"If a DRS LBW review comes back as umpire's call, does the team lose a review?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+dense,chatgpt-x063,general,odi,"A team asks for DRS on a not-out call, but the replay shows the delivery was a no-ball. Does that use up one of their reviews?",,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+dense,chatgpt-x064,general,odi,"When the third umpire can't tell anything conclusive from the replays, which decision stands?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+dense,chatgpt-x065,general,odi,A batter was dismissed in the first super over and it ends level. Can he bat in the next one?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+dense,chatgpt-x066,format_specific,test,"In a five-day Test, what's the minimum number of overs targeted on each day except the last?",7,0.0,0.0,0.14285714285714285,0.0,icc_men_test_4day_pc_2026_10
+dense,chatgpt-x067,format_specific,test,How many overs should a four-day Test aim to bowl on each day apart from the final day?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+dense,chatgpt-x068,format_specific,test,What's the minimum overs requirement on the final day of a five-day Test?,6,0.0,0.0,0.16666666666666666,0.0,icc_men_test_4day_pc_2026_10
+dense,chatgpt-x069,format_specific,test,"In a four-day Test, how many overs must be bowled at minimum on the final day?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_4day_pc_2026_10
+dense,chatgpt-x070,format_specific,test,"In a five-day Test, how big a first-innings lead lets the side batting first make the other team follow on?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_4day_pc_2026_10
+dense,chatgpt-x071,format_specific,test,What lead do you need in a four-day Test to enforce the follow-on?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+dense,chatgpt-x072,format_specific,test,How many hours of scheduled play are there each day in a four-day Test?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_4day_pc_2026_10
+dense,chatgpt-x073,format_specific,test,"In a five-day Test, how long does play have to be suspended on a day before the minimum overs start being reduced?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+dense,chatgpt-x074,format_specific,test,"In a four-day Test, how much lost time on a single day triggers a cut to the minimum overs?",1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+dense,chatgpt-x075,format_specific,test,"If play is lost on one day of a four-day Test, is extra time added to the following days to make it up?",1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+dense,chatgpt-x076,general,test,What's the heaviest a new ball can legally weigh in grams?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+dense,chatgpt-x077,general,test,What's the biggest circumference allowed for a new ball?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+dense,chatgpt-x078,general,test,Can a bat's blade be made partly out of anything other than timber?,7,0.0,0.0,0.14285714285714285,0.0,icc_men_test_4day_pc_2026_10
+dense,chatgpt-x079,general,test,"How long can a bat be at most, in centimetres?",1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+dense,chatgpt-x080,general,test,What share of the bat's overall length can the handle make up at most?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+dense,chatgpt-x081,general,test,How thick can the protective material on the toe of the blade be?,3,0.0,1.0,0.3333333333333333,0.5437713091520254,icc_men_test_pc_2026_10
+dense,chatgpt-x082,general,test,How long is the pitch in metres?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+dense,chatgpt-x083,general,test,Can anyone walk across the pitch area in spiked shoes during an interval?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+dense,chatgpt-x084,general,test,A player starts bouncing a ball on the pitch during the lunch break. Is that allowed?,8,0.0,0.0,0.125,0.0,icc_men_test_4day_pc_2026_10
+dense,chatgpt-x085,general,test,A wicket falls two minutes before the scheduled tea break. Does the break start straight away?,,0.0,0.0,0.0,0.0,icc_men_test_pc_2026_10
+dense,chatgpt-x086,general,test,The chasing side needs three to win and hits a four after the batters have run one. How much of that boundary is credited?,2,0.0,1.0,0.5,0.6934264036172708,icc_men_test_4day_pc_2026_10
+dense,chatgpt-x087,general,test,"A catch is taken after the batters have crossed once, and the team still wouldn't have enough without those runs. Do those runs count towards the winning total?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+dense,chatgpt-x088,general,test,Who decides whether the pitch is fit to play on?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+dense,chatgpt-x089,general,test,"A captain declares, then wants to take it back. Can he?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+dense,chatgpt-x090,general,test,The team defending a total wins a Test. How is the margin of victory stated?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+dense,chatgpt-x091,format_specific,test,"In a Test, how many overs old must the ball be before the fielding captain can ask for a replacement?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+dense,chatgpt-x092,format_specific,test,A Test ball is lost after 115 overs. What does it get replaced with?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+dense,chatgpt-x093,format_specific,test,How long is the lunch break in a Test?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+dense,chatgpt-x094,format_specific,test,How long does the tea break last in Test cricket?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+dense,chatgpt-x095,format_specific,test,How long is the gap between the two innings in a Test?,3,0.0,1.0,0.3333333333333333,0.5706417189553201,icc_men_test_4day_pc_2026_10
+dense,chatgpt-x096,format_specific,test,What's the longest a drinks break can run in a Test?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+dense,chatgpt-x097,format_specific,test,How many drinks breaks are scheduled in each Test session?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+dense,chatgpt-x098,format_specific,test,Can the players take drinks in the final hour of a Test?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+dense,chatgpt-x099,format_specific,test,"At the end of a Test day, how much extra playing time can the umpires add if a result is still possible?",1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+dense,chatgpt-x100,format_specific,test,Under what circumstances does a Test end level as a tie?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+bm25,chatgpt-x001,format_specific,t20i,How many minutes long is the break between the two innings in a T20I?,,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+bm25,chatgpt-x002,format_specific,t20i,"In a T20I, how long is the single drinks break each side gets during its innings?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+bm25,chatgpt-x003,format_specific,t20i,"How long should each half of a T20I be, in playing time, under the hours of play rule?",,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+bm25,chatgpt-x004,format_specific,t20i,What's the slowest over rate per hour a T20I fielding side is expected to stay above?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bm25,chatgpt-x005,format_specific,t20i,How many overs does each team face in a T20I when there's no rain or other disruption?,9,0.0,0.0,0.1111111111111111,0.0,icc_men_t20i_pc_2026_10
+bm25,chatgpt-x006,format_specific,t20i,What's the most overs one bowler can send down in a full T20I innings?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bm25,chatgpt-x007,format_specific,t20i,Rain cuts both T20I innings down to eight overs a side. How many can one bowler bowl?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_t20i_pc_2026_10
+bm25,chatgpt-x008,format_specific,t20i,What's the minimum number of overs each side must have batted for a T20I to produce a result?,7,0.0,0.0,0.14285714285714285,0.0,icc_men_t20i_pc_2026_10
+bm25,chatgpt-x009,format_specific,t20i,How many overs of fielding restrictions apply at the start of each innings in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bm25,chatgpt-x010,format_specific,t20i,It's the third over of a T20I innings. How many fielders can be outside the 30-yard circle when the ball is bowled?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bm25,chatgpt-x011,format_specific,t20i,"Once the powerplay is over in a T20I, what's the cap on fielders outside the circle?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bm25,chatgpt-x012,format_specific,t20i,A T20I fielding side is behind the clock and misses the cut-off time for starting the next over. How does that restrict their field for the rest of the innings?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_t20i_pc_2026_10
+bm25,chatgpt-x013,format_specific,t20i,"After a wicket falls in a T20I, how long does the incoming batter have to be ready to face?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bm25,chatgpt-x014,general,t20i,Within what window before the scheduled start must the captains do the coin toss in a T20I?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+bm25,chatgpt-x015,general,t20i,"The captain who won the toss in a T20I said he'd bowl, then changes his mind after another look at the pitch. Can he switch?",4,0.0,1.0,0.25,0.43067655807339306,icc_men_t20i_pc_2026_10
+bm25,chatgpt-x016,general,t20i,What gesture does a player make to ask for a DRS review in a T20I?,7,0.0,0.0,0.14285714285714285,0.0,icc_men_t20i_pc_2026_10
+bm25,chatgpt-x017,general,t20i,"In a T20I review of a not-out LBW, beyond what distance from the stumps does the impact point alone keep the not-out call standing even if the ball is hitting?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bm25,chatgpt-x018,general,t20i,How many legal deliveries make up an over in a T20I?,,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+bm25,chatgpt-x019,general,t20i,"Just before the batter can play at the ball, the bails drop off by themselves without anyone touching them. What does the umpire do?",,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+bm25,chatgpt-x020,general,t20i,The bowler lets the ball slip out of his hand by accident in the middle of his run-up. What should the umpire call?,,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+bm25,chatgpt-x021,general,t20i,How much can a bowler's arm straighten during delivery before the action is treated as illegal?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bm25,chatgpt-x022,general,t20i,A bowler lands with his toes lifted in the air but just behind the popping crease. Is his front-foot landing legal?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bm25,chatgpt-x023,general,t20i,What happens if a delivery pitches twice before it gets to the batter?,,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+bm25,chatgpt-x024,general,t20i,"If a ball could be called both a wide and a no-ball, which call wins?",5,0.0,1.0,0.2,0.38685280723454163,icc_men_t20i_pc_2026_10
+bm25,chatgpt-x025,general,t20i,What does the umpire do with their arm to show it's a free hit?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bm25,chatgpt-x026,general,t20i,"On a free hit in a T20I, can the batter be given out stumped?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bm25,chatgpt-x027,general,t20i,A short ball bounces and sails over the head of a batter standing upright in his crease. Is it a wide?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+bm25,chatgpt-x028,general,t20i,Can a batter be stumped off a wide ball?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bm25,chatgpt-x029,general,t20i,Where is the fielding side allowed to leave a spare helmet on the ground?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+bm25,chatgpt-x030,general,t20i,How many fielders can stand on the leg side at the moment the bowler delivers?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_t20i_pc_2026_10
+bm25,chatgpt-x031,general,t20i,"The ball hits the batter's pad high, above bail height, but in line with the stumps and heading for them. Can that still be LBW?",4,0.0,1.0,0.25,0.43067655807339306,icc_men_t20i_pc_2026_10
+bm25,chatgpt-x032,general,t20i,A batter's foot knocks off a bail while he scrambles to avoid being stumped. Is he out hit wicket?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+bm25,chatgpt-x033,general,t20i,"The batter hits the ball, it brushes the umpire, and then a fielder holds it. Is that a fair catch?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bm25,chatgpt-x034,general,t20i,How far on each side of the pitch do the covers have to extend?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bm25,chatgpt-x035,general,t20i,How early before the scheduled start do the covers have to come off if it isn't raining?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+bm25,chatgpt-x036,format_specific,odi,How often are drinks breaks taken in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bm25,chatgpt-x037,format_specific,odi,"In an ODI, how long is each of the two playing sessions meant to last, and what's the gap between them?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bm25,chatgpt-x038,format_specific,odi,What over rate per hour must an ODI fielding side maintain?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bm25,chatgpt-x039,format_specific,odi,How frequently does the third umpire have to report the fielding side's over-rate position in an ODI?,6,0.0,0.0,0.16666666666666666,0.0,icc_men_odi_pc_2026_10
+bm25,chatgpt-x040,format_specific,odi,How many overs does each side get in a complete ODI?,5,0.0,1.0,0.2,0.38685280723454163,icc_men_odi_pc_2026_10
+bm25,chatgpt-x041,format_specific,odi,"After a rain delay, what's the fewest overs the chasing side must face for an ODI to count as a match?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bm25,chatgpt-x042,format_specific,odi,"In a 50-over ODI innings, which overs make up the first powerplay?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bm25,chatgpt-x043,format_specific,odi,Which overs of a 50-over ODI innings are covered by the final powerplay?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bm25,chatgpt-x044,format_specific,odi,"During the middle overs of an ODI, how many fielders may stand outside the fielding circle?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bm25,chatgpt-x045,format_specific,odi,How many unsuccessful DRS reviews can each ODI team use per innings?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_odi_pc_2026_10
+bm25,chatgpt-x046,general,odi,How close to the scheduled start of an ODI can the toss take place at the very latest?,9,0.0,0.0,0.1111111111111111,0.0,icc_men_odi_pc_2026_10
+bm25,chatgpt-x047,general,odi,Can a fielder knock the bails off with his bare hand if the ball isn't in that hand?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bm25,chatgpt-x048,general,odi,One bail has already fallen off. What does a fielder need to do to break the wicket?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+bm25,chatgpt-x049,general,odi,"Both batters are standing in the same crease, then one of them runs off. Whose crease is it now?",,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+bm25,chatgpt-x050,general,odi,How late can the fielding side still appeal after a delivery?,,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+bm25,chatgpt-x051,general,odi,Which umpire gives the decision on a stumping appeal?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_odi_pc_2026_10
+bm25,chatgpt-x052,general,odi,"A batter's stumps are hit, but he'd also have been out another way on that ball. Which dismissal is recorded?",,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+bm25,chatgpt-x053,general,odi,"If a batter is both caught and could be given out another way, which dismissal goes in the book?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+bm25,chatgpt-x054,general,odi,A batter plays the ball a second time just to protect his stumps. Can the batters run?,,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+bm25,chatgpt-x055,general,odi,Can a batter be given out LBW off a no-ball?,,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+bm25,chatgpt-x056,general,odi,"The ball pitches outside leg stump, then hits the batter's pad in front of the stumps. Can that be LBW?",3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+bm25,chatgpt-x057,general,odi,What happens to the ball after a no-ball in an ODI?,,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+bm25,chatgpt-x058,general,odi,A no-ball has just been bowled. Can the fielding captain rearrange his fielders for the free hit?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bm25,chatgpt-x059,general,odi,Where must a bowler's back foot land in his delivery stride?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+bm25,chatgpt-x060,general,odi,Which umpire signals no-ball when a fielding restriction is broken in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bm25,chatgpt-x061,general,odi,How many seconds does a player have to ask for a DRS review once the ball is dead?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+bm25,chatgpt-x062,general,odi,"If a DRS LBW review comes back as umpire's call, does the team lose a review?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bm25,chatgpt-x063,general,odi,"A team asks for DRS on a not-out call, but the replay shows the delivery was a no-ball. Does that use up one of their reviews?",,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+bm25,chatgpt-x064,general,odi,"When the third umpire can't tell anything conclusive from the replays, which decision stands?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bm25,chatgpt-x065,general,odi,A batter was dismissed in the first super over and it ends level. Can he bat in the next one?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+bm25,chatgpt-x066,format_specific,test,"In a five-day Test, what's the minimum number of overs targeted on each day except the last?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_4day_pc_2026_10
+bm25,chatgpt-x067,format_specific,test,How many overs should a four-day Test aim to bowl on each day apart from the final day?,7,0.0,0.0,0.14285714285714285,0.0,icc_men_test_4day_pc_2026_10
+bm25,chatgpt-x068,format_specific,test,What's the minimum overs requirement on the final day of a five-day Test?,,0.0,0.0,0.0,0.0,icc_men_test_4day_pc_2026_10
+bm25,chatgpt-x069,format_specific,test,"In a four-day Test, how many overs must be bowled at minimum on the final day?",3,0.0,1.0,0.3333333333333333,0.5,icc_men_test_4day_pc_2026_10
+bm25,chatgpt-x070,format_specific,test,"In a five-day Test, how big a first-innings lead lets the side batting first make the other team follow on?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_4day_pc_2026_10
+bm25,chatgpt-x071,format_specific,test,What lead do you need in a four-day Test to enforce the follow-on?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+bm25,chatgpt-x072,format_specific,test,How many hours of scheduled play are there each day in a four-day Test?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+bm25,chatgpt-x073,format_specific,test,"In a five-day Test, how long does play have to be suspended on a day before the minimum overs start being reduced?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_4day_pc_2026_10
+bm25,chatgpt-x074,format_specific,test,"In a four-day Test, how much lost time on a single day triggers a cut to the minimum overs?",3,0.0,1.0,0.3333333333333333,0.5,icc_men_test_pc_2026_10
+bm25,chatgpt-x075,format_specific,test,"If play is lost on one day of a four-day Test, is extra time added to the following days to make it up?",3,0.0,1.0,0.3333333333333333,0.5,icc_men_test_pc_2026_10
+bm25,chatgpt-x076,general,test,What's the heaviest a new ball can legally weigh in grams?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+bm25,chatgpt-x077,general,test,What's the biggest circumference allowed for a new ball?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+bm25,chatgpt-x078,general,test,Can a bat's blade be made partly out of anything other than timber?,,0.0,0.0,0.0,0.0,icc_men_test_pc_2026_10
+bm25,chatgpt-x079,general,test,"How long can a bat be at most, in centimetres?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+bm25,chatgpt-x080,general,test,What share of the bat's overall length can the handle make up at most?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+bm25,chatgpt-x081,general,test,How thick can the protective material on the toe of the blade be?,3,0.0,1.0,0.3333333333333333,0.5706417189553201,icc_men_test_pc_2026_10
+bm25,chatgpt-x082,general,test,How long is the pitch in metres?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+bm25,chatgpt-x083,general,test,Can anyone walk across the pitch area in spiked shoes during an interval?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+bm25,chatgpt-x084,general,test,A player starts bouncing a ball on the pitch during the lunch break. Is that allowed?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+bm25,chatgpt-x085,general,test,A wicket falls two minutes before the scheduled tea break. Does the break start straight away?,,0.0,0.0,0.0,0.0,icc_men_test_pc_2026_10
+bm25,chatgpt-x086,general,test,The chasing side needs three to win and hits a four after the batters have run one. How much of that boundary is credited?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+bm25,chatgpt-x087,general,test,"A catch is taken after the batters have crossed once, and the team still wouldn't have enough without those runs. Do those runs count towards the winning total?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+bm25,chatgpt-x088,general,test,Who decides whether the pitch is fit to play on?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+bm25,chatgpt-x089,general,test,"A captain declares, then wants to take it back. Can he?",5,0.0,1.0,0.2,0.23719771276929622,icc_men_test_pc_2026_10
+bm25,chatgpt-x090,general,test,The team defending a total wins a Test. How is the margin of victory stated?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+bm25,chatgpt-x091,format_specific,test,"In a Test, how many overs old must the ball be before the fielding captain can ask for a replacement?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+bm25,chatgpt-x092,format_specific,test,A Test ball is lost after 115 overs. What does it get replaced with?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+bm25,chatgpt-x093,format_specific,test,How long is the lunch break in a Test?,7,0.0,0.0,0.14285714285714285,0.0,icc_men_test_pc_2026_10
+bm25,chatgpt-x094,format_specific,test,How long does the tea break last in Test cricket?,,0.0,0.0,0.0,0.0,icc_men_test_pc_2026_10
+bm25,chatgpt-x095,format_specific,test,How long is the gap between the two innings in a Test?,,0.0,0.0,0.0,0.0,icc_men_test_pc_2026_10
+bm25,chatgpt-x096,format_specific,test,What's the longest a drinks break can run in a Test?,,0.0,0.0,0.0,0.0,icc_men_test_pc_2026_10
+bm25,chatgpt-x097,format_specific,test,How many drinks breaks are scheduled in each Test session?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+bm25,chatgpt-x098,format_specific,test,Can the players take drinks in the final hour of a Test?,1,1.0,1.0,1.0,0.787702056960637,icc_men_test_pc_2026_10
+bm25,chatgpt-x099,format_specific,test,"At the end of a Test day, how much extra playing time can the umpires add if a result is still possible?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+bm25,chatgpt-x100,format_specific,test,Under what circumstances does a Test end level as a tie?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+splade,chatgpt-x001,format_specific,t20i,How many minutes long is the break between the two innings in a T20I?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+splade,chatgpt-x002,format_specific,t20i,"In a T20I, how long is the single drinks break each side gets during its innings?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+splade,chatgpt-x003,format_specific,t20i,"How long should each half of a T20I be, in playing time, under the hours of play rule?",8,0.0,0.0,0.125,0.0,icc_men_t20i_pc_2026_10
+splade,chatgpt-x004,format_specific,t20i,What's the slowest over rate per hour a T20I fielding side is expected to stay above?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+splade,chatgpt-x005,format_specific,t20i,How many overs does each team face in a T20I when there's no rain or other disruption?,,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+splade,chatgpt-x006,format_specific,t20i,What's the most overs one bowler can send down in a full T20I innings?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+splade,chatgpt-x007,format_specific,t20i,Rain cuts both T20I innings down to eight overs a side. How many can one bowler bowl?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+splade,chatgpt-x008,format_specific,t20i,What's the minimum number of overs each side must have batted for a T20I to produce a result?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_t20i_pc_2026_10
+splade,chatgpt-x009,format_specific,t20i,How many overs of fielding restrictions apply at the start of each innings in a T20I?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+splade,chatgpt-x010,format_specific,t20i,It's the third over of a T20I innings. How many fielders can be outside the 30-yard circle when the ball is bowled?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+splade,chatgpt-x011,format_specific,t20i,"Once the powerplay is over in a T20I, what's the cap on fielders outside the circle?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+splade,chatgpt-x012,format_specific,t20i,A T20I fielding side is behind the clock and misses the cut-off time for starting the next over. How does that restrict their field for the rest of the innings?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_t20i_pc_2026_10
+splade,chatgpt-x013,format_specific,t20i,"After a wicket falls in a T20I, how long does the incoming batter have to be ready to face?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+splade,chatgpt-x014,general,t20i,Within what window before the scheduled start must the captains do the coin toss in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+splade,chatgpt-x015,general,t20i,"The captain who won the toss in a T20I said he'd bowl, then changes his mind after another look at the pitch. Can he switch?",3,0.0,1.0,0.3333333333333333,0.5,icc_men_t20i_pc_2026_10
+splade,chatgpt-x016,general,t20i,What gesture does a player make to ask for a DRS review in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+splade,chatgpt-x017,general,t20i,"In a T20I review of a not-out LBW, beyond what distance from the stumps does the impact point alone keep the not-out call standing even if the ball is hitting?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+splade,chatgpt-x018,general,t20i,How many legal deliveries make up an over in a T20I?,,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+splade,chatgpt-x019,general,t20i,"Just before the batter can play at the ball, the bails drop off by themselves without anyone touching them. What does the umpire do?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+splade,chatgpt-x020,general,t20i,The bowler lets the ball slip out of his hand by accident in the middle of his run-up. What should the umpire call?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+splade,chatgpt-x021,general,t20i,How much can a bowler's arm straighten during delivery before the action is treated as illegal?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+splade,chatgpt-x022,general,t20i,A bowler lands with his toes lifted in the air but just behind the popping crease. Is his front-foot landing legal?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+splade,chatgpt-x023,general,t20i,What happens if a delivery pitches twice before it gets to the batter?,9,0.0,0.0,0.1111111111111111,0.0,icc_men_t20i_pc_2026_10
+splade,chatgpt-x024,general,t20i,"If a ball could be called both a wide and a no-ball, which call wins?",4,0.0,1.0,0.25,0.43067655807339306,icc_men_t20i_pc_2026_10
+splade,chatgpt-x025,general,t20i,What does the umpire do with their arm to show it's a free hit?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+splade,chatgpt-x026,general,t20i,"On a free hit in a T20I, can the batter be given out stumped?",,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+splade,chatgpt-x027,general,t20i,A short ball bounces and sails over the head of a batter standing upright in his crease. Is it a wide?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+splade,chatgpt-x028,general,t20i,Can a batter be stumped off a wide ball?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+splade,chatgpt-x029,general,t20i,Where is the fielding side allowed to leave a spare helmet on the ground?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+splade,chatgpt-x030,general,t20i,How many fielders can stand on the leg side at the moment the bowler delivers?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+splade,chatgpt-x031,general,t20i,"The ball hits the batter's pad high, above bail height, but in line with the stumps and heading for them. Can that still be LBW?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+splade,chatgpt-x032,general,t20i,A batter's foot knocks off a bail while he scrambles to avoid being stumped. Is he out hit wicket?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_t20i_pc_2026_10
+splade,chatgpt-x033,general,t20i,"The batter hits the ball, it brushes the umpire, and then a fielder holds it. Is that a fair catch?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+splade,chatgpt-x034,general,t20i,How far on each side of the pitch do the covers have to extend?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+splade,chatgpt-x035,general,t20i,How early before the scheduled start do the covers have to come off if it isn't raining?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+splade,chatgpt-x036,format_specific,odi,How often are drinks breaks taken in an ODI?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+splade,chatgpt-x037,format_specific,odi,"In an ODI, how long is each of the two playing sessions meant to last, and what's the gap between them?",9,0.0,0.0,0.1111111111111111,0.0,icc_men_odi_pc_2026_10
+splade,chatgpt-x038,format_specific,odi,What over rate per hour must an ODI fielding side maintain?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+splade,chatgpt-x039,format_specific,odi,How frequently does the third umpire have to report the fielding side's over-rate position in an ODI?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_odi_pc_2026_10
+splade,chatgpt-x040,format_specific,odi,How many overs does each side get in a complete ODI?,6,0.0,0.0,0.16666666666666666,0.0,icc_men_odi_pc_2026_10
+splade,chatgpt-x041,format_specific,odi,"After a rain delay, what's the fewest overs the chasing side must face for an ODI to count as a match?",4,0.0,1.0,0.25,0.43067655807339306,icc_men_odi_pc_2026_10
+splade,chatgpt-x042,format_specific,odi,"In a 50-over ODI innings, which overs make up the first powerplay?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+splade,chatgpt-x043,format_specific,odi,Which overs of a 50-over ODI innings are covered by the final powerplay?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+splade,chatgpt-x044,format_specific,odi,"During the middle overs of an ODI, how many fielders may stand outside the fielding circle?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+splade,chatgpt-x045,format_specific,odi,How many unsuccessful DRS reviews can each ODI team use per innings?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+splade,chatgpt-x046,general,odi,How close to the scheduled start of an ODI can the toss take place at the very latest?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+splade,chatgpt-x047,general,odi,Can a fielder knock the bails off with his bare hand if the ball isn't in that hand?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+splade,chatgpt-x048,general,odi,One bail has already fallen off. What does a fielder need to do to break the wicket?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+splade,chatgpt-x049,general,odi,"Both batters are standing in the same crease, then one of them runs off. Whose crease is it now?",8,0.0,0.0,0.125,0.0,icc_men_odi_pc_2026_10
+splade,chatgpt-x050,general,odi,How late can the fielding side still appeal after a delivery?,,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+splade,chatgpt-x051,general,odi,Which umpire gives the decision on a stumping appeal?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+splade,chatgpt-x052,general,odi,"A batter's stumps are hit, but he'd also have been out another way on that ball. Which dismissal is recorded?",,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+splade,chatgpt-x053,general,odi,"If a batter is both caught and could be given out another way, which dismissal goes in the book?",,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+splade,chatgpt-x054,general,odi,A batter plays the ball a second time just to protect his stumps. Can the batters run?,,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+splade,chatgpt-x055,general,odi,Can a batter be given out LBW off a no-ball?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_odi_pc_2026_10
+splade,chatgpt-x056,general,odi,"The ball pitches outside leg stump, then hits the batter's pad in front of the stumps. Can that be LBW?",3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+splade,chatgpt-x057,general,odi,What happens to the ball after a no-ball in an ODI?,,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+splade,chatgpt-x058,general,odi,A no-ball has just been bowled. Can the fielding captain rearrange his fielders for the free hit?,7,0.0,0.0,0.14285714285714285,0.0,icc_men_odi_pc_2026_10
+splade,chatgpt-x059,general,odi,Where must a bowler's back foot land in his delivery stride?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+splade,chatgpt-x060,general,odi,Which umpire signals no-ball when a fielding restriction is broken in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+splade,chatgpt-x061,general,odi,How many seconds does a player have to ask for a DRS review once the ball is dead?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+splade,chatgpt-x062,general,odi,"If a DRS LBW review comes back as umpire's call, does the team lose a review?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+splade,chatgpt-x063,general,odi,"A team asks for DRS on a not-out call, but the replay shows the delivery was a no-ball. Does that use up one of their reviews?",,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+splade,chatgpt-x064,general,odi,"When the third umpire can't tell anything conclusive from the replays, which decision stands?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+splade,chatgpt-x065,general,odi,A batter was dismissed in the first super over and it ends level. Can he bat in the next one?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+splade,chatgpt-x066,format_specific,test,"In a five-day Test, what's the minimum number of overs targeted on each day except the last?",4,0.0,1.0,0.25,0.43067655807339306,icc_men_test_4day_pc_2026_10
+splade,chatgpt-x067,format_specific,test,How many overs should a four-day Test aim to bowl on each day apart from the final day?,5,0.0,1.0,0.2,0.38685280723454163,icc_men_test_4day_pc_2026_10
+splade,chatgpt-x068,format_specific,test,What's the minimum overs requirement on the final day of a five-day Test?,7,0.0,0.0,0.14285714285714285,0.0,icc_men_test_4day_pc_2026_10
+splade,chatgpt-x069,format_specific,test,"In a four-day Test, how many overs must be bowled at minimum on the final day?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_4day_pc_2026_10
+splade,chatgpt-x070,format_specific,test,"In a five-day Test, how big a first-innings lead lets the side batting first make the other team follow on?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+splade,chatgpt-x071,format_specific,test,What lead do you need in a four-day Test to enforce the follow-on?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+splade,chatgpt-x072,format_specific,test,How many hours of scheduled play are there each day in a four-day Test?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_4day_pc_2026_10
+splade,chatgpt-x073,format_specific,test,"In a five-day Test, how long does play have to be suspended on a day before the minimum overs start being reduced?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_4day_pc_2026_10
+splade,chatgpt-x074,format_specific,test,"In a four-day Test, how much lost time on a single day triggers a cut to the minimum overs?",3,0.0,1.0,0.3333333333333333,0.5,icc_men_test_4day_pc_2026_10
+splade,chatgpt-x075,format_specific,test,"If play is lost on one day of a four-day Test, is extra time added to the following days to make it up?",1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+splade,chatgpt-x076,general,test,What's the heaviest a new ball can legally weigh in grams?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+splade,chatgpt-x077,general,test,What's the biggest circumference allowed for a new ball?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+splade,chatgpt-x078,general,test,Can a bat's blade be made partly out of anything other than timber?,7,0.0,0.0,0.14285714285714285,0.0,icc_men_test_pc_2026_10
+splade,chatgpt-x079,general,test,"How long can a bat be at most, in centimetres?",1,1.0,1.0,1.0,0.9197207891481876,icc_men_test_4day_pc_2026_10
+splade,chatgpt-x080,general,test,What share of the bat's overall length can the handle make up at most?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+splade,chatgpt-x081,general,test,How thick can the protective material on the toe of the blade be?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+splade,chatgpt-x082,general,test,How long is the pitch in metres?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+splade,chatgpt-x083,general,test,Can anyone walk across the pitch area in spiked shoes during an interval?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+splade,chatgpt-x084,general,test,A player starts bouncing a ball on the pitch during the lunch break. Is that allowed?,2,0.0,1.0,0.5,0.6509209298071326,icc_men_test_pc_2026_10
+splade,chatgpt-x085,general,test,A wicket falls two minutes before the scheduled tea break. Does the break start straight away?,,0.0,0.0,0.0,0.0,icc_men_test_pc_2026_10
+splade,chatgpt-x086,general,test,The chasing side needs three to win and hits a four after the batters have run one. How much of that boundary is credited?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+splade,chatgpt-x087,general,test,"A catch is taken after the batters have crossed once, and the team still wouldn't have enough without those runs. Do those runs count towards the winning total?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+splade,chatgpt-x088,general,test,Who decides whether the pitch is fit to play on?,,0.0,0.0,0.0,0.0,icc_men_test_pc_2026_10
+splade,chatgpt-x089,general,test,"A captain declares, then wants to take it back. Can he?",5,0.0,1.0,0.2,0.23719771276929622,icc_men_test_pc_2026_10
+splade,chatgpt-x090,general,test,The team defending a total wins a Test. How is the margin of victory stated?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+splade,chatgpt-x091,format_specific,test,"In a Test, how many overs old must the ball be before the fielding captain can ask for a replacement?",3,0.0,1.0,0.3333333333333333,0.5706417189553201,icc_men_test_pc_2026_10
+splade,chatgpt-x092,format_specific,test,A Test ball is lost after 115 overs. What does it get replaced with?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+splade,chatgpt-x093,format_specific,test,How long is the lunch break in a Test?,5,0.0,1.0,0.2,0.23719771276929622,icc_men_test_pc_2026_10
+splade,chatgpt-x094,format_specific,test,How long does the tea break last in Test cricket?,8,0.0,0.0,0.125,0.0,icc_men_test_4day_pc_2026_10
+splade,chatgpt-x095,format_specific,test,How long is the gap between the two innings in a Test?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+splade,chatgpt-x096,format_specific,test,What's the longest a drinks break can run in a Test?,4,0.0,1.0,0.25,0.5012658353418871,icc_men_test_4day_pc_2026_10
+splade,chatgpt-x097,format_specific,test,How many drinks breaks are scheduled in each Test session?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+splade,chatgpt-x098,format_specific,test,Can the players take drinks in the final hour of a Test?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+splade,chatgpt-x099,format_specific,test,"At the end of a Test day, how much extra playing time can the umpires add if a result is still possible?",1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+splade,chatgpt-x100,format_specific,test,Under what circumstances does a Test end level as a tie?,1,1.0,1.0,1.0,0.8772153153380493,icc_men_test_pc_2026_10
+hybrid_rrf,chatgpt-x001,format_specific,t20i,How many minutes long is the break between the two innings in a T20I?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_t20i_pc_2026_10
+hybrid_rrf,chatgpt-x002,format_specific,t20i,"In a T20I, how long is the single drinks break each side gets during its innings?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+hybrid_rrf,chatgpt-x003,format_specific,t20i,"How long should each half of a T20I be, in playing time, under the hours of play rule?",7,0.0,0.0,0.14285714285714285,0.0,icc_men_t20i_pc_2026_10
+hybrid_rrf,chatgpt-x004,format_specific,t20i,What's the slowest over rate per hour a T20I fielding side is expected to stay above?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_rrf,chatgpt-x005,format_specific,t20i,How many overs does each team face in a T20I when there's no rain or other disruption?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_t20i_pc_2026_10
+hybrid_rrf,chatgpt-x006,format_specific,t20i,What's the most overs one bowler can send down in a full T20I innings?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_rrf,chatgpt-x007,format_specific,t20i,Rain cuts both T20I innings down to eight overs a side. How many can one bowler bowl?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_rrf,chatgpt-x008,format_specific,t20i,What's the minimum number of overs each side must have batted for a T20I to produce a result?,7,0.0,0.0,0.14285714285714285,0.0,icc_men_t20i_pc_2026_10
+hybrid_rrf,chatgpt-x009,format_specific,t20i,How many overs of fielding restrictions apply at the start of each innings in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_rrf,chatgpt-x010,format_specific,t20i,It's the third over of a T20I innings. How many fielders can be outside the 30-yard circle when the ball is bowled?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_rrf,chatgpt-x011,format_specific,t20i,"Once the powerplay is over in a T20I, what's the cap on fielders outside the circle?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_rrf,chatgpt-x012,format_specific,t20i,A T20I fielding side is behind the clock and misses the cut-off time for starting the next over. How does that restrict their field for the rest of the innings?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+hybrid_rrf,chatgpt-x013,format_specific,t20i,"After a wicket falls in a T20I, how long does the incoming batter have to be ready to face?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_rrf,chatgpt-x014,general,t20i,Within what window before the scheduled start must the captains do the coin toss in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_rrf,chatgpt-x015,general,t20i,"The captain who won the toss in a T20I said he'd bowl, then changes his mind after another look at the pitch. Can he switch?",4,0.0,1.0,0.25,0.43067655807339306,icc_men_t20i_pc_2026_10
+hybrid_rrf,chatgpt-x016,general,t20i,What gesture does a player make to ask for a DRS review in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_rrf,chatgpt-x017,general,t20i,"In a T20I review of a not-out LBW, beyond what distance from the stumps does the impact point alone keep the not-out call standing even if the ball is hitting?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_rrf,chatgpt-x018,general,t20i,How many legal deliveries make up an over in a T20I?,6,0.0,0.0,0.16666666666666666,0.0,icc_men_t20i_pc_2026_10
+hybrid_rrf,chatgpt-x019,general,t20i,"Just before the batter can play at the ball, the bails drop off by themselves without anyone touching them. What does the umpire do?",,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+hybrid_rrf,chatgpt-x020,general,t20i,The bowler lets the ball slip out of his hand by accident in the middle of his run-up. What should the umpire call?,,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+hybrid_rrf,chatgpt-x021,general,t20i,How much can a bowler's arm straighten during delivery before the action is treated as illegal?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_rrf,chatgpt-x022,general,t20i,A bowler lands with his toes lifted in the air but just behind the popping crease. Is his front-foot landing legal?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_rrf,chatgpt-x023,general,t20i,What happens if a delivery pitches twice before it gets to the batter?,,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+hybrid_rrf,chatgpt-x024,general,t20i,"If a ball could be called both a wide and a no-ball, which call wins?",3,0.0,1.0,0.3333333333333333,0.5,icc_men_t20i_pc_2026_10
+hybrid_rrf,chatgpt-x025,general,t20i,What does the umpire do with their arm to show it's a free hit?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+hybrid_rrf,chatgpt-x026,general,t20i,"On a free hit in a T20I, can the batter be given out stumped?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_rrf,chatgpt-x027,general,t20i,A short ball bounces and sails over the head of a batter standing upright in his crease. Is it a wide?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_rrf,chatgpt-x028,general,t20i,Can a batter be stumped off a wide ball?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+hybrid_rrf,chatgpt-x029,general,t20i,Where is the fielding side allowed to leave a spare helmet on the ground?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_rrf,chatgpt-x030,general,t20i,How many fielders can stand on the leg side at the moment the bowler delivers?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_rrf,chatgpt-x031,general,t20i,"The ball hits the batter's pad high, above bail height, but in line with the stumps and heading for them. Can that still be LBW?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+hybrid_rrf,chatgpt-x032,general,t20i,A batter's foot knocks off a bail while he scrambles to avoid being stumped. Is he out hit wicket?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_t20i_pc_2026_10
+hybrid_rrf,chatgpt-x033,general,t20i,"The batter hits the ball, it brushes the umpire, and then a fielder holds it. Is that a fair catch?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_rrf,chatgpt-x034,general,t20i,How far on each side of the pitch do the covers have to extend?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_rrf,chatgpt-x035,general,t20i,How early before the scheduled start do the covers have to come off if it isn't raining?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_rrf,chatgpt-x036,format_specific,odi,How often are drinks breaks taken in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+hybrid_rrf,chatgpt-x037,format_specific,odi,"In an ODI, how long is each of the two playing sessions meant to last, and what's the gap between them?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+hybrid_rrf,chatgpt-x038,format_specific,odi,What over rate per hour must an ODI fielding side maintain?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+hybrid_rrf,chatgpt-x039,format_specific,odi,How frequently does the third umpire have to report the fielding side's over-rate position in an ODI?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+hybrid_rrf,chatgpt-x040,format_specific,odi,How many overs does each side get in a complete ODI?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_odi_pc_2026_10
+hybrid_rrf,chatgpt-x041,format_specific,odi,"After a rain delay, what's the fewest overs the chasing side must face for an ODI to count as a match?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+hybrid_rrf,chatgpt-x042,format_specific,odi,"In a 50-over ODI innings, which overs make up the first powerplay?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+hybrid_rrf,chatgpt-x043,format_specific,odi,Which overs of a 50-over ODI innings are covered by the final powerplay?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+hybrid_rrf,chatgpt-x044,format_specific,odi,"During the middle overs of an ODI, how many fielders may stand outside the fielding circle?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+hybrid_rrf,chatgpt-x045,format_specific,odi,How many unsuccessful DRS reviews can each ODI team use per innings?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+hybrid_rrf,chatgpt-x046,general,odi,How close to the scheduled start of an ODI can the toss take place at the very latest?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+hybrid_rrf,chatgpt-x047,general,odi,Can a fielder knock the bails off with his bare hand if the ball isn't in that hand?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+hybrid_rrf,chatgpt-x048,general,odi,One bail has already fallen off. What does a fielder need to do to break the wicket?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+hybrid_rrf,chatgpt-x049,general,odi,"Both batters are standing in the same crease, then one of them runs off. Whose crease is it now?",9,0.0,0.0,0.1111111111111111,0.0,icc_men_odi_pc_2026_10
+hybrid_rrf,chatgpt-x050,general,odi,How late can the fielding side still appeal after a delivery?,6,0.0,0.0,0.16666666666666666,0.0,icc_men_odi_pc_2026_10
+hybrid_rrf,chatgpt-x051,general,odi,Which umpire gives the decision on a stumping appeal?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_odi_pc_2026_10
+hybrid_rrf,chatgpt-x052,general,odi,"A batter's stumps are hit, but he'd also have been out another way on that ball. Which dismissal is recorded?",,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+hybrid_rrf,chatgpt-x053,general,odi,"If a batter is both caught and could be given out another way, which dismissal goes in the book?",3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+hybrid_rrf,chatgpt-x054,general,odi,A batter plays the ball a second time just to protect his stumps. Can the batters run?,7,0.0,0.0,0.14285714285714285,0.0,icc_men_odi_pc_2026_10
+hybrid_rrf,chatgpt-x055,general,odi,Can a batter be given out LBW off a no-ball?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_odi_pc_2026_10
+hybrid_rrf,chatgpt-x056,general,odi,"The ball pitches outside leg stump, then hits the batter's pad in front of the stumps. Can that be LBW?",4,0.0,1.0,0.25,0.43067655807339306,icc_men_odi_pc_2026_10
+hybrid_rrf,chatgpt-x057,general,odi,What happens to the ball after a no-ball in an ODI?,,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+hybrid_rrf,chatgpt-x058,general,odi,A no-ball has just been bowled. Can the fielding captain rearrange his fielders for the free hit?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+hybrid_rrf,chatgpt-x059,general,odi,Where must a bowler's back foot land in his delivery stride?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+hybrid_rrf,chatgpt-x060,general,odi,Which umpire signals no-ball when a fielding restriction is broken in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+hybrid_rrf,chatgpt-x061,general,odi,How many seconds does a player have to ask for a DRS review once the ball is dead?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+hybrid_rrf,chatgpt-x062,general,odi,"If a DRS LBW review comes back as umpire's call, does the team lose a review?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+hybrid_rrf,chatgpt-x063,general,odi,"A team asks for DRS on a not-out call, but the replay shows the delivery was a no-ball. Does that use up one of their reviews?",,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+hybrid_rrf,chatgpt-x064,general,odi,"When the third umpire can't tell anything conclusive from the replays, which decision stands?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+hybrid_rrf,chatgpt-x065,general,odi,A batter was dismissed in the first super over and it ends level. Can he bat in the next one?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+hybrid_rrf,chatgpt-x066,format_specific,test,"In a five-day Test, what's the minimum number of overs targeted on each day except the last?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_4day_pc_2026_10
+hybrid_rrf,chatgpt-x067,format_specific,test,How many overs should a four-day Test aim to bowl on each day apart from the final day?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_4day_pc_2026_10
+hybrid_rrf,chatgpt-x068,format_specific,test,What's the minimum overs requirement on the final day of a five-day Test?,10,0.0,0.0,0.1,0.0,icc_men_test_4day_pc_2026_10
+hybrid_rrf,chatgpt-x069,format_specific,test,"In a four-day Test, how many overs must be bowled at minimum on the final day?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_4day_pc_2026_10
+hybrid_rrf,chatgpt-x070,format_specific,test,"In a five-day Test, how big a first-innings lead lets the side batting first make the other team follow on?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_4day_pc_2026_10
+hybrid_rrf,chatgpt-x071,format_specific,test,What lead do you need in a four-day Test to enforce the follow-on?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+hybrid_rrf,chatgpt-x072,format_specific,test,How many hours of scheduled play are there each day in a four-day Test?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+hybrid_rrf,chatgpt-x073,format_specific,test,"In a five-day Test, how long does play have to be suspended on a day before the minimum overs start being reduced?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_4day_pc_2026_10
+hybrid_rrf,chatgpt-x074,format_specific,test,"In a four-day Test, how much lost time on a single day triggers a cut to the minimum overs?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_pc_2026_10
+hybrid_rrf,chatgpt-x075,format_specific,test,"If play is lost on one day of a four-day Test, is extra time added to the following days to make it up?",1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+hybrid_rrf,chatgpt-x076,general,test,What's the heaviest a new ball can legally weigh in grams?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+hybrid_rrf,chatgpt-x077,general,test,What's the biggest circumference allowed for a new ball?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+hybrid_rrf,chatgpt-x078,general,test,Can a bat's blade be made partly out of anything other than timber?,,0.0,0.0,0.0,0.0,icc_men_test_pc_2026_10
+hybrid_rrf,chatgpt-x079,general,test,"How long can a bat be at most, in centimetres?",1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+hybrid_rrf,chatgpt-x080,general,test,What share of the bat's overall length can the handle make up at most?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+hybrid_rrf,chatgpt-x081,general,test,How thick can the protective material on the toe of the blade be?,3,0.0,1.0,0.3333333333333333,0.5706417189553201,icc_men_test_pc_2026_10
+hybrid_rrf,chatgpt-x082,general,test,How long is the pitch in metres?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+hybrid_rrf,chatgpt-x083,general,test,Can anyone walk across the pitch area in spiked shoes during an interval?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+hybrid_rrf,chatgpt-x084,general,test,A player starts bouncing a ball on the pitch during the lunch break. Is that allowed?,1,1.0,1.0,1.0,0.9197207891481876,icc_men_test_pc_2026_10
+hybrid_rrf,chatgpt-x085,general,test,A wicket falls two minutes before the scheduled tea break. Does the break start straight away?,,0.0,0.0,0.0,0.0,icc_men_test_pc_2026_10
+hybrid_rrf,chatgpt-x086,general,test,The chasing side needs three to win and hits a four after the batters have run one. How much of that boundary is credited?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+hybrid_rrf,chatgpt-x087,general,test,"A catch is taken after the batters have crossed once, and the team still wouldn't have enough without those runs. Do those runs count towards the winning total?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+hybrid_rrf,chatgpt-x088,general,test,Who decides whether the pitch is fit to play on?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+hybrid_rrf,chatgpt-x089,general,test,"A captain declares, then wants to take it back. Can he?",1,1.0,1.0,1.0,0.9197207891481876,icc_men_test_pc_2026_10
+hybrid_rrf,chatgpt-x090,general,test,The team defending a total wins a Test. How is the margin of victory stated?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+hybrid_rrf,chatgpt-x091,format_specific,test,"In a Test, how many overs old must the ball be before the fielding captain can ask for a replacement?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+hybrid_rrf,chatgpt-x092,format_specific,test,A Test ball is lost after 115 overs. What does it get replaced with?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+hybrid_rrf,chatgpt-x093,format_specific,test,How long is the lunch break in a Test?,1,1.0,1.0,1.0,0.9197207891481876,icc_men_test_pc_2026_10
+hybrid_rrf,chatgpt-x094,format_specific,test,How long does the tea break last in Test cricket?,2,0.0,1.0,0.5,0.6509209298071326,icc_men_test_pc_2026_10
+hybrid_rrf,chatgpt-x095,format_specific,test,How long is the gap between the two innings in a Test?,5,0.0,1.0,0.2,0.23719771276929622,icc_men_test_4day_pc_2026_10
+hybrid_rrf,chatgpt-x096,format_specific,test,What's the longest a drinks break can run in a Test?,1,1.0,1.0,1.0,0.9197207891481876,icc_men_test_pc_2026_10
+hybrid_rrf,chatgpt-x097,format_specific,test,How many drinks breaks are scheduled in each Test session?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+hybrid_rrf,chatgpt-x098,format_specific,test,Can the players take drinks in the final hour of a Test?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+hybrid_rrf,chatgpt-x099,format_specific,test,"At the end of a Test day, how much extra playing time can the umpires add if a result is still possible?",1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+hybrid_rrf,chatgpt-x100,format_specific,test,Under what circumstances does a Test end level as a tie?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+hybrid_dbsf,chatgpt-x001,format_specific,t20i,How many minutes long is the break between the two innings in a T20I?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_t20i_pc_2026_10
+hybrid_dbsf,chatgpt-x002,format_specific,t20i,"In a T20I, how long is the single drinks break each side gets during its innings?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_dbsf,chatgpt-x003,format_specific,t20i,"How long should each half of a T20I be, in playing time, under the hours of play rule?",6,0.0,0.0,0.16666666666666666,0.0,icc_men_t20i_pc_2026_10
+hybrid_dbsf,chatgpt-x004,format_specific,t20i,What's the slowest over rate per hour a T20I fielding side is expected to stay above?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_dbsf,chatgpt-x005,format_specific,t20i,How many overs does each team face in a T20I when there's no rain or other disruption?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_t20i_pc_2026_10
+hybrid_dbsf,chatgpt-x006,format_specific,t20i,What's the most overs one bowler can send down in a full T20I innings?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_dbsf,chatgpt-x007,format_specific,t20i,Rain cuts both T20I innings down to eight overs a side. How many can one bowler bowl?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_dbsf,chatgpt-x008,format_specific,t20i,What's the minimum number of overs each side must have batted for a T20I to produce a result?,6,0.0,0.0,0.16666666666666666,0.0,icc_men_t20i_pc_2026_10
+hybrid_dbsf,chatgpt-x009,format_specific,t20i,How many overs of fielding restrictions apply at the start of each innings in a T20I?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+hybrid_dbsf,chatgpt-x010,format_specific,t20i,It's the third over of a T20I innings. How many fielders can be outside the 30-yard circle when the ball is bowled?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_dbsf,chatgpt-x011,format_specific,t20i,"Once the powerplay is over in a T20I, what's the cap on fielders outside the circle?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_dbsf,chatgpt-x012,format_specific,t20i,A T20I fielding side is behind the clock and misses the cut-off time for starting the next over. How does that restrict their field for the rest of the innings?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+hybrid_dbsf,chatgpt-x013,format_specific,t20i,"After a wicket falls in a T20I, how long does the incoming batter have to be ready to face?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_dbsf,chatgpt-x014,general,t20i,Within what window before the scheduled start must the captains do the coin toss in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_dbsf,chatgpt-x015,general,t20i,"The captain who won the toss in a T20I said he'd bowl, then changes his mind after another look at the pitch. Can he switch?",3,0.0,1.0,0.3333333333333333,0.5,icc_men_t20i_pc_2026_10
+hybrid_dbsf,chatgpt-x016,general,t20i,What gesture does a player make to ask for a DRS review in a T20I?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+hybrid_dbsf,chatgpt-x017,general,t20i,"In a T20I review of a not-out LBW, beyond what distance from the stumps does the impact point alone keep the not-out call standing even if the ball is hitting?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_dbsf,chatgpt-x018,general,t20i,How many legal deliveries make up an over in a T20I?,,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+hybrid_dbsf,chatgpt-x019,general,t20i,"Just before the batter can play at the ball, the bails drop off by themselves without anyone touching them. What does the umpire do?",,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+hybrid_dbsf,chatgpt-x020,general,t20i,The bowler lets the ball slip out of his hand by accident in the middle of his run-up. What should the umpire call?,,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+hybrid_dbsf,chatgpt-x021,general,t20i,How much can a bowler's arm straighten during delivery before the action is treated as illegal?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_dbsf,chatgpt-x022,general,t20i,A bowler lands with his toes lifted in the air but just behind the popping crease. Is his front-foot landing legal?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_dbsf,chatgpt-x023,general,t20i,What happens if a delivery pitches twice before it gets to the batter?,,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+hybrid_dbsf,chatgpt-x024,general,t20i,"If a ball could be called both a wide and a no-ball, which call wins?",3,0.0,1.0,0.3333333333333333,0.5,icc_men_t20i_pc_2026_10
+hybrid_dbsf,chatgpt-x025,general,t20i,What does the umpire do with their arm to show it's a free hit?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+hybrid_dbsf,chatgpt-x026,general,t20i,"On a free hit in a T20I, can the batter be given out stumped?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_dbsf,chatgpt-x027,general,t20i,A short ball bounces and sails over the head of a batter standing upright in his crease. Is it a wide?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_dbsf,chatgpt-x028,general,t20i,Can a batter be stumped off a wide ball?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+hybrid_dbsf,chatgpt-x029,general,t20i,Where is the fielding side allowed to leave a spare helmet on the ground?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_dbsf,chatgpt-x030,general,t20i,How many fielders can stand on the leg side at the moment the bowler delivers?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_dbsf,chatgpt-x031,general,t20i,"The ball hits the batter's pad high, above bail height, but in line with the stumps and heading for them. Can that still be LBW?",3,0.0,1.0,0.3333333333333333,0.5,icc_men_t20i_pc_2026_10
+hybrid_dbsf,chatgpt-x032,general,t20i,A batter's foot knocks off a bail while he scrambles to avoid being stumped. Is he out hit wicket?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_dbsf,chatgpt-x033,general,t20i,"The batter hits the ball, it brushes the umpire, and then a fielder holds it. Is that a fair catch?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_dbsf,chatgpt-x034,general,t20i,How far on each side of the pitch do the covers have to extend?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_dbsf,chatgpt-x035,general,t20i,How early before the scheduled start do the covers have to come off if it isn't raining?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_dbsf,chatgpt-x036,format_specific,odi,How often are drinks breaks taken in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+hybrid_dbsf,chatgpt-x037,format_specific,odi,"In an ODI, how long is each of the two playing sessions meant to last, and what's the gap between them?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+hybrid_dbsf,chatgpt-x038,format_specific,odi,What over rate per hour must an ODI fielding side maintain?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+hybrid_dbsf,chatgpt-x039,format_specific,odi,How frequently does the third umpire have to report the fielding side's over-rate position in an ODI?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+hybrid_dbsf,chatgpt-x040,format_specific,odi,How many overs does each side get in a complete ODI?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+hybrid_dbsf,chatgpt-x041,format_specific,odi,"After a rain delay, what's the fewest overs the chasing side must face for an ODI to count as a match?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+hybrid_dbsf,chatgpt-x042,format_specific,odi,"In a 50-over ODI innings, which overs make up the first powerplay?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+hybrid_dbsf,chatgpt-x043,format_specific,odi,Which overs of a 50-over ODI innings are covered by the final powerplay?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+hybrid_dbsf,chatgpt-x044,format_specific,odi,"During the middle overs of an ODI, how many fielders may stand outside the fielding circle?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+hybrid_dbsf,chatgpt-x045,format_specific,odi,How many unsuccessful DRS reviews can each ODI team use per innings?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+hybrid_dbsf,chatgpt-x046,general,odi,How close to the scheduled start of an ODI can the toss take place at the very latest?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+hybrid_dbsf,chatgpt-x047,general,odi,Can a fielder knock the bails off with his bare hand if the ball isn't in that hand?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+hybrid_dbsf,chatgpt-x048,general,odi,One bail has already fallen off. What does a fielder need to do to break the wicket?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+hybrid_dbsf,chatgpt-x049,general,odi,"Both batters are standing in the same crease, then one of them runs off. Whose crease is it now?",,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+hybrid_dbsf,chatgpt-x050,general,odi,How late can the fielding side still appeal after a delivery?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_odi_pc_2026_10
+hybrid_dbsf,chatgpt-x051,general,odi,Which umpire gives the decision on a stumping appeal?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_odi_pc_2026_10
+hybrid_dbsf,chatgpt-x052,general,odi,"A batter's stumps are hit, but he'd also have been out another way on that ball. Which dismissal is recorded?",,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+hybrid_dbsf,chatgpt-x053,general,odi,"If a batter is both caught and could be given out another way, which dismissal goes in the book?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+hybrid_dbsf,chatgpt-x054,general,odi,A batter plays the ball a second time just to protect his stumps. Can the batters run?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_odi_pc_2026_10
+hybrid_dbsf,chatgpt-x055,general,odi,Can a batter be given out LBW off a no-ball?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_odi_pc_2026_10
+hybrid_dbsf,chatgpt-x056,general,odi,"The ball pitches outside leg stump, then hits the batter's pad in front of the stumps. Can that be LBW?",3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+hybrid_dbsf,chatgpt-x057,general,odi,What happens to the ball after a no-ball in an ODI?,10,0.0,0.0,0.1,0.0,icc_men_odi_pc_2026_10
+hybrid_dbsf,chatgpt-x058,general,odi,A no-ball has just been bowled. Can the fielding captain rearrange his fielders for the free hit?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+hybrid_dbsf,chatgpt-x059,general,odi,Where must a bowler's back foot land in his delivery stride?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+hybrid_dbsf,chatgpt-x060,general,odi,Which umpire signals no-ball when a fielding restriction is broken in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+hybrid_dbsf,chatgpt-x061,general,odi,How many seconds does a player have to ask for a DRS review once the ball is dead?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+hybrid_dbsf,chatgpt-x062,general,odi,"If a DRS LBW review comes back as umpire's call, does the team lose a review?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+hybrid_dbsf,chatgpt-x063,general,odi,"A team asks for DRS on a not-out call, but the replay shows the delivery was a no-ball. Does that use up one of their reviews?",,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+hybrid_dbsf,chatgpt-x064,general,odi,"When the third umpire can't tell anything conclusive from the replays, which decision stands?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+hybrid_dbsf,chatgpt-x065,general,odi,A batter was dismissed in the first super over and it ends level. Can he bat in the next one?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+hybrid_dbsf,chatgpt-x066,format_specific,test,"In a five-day Test, what's the minimum number of overs targeted on each day except the last?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_4day_pc_2026_10
+hybrid_dbsf,chatgpt-x067,format_specific,test,How many overs should a four-day Test aim to bowl on each day apart from the final day?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_4day_pc_2026_10
+hybrid_dbsf,chatgpt-x068,format_specific,test,What's the minimum overs requirement on the final day of a five-day Test?,7,0.0,0.0,0.14285714285714285,0.0,icc_men_test_4day_pc_2026_10
+hybrid_dbsf,chatgpt-x069,format_specific,test,"In a four-day Test, how many overs must be bowled at minimum on the final day?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_4day_pc_2026_10
+hybrid_dbsf,chatgpt-x070,format_specific,test,"In a five-day Test, how big a first-innings lead lets the side batting first make the other team follow on?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_4day_pc_2026_10
+hybrid_dbsf,chatgpt-x071,format_specific,test,What lead do you need in a four-day Test to enforce the follow-on?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+hybrid_dbsf,chatgpt-x072,format_specific,test,How many hours of scheduled play are there each day in a four-day Test?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+hybrid_dbsf,chatgpt-x073,format_specific,test,"In a five-day Test, how long does play have to be suspended on a day before the minimum overs start being reduced?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_4day_pc_2026_10
+hybrid_dbsf,chatgpt-x074,format_specific,test,"In a four-day Test, how much lost time on a single day triggers a cut to the minimum overs?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_pc_2026_10
+hybrid_dbsf,chatgpt-x075,format_specific,test,"If play is lost on one day of a four-day Test, is extra time added to the following days to make it up?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_pc_2026_10
+hybrid_dbsf,chatgpt-x076,general,test,What's the heaviest a new ball can legally weigh in grams?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+hybrid_dbsf,chatgpt-x077,general,test,What's the biggest circumference allowed for a new ball?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+hybrid_dbsf,chatgpt-x078,general,test,Can a bat's blade be made partly out of anything other than timber?,,0.0,0.0,0.0,0.0,icc_men_test_4day_pc_2026_10
+hybrid_dbsf,chatgpt-x079,general,test,"How long can a bat be at most, in centimetres?",1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+hybrid_dbsf,chatgpt-x080,general,test,What share of the bat's overall length can the handle make up at most?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+hybrid_dbsf,chatgpt-x081,general,test,How thick can the protective material on the toe of the blade be?,3,0.0,1.0,0.3333333333333333,0.5706417189553201,icc_men_test_pc_2026_10
+hybrid_dbsf,chatgpt-x082,general,test,How long is the pitch in metres?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+hybrid_dbsf,chatgpt-x083,general,test,Can anyone walk across the pitch area in spiked shoes during an interval?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+hybrid_dbsf,chatgpt-x084,general,test,A player starts bouncing a ball on the pitch during the lunch break. Is that allowed?,3,0.0,1.0,0.3333333333333333,0.5706417189553201,icc_men_test_pc_2026_10
+hybrid_dbsf,chatgpt-x085,general,test,A wicket falls two minutes before the scheduled tea break. Does the break start straight away?,,0.0,0.0,0.0,0.0,icc_men_test_pc_2026_10
+hybrid_dbsf,chatgpt-x086,general,test,The chasing side needs three to win and hits a four after the batters have run one. How much of that boundary is credited?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+hybrid_dbsf,chatgpt-x087,general,test,"A catch is taken after the batters have crossed once, and the team still wouldn't have enough without those runs. Do those runs count towards the winning total?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+hybrid_dbsf,chatgpt-x088,general,test,Who decides whether the pitch is fit to play on?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+hybrid_dbsf,chatgpt-x089,general,test,"A captain declares, then wants to take it back. Can he?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+hybrid_dbsf,chatgpt-x090,general,test,The team defending a total wins a Test. How is the margin of victory stated?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+hybrid_dbsf,chatgpt-x091,format_specific,test,"In a Test, how many overs old must the ball be before the fielding captain can ask for a replacement?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+hybrid_dbsf,chatgpt-x092,format_specific,test,A Test ball is lost after 115 overs. What does it get replaced with?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+hybrid_dbsf,chatgpt-x093,format_specific,test,How long is the lunch break in a Test?,3,0.0,1.0,0.3333333333333333,0.5706417189553201,icc_men_test_pc_2026_10
+hybrid_dbsf,chatgpt-x094,format_specific,test,How long does the tea break last in Test cricket?,6,0.0,0.0,0.16666666666666666,0.0,icc_men_test_4day_pc_2026_10
+hybrid_dbsf,chatgpt-x095,format_specific,test,How long is the gap between the two innings in a Test?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+hybrid_dbsf,chatgpt-x096,format_specific,test,What's the longest a drinks break can run in a Test?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+hybrid_dbsf,chatgpt-x097,format_specific,test,How many drinks breaks are scheduled in each Test session?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+hybrid_dbsf,chatgpt-x098,format_specific,test,Can the players take drinks in the final hour of a Test?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+hybrid_dbsf,chatgpt-x099,format_specific,test,"At the end of a Test day, how much extra playing time can the umpires add if a result is still possible?",1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+hybrid_dbsf,chatgpt-x100,format_specific,test,Under what circumstances does a Test end level as a tie?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+hybrid_rrf_splade,chatgpt-x001,format_specific,t20i,How many minutes long is the break between the two innings in a T20I?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+hybrid_rrf_splade,chatgpt-x002,format_specific,t20i,"In a T20I, how long is the single drinks break each side gets during its innings?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+hybrid_rrf_splade,chatgpt-x003,format_specific,t20i,"How long should each half of a T20I be, in playing time, under the hours of play rule?",6,0.0,0.0,0.16666666666666666,0.0,icc_men_t20i_pc_2026_10
+hybrid_rrf_splade,chatgpt-x004,format_specific,t20i,What's the slowest over rate per hour a T20I fielding side is expected to stay above?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_rrf_splade,chatgpt-x005,format_specific,t20i,How many overs does each team face in a T20I when there's no rain or other disruption?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_t20i_pc_2026_10
+hybrid_rrf_splade,chatgpt-x006,format_specific,t20i,What's the most overs one bowler can send down in a full T20I innings?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_rrf_splade,chatgpt-x007,format_specific,t20i,Rain cuts both T20I innings down to eight overs a side. How many can one bowler bowl?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_rrf_splade,chatgpt-x008,format_specific,t20i,What's the minimum number of overs each side must have batted for a T20I to produce a result?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_t20i_pc_2026_10
+hybrid_rrf_splade,chatgpt-x009,format_specific,t20i,How many overs of fielding restrictions apply at the start of each innings in a T20I?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+hybrid_rrf_splade,chatgpt-x010,format_specific,t20i,It's the third over of a T20I innings. How many fielders can be outside the 30-yard circle when the ball is bowled?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_rrf_splade,chatgpt-x011,format_specific,t20i,"Once the powerplay is over in a T20I, what's the cap on fielders outside the circle?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_rrf_splade,chatgpt-x012,format_specific,t20i,A T20I fielding side is behind the clock and misses the cut-off time for starting the next over. How does that restrict their field for the rest of the innings?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_t20i_pc_2026_10
+hybrid_rrf_splade,chatgpt-x013,format_specific,t20i,"After a wicket falls in a T20I, how long does the incoming batter have to be ready to face?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_rrf_splade,chatgpt-x014,general,t20i,Within what window before the scheduled start must the captains do the coin toss in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_rrf_splade,chatgpt-x015,general,t20i,"The captain who won the toss in a T20I said he'd bowl, then changes his mind after another look at the pitch. Can he switch?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+hybrid_rrf_splade,chatgpt-x016,general,t20i,What gesture does a player make to ask for a DRS review in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_rrf_splade,chatgpt-x017,general,t20i,"In a T20I review of a not-out LBW, beyond what distance from the stumps does the impact point alone keep the not-out call standing even if the ball is hitting?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_rrf_splade,chatgpt-x018,general,t20i,How many legal deliveries make up an over in a T20I?,6,0.0,0.0,0.16666666666666666,0.0,icc_men_t20i_pc_2026_10
+hybrid_rrf_splade,chatgpt-x019,general,t20i,"Just before the batter can play at the ball, the bails drop off by themselves without anyone touching them. What does the umpire do?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+hybrid_rrf_splade,chatgpt-x020,general,t20i,The bowler lets the ball slip out of his hand by accident in the middle of his run-up. What should the umpire call?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_t20i_pc_2026_10
+hybrid_rrf_splade,chatgpt-x021,general,t20i,How much can a bowler's arm straighten during delivery before the action is treated as illegal?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_rrf_splade,chatgpt-x022,general,t20i,A bowler lands with his toes lifted in the air but just behind the popping crease. Is his front-foot landing legal?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_rrf_splade,chatgpt-x023,general,t20i,What happens if a delivery pitches twice before it gets to the batter?,,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+hybrid_rrf_splade,chatgpt-x024,general,t20i,"If a ball could be called both a wide and a no-ball, which call wins?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+hybrid_rrf_splade,chatgpt-x025,general,t20i,What does the umpire do with their arm to show it's a free hit?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+hybrid_rrf_splade,chatgpt-x026,general,t20i,"On a free hit in a T20I, can the batter be given out stumped?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+hybrid_rrf_splade,chatgpt-x027,general,t20i,A short ball bounces and sails over the head of a batter standing upright in his crease. Is it a wide?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_rrf_splade,chatgpt-x028,general,t20i,Can a batter be stumped off a wide ball?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_rrf_splade,chatgpt-x029,general,t20i,Where is the fielding side allowed to leave a spare helmet on the ground?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_rrf_splade,chatgpt-x030,general,t20i,How many fielders can stand on the leg side at the moment the bowler delivers?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_rrf_splade,chatgpt-x031,general,t20i,"The ball hits the batter's pad high, above bail height, but in line with the stumps and heading for them. Can that still be LBW?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_rrf_splade,chatgpt-x032,general,t20i,A batter's foot knocks off a bail while he scrambles to avoid being stumped. Is he out hit wicket?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_t20i_pc_2026_10
+hybrid_rrf_splade,chatgpt-x033,general,t20i,"The batter hits the ball, it brushes the umpire, and then a fielder holds it. Is that a fair catch?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_rrf_splade,chatgpt-x034,general,t20i,How far on each side of the pitch do the covers have to extend?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_rrf_splade,chatgpt-x035,general,t20i,How early before the scheduled start do the covers have to come off if it isn't raining?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+hybrid_rrf_splade,chatgpt-x036,format_specific,odi,How often are drinks breaks taken in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+hybrid_rrf_splade,chatgpt-x037,format_specific,odi,"In an ODI, how long is each of the two playing sessions meant to last, and what's the gap between them?",8,0.0,0.0,0.125,0.0,icc_men_odi_pc_2026_10
+hybrid_rrf_splade,chatgpt-x038,format_specific,odi,What over rate per hour must an ODI fielding side maintain?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+hybrid_rrf_splade,chatgpt-x039,format_specific,odi,How frequently does the third umpire have to report the fielding side's over-rate position in an ODI?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_odi_pc_2026_10
+hybrid_rrf_splade,chatgpt-x040,format_specific,odi,How many overs does each side get in a complete ODI?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_odi_pc_2026_10
+hybrid_rrf_splade,chatgpt-x041,format_specific,odi,"After a rain delay, what's the fewest overs the chasing side must face for an ODI to count as a match?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+hybrid_rrf_splade,chatgpt-x042,format_specific,odi,"In a 50-over ODI innings, which overs make up the first powerplay?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+hybrid_rrf_splade,chatgpt-x043,format_specific,odi,Which overs of a 50-over ODI innings are covered by the final powerplay?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+hybrid_rrf_splade,chatgpt-x044,format_specific,odi,"During the middle overs of an ODI, how many fielders may stand outside the fielding circle?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+hybrid_rrf_splade,chatgpt-x045,format_specific,odi,How many unsuccessful DRS reviews can each ODI team use per innings?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+hybrid_rrf_splade,chatgpt-x046,general,odi,How close to the scheduled start of an ODI can the toss take place at the very latest?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+hybrid_rrf_splade,chatgpt-x047,general,odi,Can a fielder knock the bails off with his bare hand if the ball isn't in that hand?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+hybrid_rrf_splade,chatgpt-x048,general,odi,One bail has already fallen off. What does a fielder need to do to break the wicket?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+hybrid_rrf_splade,chatgpt-x049,general,odi,"Both batters are standing in the same crease, then one of them runs off. Whose crease is it now?",5,0.0,1.0,0.2,0.38685280723454163,icc_men_odi_pc_2026_10
+hybrid_rrf_splade,chatgpt-x050,general,odi,How late can the fielding side still appeal after a delivery?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_odi_pc_2026_10
+hybrid_rrf_splade,chatgpt-x051,general,odi,Which umpire gives the decision on a stumping appeal?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+hybrid_rrf_splade,chatgpt-x052,general,odi,"A batter's stumps are hit, but he'd also have been out another way on that ball. Which dismissal is recorded?",,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+hybrid_rrf_splade,chatgpt-x053,general,odi,"If a batter is both caught and could be given out another way, which dismissal goes in the book?",10,0.0,0.0,0.1,0.0,icc_men_odi_pc_2026_10
+hybrid_rrf_splade,chatgpt-x054,general,odi,A batter plays the ball a second time just to protect his stumps. Can the batters run?,8,0.0,0.0,0.125,0.0,icc_men_odi_pc_2026_10
+hybrid_rrf_splade,chatgpt-x055,general,odi,Can a batter be given out LBW off a no-ball?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+hybrid_rrf_splade,chatgpt-x056,general,odi,"The ball pitches outside leg stump, then hits the batter's pad in front of the stumps. Can that be LBW?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+hybrid_rrf_splade,chatgpt-x057,general,odi,What happens to the ball after a no-ball in an ODI?,,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+hybrid_rrf_splade,chatgpt-x058,general,odi,A no-ball has just been bowled. Can the fielding captain rearrange his fielders for the free hit?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+hybrid_rrf_splade,chatgpt-x059,general,odi,Where must a bowler's back foot land in his delivery stride?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+hybrid_rrf_splade,chatgpt-x060,general,odi,Which umpire signals no-ball when a fielding restriction is broken in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+hybrid_rrf_splade,chatgpt-x061,general,odi,How many seconds does a player have to ask for a DRS review once the ball is dead?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+hybrid_rrf_splade,chatgpt-x062,general,odi,"If a DRS LBW review comes back as umpire's call, does the team lose a review?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+hybrid_rrf_splade,chatgpt-x063,general,odi,"A team asks for DRS on a not-out call, but the replay shows the delivery was a no-ball. Does that use up one of their reviews?",,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+hybrid_rrf_splade,chatgpt-x064,general,odi,"When the third umpire can't tell anything conclusive from the replays, which decision stands?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+hybrid_rrf_splade,chatgpt-x065,general,odi,A batter was dismissed in the first super over and it ends level. Can he bat in the next one?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+hybrid_rrf_splade,chatgpt-x066,format_specific,test,"In a five-day Test, what's the minimum number of overs targeted on each day except the last?",4,0.0,1.0,0.25,0.43067655807339306,icc_men_test_4day_pc_2026_10
+hybrid_rrf_splade,chatgpt-x067,format_specific,test,How many overs should a four-day Test aim to bowl on each day apart from the final day?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_4day_pc_2026_10
+hybrid_rrf_splade,chatgpt-x068,format_specific,test,What's the minimum overs requirement on the final day of a five-day Test?,7,0.0,0.0,0.14285714285714285,0.0,icc_men_test_4day_pc_2026_10
+hybrid_rrf_splade,chatgpt-x069,format_specific,test,"In a four-day Test, how many overs must be bowled at minimum on the final day?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_4day_pc_2026_10
+hybrid_rrf_splade,chatgpt-x070,format_specific,test,"In a five-day Test, how big a first-innings lead lets the side batting first make the other team follow on?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_4day_pc_2026_10
+hybrid_rrf_splade,chatgpt-x071,format_specific,test,What lead do you need in a four-day Test to enforce the follow-on?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+hybrid_rrf_splade,chatgpt-x072,format_specific,test,How many hours of scheduled play are there each day in a four-day Test?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_4day_pc_2026_10
+hybrid_rrf_splade,chatgpt-x073,format_specific,test,"In a five-day Test, how long does play have to be suspended on a day before the minimum overs start being reduced?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+hybrid_rrf_splade,chatgpt-x074,format_specific,test,"In a four-day Test, how much lost time on a single day triggers a cut to the minimum overs?",1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+hybrid_rrf_splade,chatgpt-x075,format_specific,test,"If play is lost on one day of a four-day Test, is extra time added to the following days to make it up?",1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+hybrid_rrf_splade,chatgpt-x076,general,test,What's the heaviest a new ball can legally weigh in grams?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+hybrid_rrf_splade,chatgpt-x077,general,test,What's the biggest circumference allowed for a new ball?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+hybrid_rrf_splade,chatgpt-x078,general,test,Can a bat's blade be made partly out of anything other than timber?,9,0.0,0.0,0.1111111111111111,0.0,icc_men_test_4day_pc_2026_10
+hybrid_rrf_splade,chatgpt-x079,general,test,"How long can a bat be at most, in centimetres?",1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+hybrid_rrf_splade,chatgpt-x080,general,test,What share of the bat's overall length can the handle make up at most?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+hybrid_rrf_splade,chatgpt-x081,general,test,How thick can the protective material on the toe of the blade be?,2,0.0,1.0,0.5,0.6509209298071326,icc_men_test_pc_2026_10
+hybrid_rrf_splade,chatgpt-x082,general,test,How long is the pitch in metres?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+hybrid_rrf_splade,chatgpt-x083,general,test,Can anyone walk across the pitch area in spiked shoes during an interval?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+hybrid_rrf_splade,chatgpt-x084,general,test,A player starts bouncing a ball on the pitch during the lunch break. Is that allowed?,3,0.0,1.0,0.3333333333333333,0.3065735963827292,icc_men_test_pc_2026_10
+hybrid_rrf_splade,chatgpt-x085,general,test,A wicket falls two minutes before the scheduled tea break. Does the break start straight away?,,0.0,0.0,0.0,0.0,icc_men_test_pc_2026_10
+hybrid_rrf_splade,chatgpt-x086,general,test,The chasing side needs three to win and hits a four after the batters have run one. How much of that boundary is credited?,1,1.0,1.0,1.0,0.9197207891481876,icc_men_test_4day_pc_2026_10
+hybrid_rrf_splade,chatgpt-x087,general,test,"A catch is taken after the batters have crossed once, and the team still wouldn't have enough without those runs. Do those runs count towards the winning total?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+hybrid_rrf_splade,chatgpt-x088,general,test,Who decides whether the pitch is fit to play on?,2,0.0,1.0,0.5,0.6509209298071326,icc_men_test_pc_2026_10
+hybrid_rrf_splade,chatgpt-x089,general,test,"A captain declares, then wants to take it back. Can he?",1,1.0,1.0,1.0,0.9197207891481876,icc_men_test_pc_2026_10
+hybrid_rrf_splade,chatgpt-x090,general,test,The team defending a total wins a Test. How is the margin of victory stated?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+hybrid_rrf_splade,chatgpt-x091,format_specific,test,"In a Test, how many overs old must the ball be before the fielding captain can ask for a replacement?",2,0.0,1.0,0.5,0.6509209298071326,icc_men_test_pc_2026_10
+hybrid_rrf_splade,chatgpt-x092,format_specific,test,A Test ball is lost after 115 overs. What does it get replaced with?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+hybrid_rrf_splade,chatgpt-x093,format_specific,test,How long is the lunch break in a Test?,2,0.0,1.0,0.5,0.6934264036172708,icc_men_test_pc_2026_10
+hybrid_rrf_splade,chatgpt-x094,format_specific,test,How long does the tea break last in Test cricket?,1,1.0,1.0,1.0,0.8503449055347546,icc_men_test_pc_2026_10
+hybrid_rrf_splade,chatgpt-x095,format_specific,test,How long is the gap between the two innings in a Test?,2,0.0,1.0,0.5,0.6934264036172708,icc_men_test_4day_pc_2026_10
+hybrid_rrf_splade,chatgpt-x096,format_specific,test,What's the longest a drinks break can run in a Test?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+hybrid_rrf_splade,chatgpt-x097,format_specific,test,How many drinks breaks are scheduled in each Test session?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+hybrid_rrf_splade,chatgpt-x098,format_specific,test,Can the players take drinks in the final hour of a Test?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+hybrid_rrf_splade,chatgpt-x099,format_specific,test,"At the end of a Test day, how much extra playing time can the umpires add if a result is still possible?",1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+hybrid_rrf_splade,chatgpt-x100,format_specific,test,Under what circumstances does a Test end level as a tie?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+weighted_a03,chatgpt-x001,format_specific,t20i,How many minutes long is the break between the two innings in a T20I?,5,0.0,1.0,0.2,0.38685280723454163,icc_men_t20i_pc_2026_10
+weighted_a03,chatgpt-x002,format_specific,t20i,"In a T20I, how long is the single drinks break each side gets during its innings?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+weighted_a03,chatgpt-x003,format_specific,t20i,"How long should each half of a T20I be, in playing time, under the hours of play rule?",7,0.0,0.0,0.14285714285714285,0.0,icc_men_t20i_pc_2026_10
+weighted_a03,chatgpt-x004,format_specific,t20i,What's the slowest over rate per hour a T20I fielding side is expected to stay above?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a03,chatgpt-x005,format_specific,t20i,How many overs does each team face in a T20I when there's no rain or other disruption?,8,0.0,0.0,0.125,0.0,icc_men_t20i_pc_2026_10
+weighted_a03,chatgpt-x006,format_specific,t20i,What's the most overs one bowler can send down in a full T20I innings?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a03,chatgpt-x007,format_specific,t20i,Rain cuts both T20I innings down to eight overs a side. How many can one bowler bowl?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a03,chatgpt-x008,format_specific,t20i,What's the minimum number of overs each side must have batted for a T20I to produce a result?,6,0.0,0.0,0.16666666666666666,0.0,icc_men_t20i_pc_2026_10
+weighted_a03,chatgpt-x009,format_specific,t20i,How many overs of fielding restrictions apply at the start of each innings in a T20I?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+weighted_a03,chatgpt-x010,format_specific,t20i,It's the third over of a T20I innings. How many fielders can be outside the 30-yard circle when the ball is bowled?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a03,chatgpt-x011,format_specific,t20i,"Once the powerplay is over in a T20I, what's the cap on fielders outside the circle?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a03,chatgpt-x012,format_specific,t20i,A T20I fielding side is behind the clock and misses the cut-off time for starting the next over. How does that restrict their field for the rest of the innings?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+weighted_a03,chatgpt-x013,format_specific,t20i,"After a wicket falls in a T20I, how long does the incoming batter have to be ready to face?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a03,chatgpt-x014,general,t20i,Within what window before the scheduled start must the captains do the coin toss in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a03,chatgpt-x015,general,t20i,"The captain who won the toss in a T20I said he'd bowl, then changes his mind after another look at the pitch. Can he switch?",4,0.0,1.0,0.25,0.43067655807339306,icc_men_t20i_pc_2026_10
+weighted_a03,chatgpt-x016,general,t20i,What gesture does a player make to ask for a DRS review in a T20I?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+weighted_a03,chatgpt-x017,general,t20i,"In a T20I review of a not-out LBW, beyond what distance from the stumps does the impact point alone keep the not-out call standing even if the ball is hitting?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a03,chatgpt-x018,general,t20i,How many legal deliveries make up an over in a T20I?,,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+weighted_a03,chatgpt-x019,general,t20i,"Just before the batter can play at the ball, the bails drop off by themselves without anyone touching them. What does the umpire do?",,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+weighted_a03,chatgpt-x020,general,t20i,The bowler lets the ball slip out of his hand by accident in the middle of his run-up. What should the umpire call?,,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+weighted_a03,chatgpt-x021,general,t20i,How much can a bowler's arm straighten during delivery before the action is treated as illegal?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a03,chatgpt-x022,general,t20i,A bowler lands with his toes lifted in the air but just behind the popping crease. Is his front-foot landing legal?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a03,chatgpt-x023,general,t20i,What happens if a delivery pitches twice before it gets to the batter?,,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+weighted_a03,chatgpt-x024,general,t20i,"If a ball could be called both a wide and a no-ball, which call wins?",3,0.0,1.0,0.3333333333333333,0.5,icc_men_t20i_pc_2026_10
+weighted_a03,chatgpt-x025,general,t20i,What does the umpire do with their arm to show it's a free hit?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a03,chatgpt-x026,general,t20i,"On a free hit in a T20I, can the batter be given out stumped?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a03,chatgpt-x027,general,t20i,A short ball bounces and sails over the head of a batter standing upright in his crease. Is it a wide?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+weighted_a03,chatgpt-x028,general,t20i,Can a batter be stumped off a wide ball?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a03,chatgpt-x029,general,t20i,Where is the fielding side allowed to leave a spare helmet on the ground?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a03,chatgpt-x030,general,t20i,How many fielders can stand on the leg side at the moment the bowler delivers?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a03,chatgpt-x031,general,t20i,"The ball hits the batter's pad high, above bail height, but in line with the stumps and heading for them. Can that still be LBW?",3,0.0,1.0,0.3333333333333333,0.5,icc_men_t20i_pc_2026_10
+weighted_a03,chatgpt-x032,general,t20i,A batter's foot knocks off a bail while he scrambles to avoid being stumped. Is he out hit wicket?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+weighted_a03,chatgpt-x033,general,t20i,"The batter hits the ball, it brushes the umpire, and then a fielder holds it. Is that a fair catch?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a03,chatgpt-x034,general,t20i,How far on each side of the pitch do the covers have to extend?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a03,chatgpt-x035,general,t20i,How early before the scheduled start do the covers have to come off if it isn't raining?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a03,chatgpt-x036,format_specific,odi,How often are drinks breaks taken in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+weighted_a03,chatgpt-x037,format_specific,odi,"In an ODI, how long is each of the two playing sessions meant to last, and what's the gap between them?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+weighted_a03,chatgpt-x038,format_specific,odi,What over rate per hour must an ODI fielding side maintain?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+weighted_a03,chatgpt-x039,format_specific,odi,How frequently does the third umpire have to report the fielding side's over-rate position in an ODI?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+weighted_a03,chatgpt-x040,format_specific,odi,How many overs does each side get in a complete ODI?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+weighted_a03,chatgpt-x041,format_specific,odi,"After a rain delay, what's the fewest overs the chasing side must face for an ODI to count as a match?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+weighted_a03,chatgpt-x042,format_specific,odi,"In a 50-over ODI innings, which overs make up the first powerplay?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+weighted_a03,chatgpt-x043,format_specific,odi,Which overs of a 50-over ODI innings are covered by the final powerplay?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+weighted_a03,chatgpt-x044,format_specific,odi,"During the middle overs of an ODI, how many fielders may stand outside the fielding circle?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+weighted_a03,chatgpt-x045,format_specific,odi,How many unsuccessful DRS reviews can each ODI team use per innings?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+weighted_a03,chatgpt-x046,general,odi,How close to the scheduled start of an ODI can the toss take place at the very latest?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_odi_pc_2026_10
+weighted_a03,chatgpt-x047,general,odi,Can a fielder knock the bails off with his bare hand if the ball isn't in that hand?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+weighted_a03,chatgpt-x048,general,odi,One bail has already fallen off. What does a fielder need to do to break the wicket?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+weighted_a03,chatgpt-x049,general,odi,"Both batters are standing in the same crease, then one of them runs off. Whose crease is it now?",,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+weighted_a03,chatgpt-x050,general,odi,How late can the fielding side still appeal after a delivery?,,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+weighted_a03,chatgpt-x051,general,odi,Which umpire gives the decision on a stumping appeal?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_odi_pc_2026_10
+weighted_a03,chatgpt-x052,general,odi,"A batter's stumps are hit, but he'd also have been out another way on that ball. Which dismissal is recorded?",,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+weighted_a03,chatgpt-x053,general,odi,"If a batter is both caught and could be given out another way, which dismissal goes in the book?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+weighted_a03,chatgpt-x054,general,odi,A batter plays the ball a second time just to protect his stumps. Can the batters run?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_odi_pc_2026_10
+weighted_a03,chatgpt-x055,general,odi,Can a batter be given out LBW off a no-ball?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_odi_pc_2026_10
+weighted_a03,chatgpt-x056,general,odi,"The ball pitches outside leg stump, then hits the batter's pad in front of the stumps. Can that be LBW?",3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+weighted_a03,chatgpt-x057,general,odi,What happens to the ball after a no-ball in an ODI?,,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+weighted_a03,chatgpt-x058,general,odi,A no-ball has just been bowled. Can the fielding captain rearrange his fielders for the free hit?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+weighted_a03,chatgpt-x059,general,odi,Where must a bowler's back foot land in his delivery stride?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+weighted_a03,chatgpt-x060,general,odi,Which umpire signals no-ball when a fielding restriction is broken in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+weighted_a03,chatgpt-x061,general,odi,How many seconds does a player have to ask for a DRS review once the ball is dead?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+weighted_a03,chatgpt-x062,general,odi,"If a DRS LBW review comes back as umpire's call, does the team lose a review?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+weighted_a03,chatgpt-x063,general,odi,"A team asks for DRS on a not-out call, but the replay shows the delivery was a no-ball. Does that use up one of their reviews?",,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+weighted_a03,chatgpt-x064,general,odi,"When the third umpire can't tell anything conclusive from the replays, which decision stands?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+weighted_a03,chatgpt-x065,general,odi,A batter was dismissed in the first super over and it ends level. Can he bat in the next one?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+weighted_a03,chatgpt-x066,format_specific,test,"In a five-day Test, what's the minimum number of overs targeted on each day except the last?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_4day_pc_2026_10
+weighted_a03,chatgpt-x067,format_specific,test,How many overs should a four-day Test aim to bowl on each day apart from the final day?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_test_4day_pc_2026_10
+weighted_a03,chatgpt-x068,format_specific,test,What's the minimum overs requirement on the final day of a five-day Test?,8,0.0,0.0,0.125,0.0,icc_men_test_4day_pc_2026_10
+weighted_a03,chatgpt-x069,format_specific,test,"In a four-day Test, how many overs must be bowled at minimum on the final day?",3,0.0,1.0,0.3333333333333333,0.5,icc_men_test_4day_pc_2026_10
+weighted_a03,chatgpt-x070,format_specific,test,"In a five-day Test, how big a first-innings lead lets the side batting first make the other team follow on?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_4day_pc_2026_10
+weighted_a03,chatgpt-x071,format_specific,test,What lead do you need in a four-day Test to enforce the follow-on?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+weighted_a03,chatgpt-x072,format_specific,test,How many hours of scheduled play are there each day in a four-day Test?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+weighted_a03,chatgpt-x073,format_specific,test,"In a five-day Test, how long does play have to be suspended on a day before the minimum overs start being reduced?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_4day_pc_2026_10
+weighted_a03,chatgpt-x074,format_specific,test,"In a four-day Test, how much lost time on a single day triggers a cut to the minimum overs?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_pc_2026_10
+weighted_a03,chatgpt-x075,format_specific,test,"If play is lost on one day of a four-day Test, is extra time added to the following days to make it up?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_pc_2026_10
+weighted_a03,chatgpt-x076,general,test,What's the heaviest a new ball can legally weigh in grams?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+weighted_a03,chatgpt-x077,general,test,What's the biggest circumference allowed for a new ball?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+weighted_a03,chatgpt-x078,general,test,Can a bat's blade be made partly out of anything other than timber?,,0.0,0.0,0.0,0.0,icc_men_test_4day_pc_2026_10
+weighted_a03,chatgpt-x079,general,test,"How long can a bat be at most, in centimetres?",1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+weighted_a03,chatgpt-x080,general,test,What share of the bat's overall length can the handle make up at most?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+weighted_a03,chatgpt-x081,general,test,How thick can the protective material on the toe of the blade be?,3,0.0,1.0,0.3333333333333333,0.5706417189553201,icc_men_test_pc_2026_10
+weighted_a03,chatgpt-x082,general,test,How long is the pitch in metres?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+weighted_a03,chatgpt-x083,general,test,Can anyone walk across the pitch area in spiked shoes during an interval?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+weighted_a03,chatgpt-x084,general,test,A player starts bouncing a ball on the pitch during the lunch break. Is that allowed?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+weighted_a03,chatgpt-x085,general,test,A wicket falls two minutes before the scheduled tea break. Does the break start straight away?,,0.0,0.0,0.0,0.0,icc_men_test_pc_2026_10
+weighted_a03,chatgpt-x086,general,test,The chasing side needs three to win and hits a four after the batters have run one. How much of that boundary is credited?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+weighted_a03,chatgpt-x087,general,test,"A catch is taken after the batters have crossed once, and the team still wouldn't have enough without those runs. Do those runs count towards the winning total?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+weighted_a03,chatgpt-x088,general,test,Who decides whether the pitch is fit to play on?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+weighted_a03,chatgpt-x089,general,test,"A captain declares, then wants to take it back. Can he?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+weighted_a03,chatgpt-x090,general,test,The team defending a total wins a Test. How is the margin of victory stated?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+weighted_a03,chatgpt-x091,format_specific,test,"In a Test, how many overs old must the ball be before the fielding captain can ask for a replacement?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+weighted_a03,chatgpt-x092,format_specific,test,A Test ball is lost after 115 overs. What does it get replaced with?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+weighted_a03,chatgpt-x093,format_specific,test,How long is the lunch break in a Test?,5,0.0,1.0,0.2,0.23719771276929622,icc_men_test_pc_2026_10
+weighted_a03,chatgpt-x094,format_specific,test,How long does the tea break last in Test cricket?,,0.0,0.0,0.0,0.0,icc_men_test_pc_2026_10
+weighted_a03,chatgpt-x095,format_specific,test,How long is the gap between the two innings in a Test?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+weighted_a03,chatgpt-x096,format_specific,test,What's the longest a drinks break can run in a Test?,5,0.0,1.0,0.2,0.23719771276929622,icc_men_test_pc_2026_10
+weighted_a03,chatgpt-x097,format_specific,test,How many drinks breaks are scheduled in each Test session?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+weighted_a03,chatgpt-x098,format_specific,test,Can the players take drinks in the final hour of a Test?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+weighted_a03,chatgpt-x099,format_specific,test,"At the end of a Test day, how much extra playing time can the umpires add if a result is still possible?",1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+weighted_a03,chatgpt-x100,format_specific,test,Under what circumstances does a Test end level as a tie?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+weighted_a05,chatgpt-x001,format_specific,t20i,How many minutes long is the break between the two innings in a T20I?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_t20i_pc_2026_10
+weighted_a05,chatgpt-x002,format_specific,t20i,"In a T20I, how long is the single drinks break each side gets during its innings?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a05,chatgpt-x003,format_specific,t20i,"How long should each half of a T20I be, in playing time, under the hours of play rule?",6,0.0,0.0,0.16666666666666666,0.0,icc_men_t20i_pc_2026_10
+weighted_a05,chatgpt-x004,format_specific,t20i,What's the slowest over rate per hour a T20I fielding side is expected to stay above?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a05,chatgpt-x005,format_specific,t20i,How many overs does each team face in a T20I when there's no rain or other disruption?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_t20i_pc_2026_10
+weighted_a05,chatgpt-x006,format_specific,t20i,What's the most overs one bowler can send down in a full T20I innings?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a05,chatgpt-x007,format_specific,t20i,Rain cuts both T20I innings down to eight overs a side. How many can one bowler bowl?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a05,chatgpt-x008,format_specific,t20i,What's the minimum number of overs each side must have batted for a T20I to produce a result?,6,0.0,0.0,0.16666666666666666,0.0,icc_men_t20i_pc_2026_10
+weighted_a05,chatgpt-x009,format_specific,t20i,How many overs of fielding restrictions apply at the start of each innings in a T20I?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+weighted_a05,chatgpt-x010,format_specific,t20i,It's the third over of a T20I innings. How many fielders can be outside the 30-yard circle when the ball is bowled?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a05,chatgpt-x011,format_specific,t20i,"Once the powerplay is over in a T20I, what's the cap on fielders outside the circle?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a05,chatgpt-x012,format_specific,t20i,A T20I fielding side is behind the clock and misses the cut-off time for starting the next over. How does that restrict their field for the rest of the innings?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+weighted_a05,chatgpt-x013,format_specific,t20i,"After a wicket falls in a T20I, how long does the incoming batter have to be ready to face?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a05,chatgpt-x014,general,t20i,Within what window before the scheduled start must the captains do the coin toss in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a05,chatgpt-x015,general,t20i,"The captain who won the toss in a T20I said he'd bowl, then changes his mind after another look at the pitch. Can he switch?",3,0.0,1.0,0.3333333333333333,0.5,icc_men_t20i_pc_2026_10
+weighted_a05,chatgpt-x016,general,t20i,What gesture does a player make to ask for a DRS review in a T20I?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+weighted_a05,chatgpt-x017,general,t20i,"In a T20I review of a not-out LBW, beyond what distance from the stumps does the impact point alone keep the not-out call standing even if the ball is hitting?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a05,chatgpt-x018,general,t20i,How many legal deliveries make up an over in a T20I?,9,0.0,0.0,0.1111111111111111,0.0,icc_men_t20i_pc_2026_10
+weighted_a05,chatgpt-x019,general,t20i,"Just before the batter can play at the ball, the bails drop off by themselves without anyone touching them. What does the umpire do?",,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+weighted_a05,chatgpt-x020,general,t20i,The bowler lets the ball slip out of his hand by accident in the middle of his run-up. What should the umpire call?,,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+weighted_a05,chatgpt-x021,general,t20i,How much can a bowler's arm straighten during delivery before the action is treated as illegal?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a05,chatgpt-x022,general,t20i,A bowler lands with his toes lifted in the air but just behind the popping crease. Is his front-foot landing legal?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a05,chatgpt-x023,general,t20i,What happens if a delivery pitches twice before it gets to the batter?,,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+weighted_a05,chatgpt-x024,general,t20i,"If a ball could be called both a wide and a no-ball, which call wins?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+weighted_a05,chatgpt-x025,general,t20i,What does the umpire do with their arm to show it's a free hit?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+weighted_a05,chatgpt-x026,general,t20i,"On a free hit in a T20I, can the batter be given out stumped?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a05,chatgpt-x027,general,t20i,A short ball bounces and sails over the head of a batter standing upright in his crease. Is it a wide?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a05,chatgpt-x028,general,t20i,Can a batter be stumped off a wide ball?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+weighted_a05,chatgpt-x029,general,t20i,Where is the fielding side allowed to leave a spare helmet on the ground?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a05,chatgpt-x030,general,t20i,How many fielders can stand on the leg side at the moment the bowler delivers?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a05,chatgpt-x031,general,t20i,"The ball hits the batter's pad high, above bail height, but in line with the stumps and heading for them. Can that still be LBW?",3,0.0,1.0,0.3333333333333333,0.5,icc_men_t20i_pc_2026_10
+weighted_a05,chatgpt-x032,general,t20i,A batter's foot knocks off a bail while he scrambles to avoid being stumped. Is he out hit wicket?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a05,chatgpt-x033,general,t20i,"The batter hits the ball, it brushes the umpire, and then a fielder holds it. Is that a fair catch?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a05,chatgpt-x034,general,t20i,How far on each side of the pitch do the covers have to extend?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a05,chatgpt-x035,general,t20i,How early before the scheduled start do the covers have to come off if it isn't raining?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a05,chatgpt-x036,format_specific,odi,How often are drinks breaks taken in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+weighted_a05,chatgpt-x037,format_specific,odi,"In an ODI, how long is each of the two playing sessions meant to last, and what's the gap between them?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+weighted_a05,chatgpt-x038,format_specific,odi,What over rate per hour must an ODI fielding side maintain?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+weighted_a05,chatgpt-x039,format_specific,odi,How frequently does the third umpire have to report the fielding side's over-rate position in an ODI?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+weighted_a05,chatgpt-x040,format_specific,odi,How many overs does each side get in a complete ODI?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+weighted_a05,chatgpt-x041,format_specific,odi,"After a rain delay, what's the fewest overs the chasing side must face for an ODI to count as a match?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+weighted_a05,chatgpt-x042,format_specific,odi,"In a 50-over ODI innings, which overs make up the first powerplay?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+weighted_a05,chatgpt-x043,format_specific,odi,Which overs of a 50-over ODI innings are covered by the final powerplay?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+weighted_a05,chatgpt-x044,format_specific,odi,"During the middle overs of an ODI, how many fielders may stand outside the fielding circle?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+weighted_a05,chatgpt-x045,format_specific,odi,How many unsuccessful DRS reviews can each ODI team use per innings?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+weighted_a05,chatgpt-x046,general,odi,How close to the scheduled start of an ODI can the toss take place at the very latest?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+weighted_a05,chatgpt-x047,general,odi,Can a fielder knock the bails off with his bare hand if the ball isn't in that hand?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+weighted_a05,chatgpt-x048,general,odi,One bail has already fallen off. What does a fielder need to do to break the wicket?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+weighted_a05,chatgpt-x049,general,odi,"Both batters are standing in the same crease, then one of them runs off. Whose crease is it now?",,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+weighted_a05,chatgpt-x050,general,odi,How late can the fielding side still appeal after a delivery?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_odi_pc_2026_10
+weighted_a05,chatgpt-x051,general,odi,Which umpire gives the decision on a stumping appeal?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_odi_pc_2026_10
+weighted_a05,chatgpt-x052,general,odi,"A batter's stumps are hit, but he'd also have been out another way on that ball. Which dismissal is recorded?",,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+weighted_a05,chatgpt-x053,general,odi,"If a batter is both caught and could be given out another way, which dismissal goes in the book?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+weighted_a05,chatgpt-x054,general,odi,A batter plays the ball a second time just to protect his stumps. Can the batters run?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_odi_pc_2026_10
+weighted_a05,chatgpt-x055,general,odi,Can a batter be given out LBW off a no-ball?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_odi_pc_2026_10
+weighted_a05,chatgpt-x056,general,odi,"The ball pitches outside leg stump, then hits the batter's pad in front of the stumps. Can that be LBW?",3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+weighted_a05,chatgpt-x057,general,odi,What happens to the ball after a no-ball in an ODI?,,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+weighted_a05,chatgpt-x058,general,odi,A no-ball has just been bowled. Can the fielding captain rearrange his fielders for the free hit?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+weighted_a05,chatgpt-x059,general,odi,Where must a bowler's back foot land in his delivery stride?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+weighted_a05,chatgpt-x060,general,odi,Which umpire signals no-ball when a fielding restriction is broken in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+weighted_a05,chatgpt-x061,general,odi,How many seconds does a player have to ask for a DRS review once the ball is dead?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+weighted_a05,chatgpt-x062,general,odi,"If a DRS LBW review comes back as umpire's call, does the team lose a review?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+weighted_a05,chatgpt-x063,general,odi,"A team asks for DRS on a not-out call, but the replay shows the delivery was a no-ball. Does that use up one of their reviews?",,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+weighted_a05,chatgpt-x064,general,odi,"When the third umpire can't tell anything conclusive from the replays, which decision stands?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+weighted_a05,chatgpt-x065,general,odi,A batter was dismissed in the first super over and it ends level. Can he bat in the next one?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+weighted_a05,chatgpt-x066,format_specific,test,"In a five-day Test, what's the minimum number of overs targeted on each day except the last?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_4day_pc_2026_10
+weighted_a05,chatgpt-x067,format_specific,test,How many overs should a four-day Test aim to bowl on each day apart from the final day?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_4day_pc_2026_10
+weighted_a05,chatgpt-x068,format_specific,test,What's the minimum overs requirement on the final day of a five-day Test?,7,0.0,0.0,0.14285714285714285,0.0,icc_men_test_4day_pc_2026_10
+weighted_a05,chatgpt-x069,format_specific,test,"In a four-day Test, how many overs must be bowled at minimum on the final day?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_4day_pc_2026_10
+weighted_a05,chatgpt-x070,format_specific,test,"In a five-day Test, how big a first-innings lead lets the side batting first make the other team follow on?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_4day_pc_2026_10
+weighted_a05,chatgpt-x071,format_specific,test,What lead do you need in a four-day Test to enforce the follow-on?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+weighted_a05,chatgpt-x072,format_specific,test,How many hours of scheduled play are there each day in a four-day Test?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+weighted_a05,chatgpt-x073,format_specific,test,"In a five-day Test, how long does play have to be suspended on a day before the minimum overs start being reduced?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_4day_pc_2026_10
+weighted_a05,chatgpt-x074,format_specific,test,"In a four-day Test, how much lost time on a single day triggers a cut to the minimum overs?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_pc_2026_10
+weighted_a05,chatgpt-x075,format_specific,test,"If play is lost on one day of a four-day Test, is extra time added to the following days to make it up?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_pc_2026_10
+weighted_a05,chatgpt-x076,general,test,What's the heaviest a new ball can legally weigh in grams?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+weighted_a05,chatgpt-x077,general,test,What's the biggest circumference allowed for a new ball?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+weighted_a05,chatgpt-x078,general,test,Can a bat's blade be made partly out of anything other than timber?,,0.0,0.0,0.0,0.0,icc_men_test_4day_pc_2026_10
+weighted_a05,chatgpt-x079,general,test,"How long can a bat be at most, in centimetres?",1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+weighted_a05,chatgpt-x080,general,test,What share of the bat's overall length can the handle make up at most?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+weighted_a05,chatgpt-x081,general,test,How thick can the protective material on the toe of the blade be?,3,0.0,1.0,0.3333333333333333,0.5706417189553201,icc_men_test_pc_2026_10
+weighted_a05,chatgpt-x082,general,test,How long is the pitch in metres?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+weighted_a05,chatgpt-x083,general,test,Can anyone walk across the pitch area in spiked shoes during an interval?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+weighted_a05,chatgpt-x084,general,test,A player starts bouncing a ball on the pitch during the lunch break. Is that allowed?,3,0.0,1.0,0.3333333333333333,0.5706417189553201,icc_men_test_pc_2026_10
+weighted_a05,chatgpt-x085,general,test,A wicket falls two minutes before the scheduled tea break. Does the break start straight away?,,0.0,0.0,0.0,0.0,icc_men_test_pc_2026_10
+weighted_a05,chatgpt-x086,general,test,The chasing side needs three to win and hits a four after the batters have run one. How much of that boundary is credited?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+weighted_a05,chatgpt-x087,general,test,"A catch is taken after the batters have crossed once, and the team still wouldn't have enough without those runs. Do those runs count towards the winning total?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+weighted_a05,chatgpt-x088,general,test,Who decides whether the pitch is fit to play on?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+weighted_a05,chatgpt-x089,general,test,"A captain declares, then wants to take it back. Can he?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+weighted_a05,chatgpt-x090,general,test,The team defending a total wins a Test. How is the margin of victory stated?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+weighted_a05,chatgpt-x091,format_specific,test,"In a Test, how many overs old must the ball be before the fielding captain can ask for a replacement?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+weighted_a05,chatgpt-x092,format_specific,test,A Test ball is lost after 115 overs. What does it get replaced with?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+weighted_a05,chatgpt-x093,format_specific,test,How long is the lunch break in a Test?,3,0.0,1.0,0.3333333333333333,0.5706417189553201,icc_men_test_pc_2026_10
+weighted_a05,chatgpt-x094,format_specific,test,How long does the tea break last in Test cricket?,6,0.0,0.0,0.16666666666666666,0.0,icc_men_test_4day_pc_2026_10
+weighted_a05,chatgpt-x095,format_specific,test,How long is the gap between the two innings in a Test?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+weighted_a05,chatgpt-x096,format_specific,test,What's the longest a drinks break can run in a Test?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+weighted_a05,chatgpt-x097,format_specific,test,How many drinks breaks are scheduled in each Test session?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+weighted_a05,chatgpt-x098,format_specific,test,Can the players take drinks in the final hour of a Test?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+weighted_a05,chatgpt-x099,format_specific,test,"At the end of a Test day, how much extra playing time can the umpires add if a result is still possible?",1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+weighted_a05,chatgpt-x100,format_specific,test,Under what circumstances does a Test end level as a tie?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+weighted_a07,chatgpt-x001,format_specific,t20i,How many minutes long is the break between the two innings in a T20I?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+weighted_a07,chatgpt-x002,format_specific,t20i,"In a T20I, how long is the single drinks break each side gets during its innings?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a07,chatgpt-x003,format_specific,t20i,"How long should each half of a T20I be, in playing time, under the hours of play rule?",5,0.0,1.0,0.2,0.38685280723454163,icc_men_t20i_pc_2026_10
+weighted_a07,chatgpt-x004,format_specific,t20i,What's the slowest over rate per hour a T20I fielding side is expected to stay above?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a07,chatgpt-x005,format_specific,t20i,How many overs does each team face in a T20I when there's no rain or other disruption?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+weighted_a07,chatgpt-x006,format_specific,t20i,What's the most overs one bowler can send down in a full T20I innings?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a07,chatgpt-x007,format_specific,t20i,Rain cuts both T20I innings down to eight overs a side. How many can one bowler bowl?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a07,chatgpt-x008,format_specific,t20i,What's the minimum number of overs each side must have batted for a T20I to produce a result?,6,0.0,0.0,0.16666666666666666,0.0,icc_men_t20i_pc_2026_10
+weighted_a07,chatgpt-x009,format_specific,t20i,How many overs of fielding restrictions apply at the start of each innings in a T20I?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+weighted_a07,chatgpt-x010,format_specific,t20i,It's the third over of a T20I innings. How many fielders can be outside the 30-yard circle when the ball is bowled?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a07,chatgpt-x011,format_specific,t20i,"Once the powerplay is over in a T20I, what's the cap on fielders outside the circle?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a07,chatgpt-x012,format_specific,t20i,A T20I fielding side is behind the clock and misses the cut-off time for starting the next over. How does that restrict their field for the rest of the innings?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+weighted_a07,chatgpt-x013,format_specific,t20i,"After a wicket falls in a T20I, how long does the incoming batter have to be ready to face?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a07,chatgpt-x014,general,t20i,Within what window before the scheduled start must the captains do the coin toss in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a07,chatgpt-x015,general,t20i,"The captain who won the toss in a T20I said he'd bowl, then changes his mind after another look at the pitch. Can he switch?",3,0.0,1.0,0.3333333333333333,0.5,icc_men_t20i_pc_2026_10
+weighted_a07,chatgpt-x016,general,t20i,What gesture does a player make to ask for a DRS review in a T20I?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a07,chatgpt-x017,general,t20i,"In a T20I review of a not-out LBW, beyond what distance from the stumps does the impact point alone keep the not-out call standing even if the ball is hitting?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a07,chatgpt-x018,general,t20i,How many legal deliveries make up an over in a T20I?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_t20i_pc_2026_10
+weighted_a07,chatgpt-x019,general,t20i,"Just before the batter can play at the ball, the bails drop off by themselves without anyone touching them. What does the umpire do?",,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+weighted_a07,chatgpt-x020,general,t20i,The bowler lets the ball slip out of his hand by accident in the middle of his run-up. What should the umpire call?,,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+weighted_a07,chatgpt-x021,general,t20i,How much can a bowler's arm straighten during delivery before the action is treated as illegal?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a07,chatgpt-x022,general,t20i,A bowler lands with his toes lifted in the air but just behind the popping crease. Is his front-foot landing legal?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a07,chatgpt-x023,general,t20i,What happens if a delivery pitches twice before it gets to the batter?,,0.0,0.0,0.0,0.0,icc_men_t20i_pc_2026_10
+weighted_a07,chatgpt-x024,general,t20i,"If a ball could be called both a wide and a no-ball, which call wins?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+weighted_a07,chatgpt-x025,general,t20i,What does the umpire do with their arm to show it's a free hit?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+weighted_a07,chatgpt-x026,general,t20i,"On a free hit in a T20I, can the batter be given out stumped?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a07,chatgpt-x027,general,t20i,A short ball bounces and sails over the head of a batter standing upright in his crease. Is it a wide?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a07,chatgpt-x028,general,t20i,Can a batter be stumped off a wide ball?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+weighted_a07,chatgpt-x029,general,t20i,Where is the fielding side allowed to leave a spare helmet on the ground?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a07,chatgpt-x030,general,t20i,How many fielders can stand on the leg side at the moment the bowler delivers?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a07,chatgpt-x031,general,t20i,"The ball hits the batter's pad high, above bail height, but in line with the stumps and heading for them. Can that still be LBW?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a07,chatgpt-x032,general,t20i,A batter's foot knocks off a bail while he scrambles to avoid being stumped. Is he out hit wicket?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_t20i_pc_2026_10
+weighted_a07,chatgpt-x033,general,t20i,"The batter hits the ball, it brushes the umpire, and then a fielder holds it. Is that a fair catch?",1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a07,chatgpt-x034,general,t20i,How far on each side of the pitch do the covers have to extend?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a07,chatgpt-x035,general,t20i,How early before the scheduled start do the covers have to come off if it isn't raining?,1,1.0,1.0,1.0,1.0,icc_men_t20i_pc_2026_10
+weighted_a07,chatgpt-x036,format_specific,odi,How often are drinks breaks taken in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+weighted_a07,chatgpt-x037,format_specific,odi,"In an ODI, how long is each of the two playing sessions meant to last, and what's the gap between them?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+weighted_a07,chatgpt-x038,format_specific,odi,What over rate per hour must an ODI fielding side maintain?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+weighted_a07,chatgpt-x039,format_specific,odi,How frequently does the third umpire have to report the fielding side's over-rate position in an ODI?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+weighted_a07,chatgpt-x040,format_specific,odi,How many overs does each side get in a complete ODI?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+weighted_a07,chatgpt-x041,format_specific,odi,"After a rain delay, what's the fewest overs the chasing side must face for an ODI to count as a match?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+weighted_a07,chatgpt-x042,format_specific,odi,"In a 50-over ODI innings, which overs make up the first powerplay?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+weighted_a07,chatgpt-x043,format_specific,odi,Which overs of a 50-over ODI innings are covered by the final powerplay?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+weighted_a07,chatgpt-x044,format_specific,odi,"During the middle overs of an ODI, how many fielders may stand outside the fielding circle?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+weighted_a07,chatgpt-x045,format_specific,odi,How many unsuccessful DRS reviews can each ODI team use per innings?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+weighted_a07,chatgpt-x046,general,odi,How close to the scheduled start of an ODI can the toss take place at the very latest?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+weighted_a07,chatgpt-x047,general,odi,Can a fielder knock the bails off with his bare hand if the ball isn't in that hand?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+weighted_a07,chatgpt-x048,general,odi,One bail has already fallen off. What does a fielder need to do to break the wicket?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+weighted_a07,chatgpt-x049,general,odi,"Both batters are standing in the same crease, then one of them runs off. Whose crease is it now?",7,0.0,0.0,0.14285714285714285,0.0,icc_men_odi_pc_2026_10
+weighted_a07,chatgpt-x050,general,odi,How late can the fielding side still appeal after a delivery?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+weighted_a07,chatgpt-x051,general,odi,Which umpire gives the decision on a stumping appeal?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+weighted_a07,chatgpt-x052,general,odi,"A batter's stumps are hit, but he'd also have been out another way on that ball. Which dismissal is recorded?",,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+weighted_a07,chatgpt-x053,general,odi,"If a batter is both caught and could be given out another way, which dismissal goes in the book?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+weighted_a07,chatgpt-x054,general,odi,A batter plays the ball a second time just to protect his stumps. Can the batters run?,3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+weighted_a07,chatgpt-x055,general,odi,Can a batter be given out LBW off a no-ball?,4,0.0,1.0,0.25,0.43067655807339306,icc_men_odi_pc_2026_10
+weighted_a07,chatgpt-x056,general,odi,"The ball pitches outside leg stump, then hits the batter's pad in front of the stumps. Can that be LBW?",3,0.0,1.0,0.3333333333333333,0.5,icc_men_odi_pc_2026_10
+weighted_a07,chatgpt-x057,general,odi,What happens to the ball after a no-ball in an ODI?,,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+weighted_a07,chatgpt-x058,general,odi,A no-ball has just been bowled. Can the fielding captain rearrange his fielders for the free hit?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+weighted_a07,chatgpt-x059,general,odi,Where must a bowler's back foot land in his delivery stride?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_odi_pc_2026_10
+weighted_a07,chatgpt-x060,general,odi,Which umpire signals no-ball when a fielding restriction is broken in an ODI?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+weighted_a07,chatgpt-x061,general,odi,How many seconds does a player have to ask for a DRS review once the ball is dead?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+weighted_a07,chatgpt-x062,general,odi,"If a DRS LBW review comes back as umpire's call, does the team lose a review?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+weighted_a07,chatgpt-x063,general,odi,"A team asks for DRS on a not-out call, but the replay shows the delivery was a no-ball. Does that use up one of their reviews?",,0.0,0.0,0.0,0.0,icc_men_odi_pc_2026_10
+weighted_a07,chatgpt-x064,general,odi,"When the third umpire can't tell anything conclusive from the replays, which decision stands?",1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+weighted_a07,chatgpt-x065,general,odi,A batter was dismissed in the first super over and it ends level. Can he bat in the next one?,1,1.0,1.0,1.0,1.0,icc_men_odi_pc_2026_10
+weighted_a07,chatgpt-x066,format_specific,test,"In a five-day Test, what's the minimum number of overs targeted on each day except the last?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_4day_pc_2026_10
+weighted_a07,chatgpt-x067,format_specific,test,How many overs should a four-day Test aim to bowl on each day apart from the final day?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_4day_pc_2026_10
+weighted_a07,chatgpt-x068,format_specific,test,What's the minimum overs requirement on the final day of a five-day Test?,6,0.0,0.0,0.16666666666666666,0.0,icc_men_test_4day_pc_2026_10
+weighted_a07,chatgpt-x069,format_specific,test,"In a four-day Test, how many overs must be bowled at minimum on the final day?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_4day_pc_2026_10
+weighted_a07,chatgpt-x070,format_specific,test,"In a five-day Test, how big a first-innings lead lets the side batting first make the other team follow on?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_4day_pc_2026_10
+weighted_a07,chatgpt-x071,format_specific,test,What lead do you need in a four-day Test to enforce the follow-on?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+weighted_a07,chatgpt-x072,format_specific,test,How many hours of scheduled play are there each day in a four-day Test?,2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_4day_pc_2026_10
+weighted_a07,chatgpt-x073,format_specific,test,"In a five-day Test, how long does play have to be suspended on a day before the minimum overs start being reduced?",2,0.0,1.0,0.5,0.6309297535714575,icc_men_test_4day_pc_2026_10
+weighted_a07,chatgpt-x074,format_specific,test,"In a four-day Test, how much lost time on a single day triggers a cut to the minimum overs?",1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+weighted_a07,chatgpt-x075,format_specific,test,"If play is lost on one day of a four-day Test, is extra time added to the following days to make it up?",1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+weighted_a07,chatgpt-x076,general,test,What's the heaviest a new ball can legally weigh in grams?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+weighted_a07,chatgpt-x077,general,test,What's the biggest circumference allowed for a new ball?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+weighted_a07,chatgpt-x078,general,test,Can a bat's blade be made partly out of anything other than timber?,9,0.0,0.0,0.1111111111111111,0.0,icc_men_test_4day_pc_2026_10
+weighted_a07,chatgpt-x079,general,test,"How long can a bat be at most, in centimetres?",1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+weighted_a07,chatgpt-x080,general,test,What share of the bat's overall length can the handle make up at most?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+weighted_a07,chatgpt-x081,general,test,How thick can the protective material on the toe of the blade be?,3,0.0,1.0,0.3333333333333333,0.5706417189553201,icc_men_test_pc_2026_10
+weighted_a07,chatgpt-x082,general,test,How long is the pitch in metres?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+weighted_a07,chatgpt-x083,general,test,Can anyone walk across the pitch area in spiked shoes during an interval?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+weighted_a07,chatgpt-x084,general,test,A player starts bouncing a ball on the pitch during the lunch break. Is that allowed?,7,0.0,0.0,0.14285714285714285,0.0,icc_men_test_pc_2026_10
+weighted_a07,chatgpt-x085,general,test,A wicket falls two minutes before the scheduled tea break. Does the break start straight away?,,0.0,0.0,0.0,0.0,icc_men_test_pc_2026_10
+weighted_a07,chatgpt-x086,general,test,The chasing side needs three to win and hits a four after the batters have run one. How much of that boundary is credited?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+weighted_a07,chatgpt-x087,general,test,"A catch is taken after the batters have crossed once, and the team still wouldn't have enough without those runs. Do those runs count towards the winning total?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+weighted_a07,chatgpt-x088,general,test,Who decides whether the pitch is fit to play on?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+weighted_a07,chatgpt-x089,general,test,"A captain declares, then wants to take it back. Can he?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+weighted_a07,chatgpt-x090,general,test,The team defending a total wins a Test. How is the margin of victory stated?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+weighted_a07,chatgpt-x091,format_specific,test,"In a Test, how many overs old must the ball be before the fielding captain can ask for a replacement?",1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+weighted_a07,chatgpt-x092,format_specific,test,A Test ball is lost after 115 overs. What does it get replaced with?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+weighted_a07,chatgpt-x093,format_specific,test,How long is the lunch break in a Test?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+weighted_a07,chatgpt-x094,format_specific,test,How long does the tea break last in Test cricket?,1,1.0,1.0,1.0,0.6131471927654584,icc_men_test_pc_2026_10
+weighted_a07,chatgpt-x095,format_specific,test,How long is the gap between the two innings in a Test?,3,0.0,1.0,0.3333333333333333,0.5706417189553201,icc_men_test_4day_pc_2026_10
+weighted_a07,chatgpt-x096,format_specific,test,What's the longest a drinks break can run in a Test?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+weighted_a07,chatgpt-x097,format_specific,test,How many drinks breaks are scheduled in each Test session?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+weighted_a07,chatgpt-x098,format_specific,test,Can the players take drinks in the final hour of a Test?,1,1.0,1.0,1.0,1.0,icc_men_test_pc_2026_10
+weighted_a07,chatgpt-x099,format_specific,test,"At the end of a Test day, how much extra playing time can the umpires add if a result is still possible?",1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10
+weighted_a07,chatgpt-x100,format_specific,test,Under what circumstances does a Test end level as a tie?,1,1.0,1.0,1.0,1.0,icc_men_test_4day_pc_2026_10

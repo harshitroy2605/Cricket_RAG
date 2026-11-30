@@ -1,5 +1,7 @@
 """Relevance matching, metrics, statistics and the golden set."""
 
+import pytest
+
 from third_umpire.config import PROJECT_ROOT
 from third_umpire.rag.evaluation.golden import load_golden
 from third_umpire.rag.evaluation.matching import evidence_coverage, is_relevant
@@ -57,3 +59,19 @@ def test_permutation_test_separates_real_gaps_from_noise():
     noisy_a = [1.0, 0.0] * 15
     noisy_b = [0.0, 1.0] * 15
     assert paired_permutation_test(noisy_a, noisy_b) == 1.0  # equal means
+
+
+def test_several_question_files_load_together_with_unique_ids(tmp_path):
+    from third_umpire.rag.evaluation.golden import load_golden_sets
+
+    line = (
+        '{"id": "%s", "question": "q?", "format": "t20i", "doc_ids": ["d"], '
+        '"section_id": "1", "evidence": "e", "kind": "general"}\n'
+    )
+    a, b = tmp_path / "a.jsonl", tmp_path / "b.jsonl"
+    a.write_text(line % "x1")
+    b.write_text(line % "y1")
+    assert [q.id for q in load_golden_sets([a, b])] == ["x1", "y1"]
+    b.write_text(line % "x1")
+    with pytest.raises(ValueError, match="duplicate"):
+        load_golden_sets([a, b])
