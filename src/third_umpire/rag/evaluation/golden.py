@@ -37,3 +37,16 @@ def load_golden_sets(paths: list[Path]) -> list[GoldenQuestion]:
     if dupes := sorted({i for i in ids if ids.count(i) > 1}):
         raise ValueError(f"duplicate question ids across files: {dupes[:10]}")
     return questions
+
+
+class UnanswerableQuestion(BaseModel):
+    """A question the ICC playing conditions do not answer; the right reply is to abstain."""
+
+    id: str
+    question: str
+    category: str  # e.g. history, statistics, other_competition, other_sport, prediction
+
+
+def load_unanswerable(path: Path) -> list[UnanswerableQuestion]:
+    with open(path, encoding="utf-8") as f:
+        return [UnanswerableQuestion.model_validate(json.loads(line)) for line in f if line.strip()]

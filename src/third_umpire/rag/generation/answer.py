@@ -14,6 +14,7 @@ What it guarantees beyond calling an LLM:
 
 from __future__ import annotations
 
+import hashlib
 import re
 import time
 from dataclasses import dataclass, field
@@ -21,7 +22,6 @@ from typing import Any
 
 import yaml
 from langchain_core.documents import Document
-from langchain_core.output_parsers import StrOutputParser
 
 from third_umpire.config import get_settings
 from third_umpire.rag.generation.context import expand_section, format_sources, label
@@ -58,6 +58,9 @@ class Answer:
     retrieve_ms: float = 0.0
     generate_ms: float = 0.0
     model: str = ""
+    usage: dict = field(default_factory=dict)  # input/output/total tokens as the provider reports
+    cached: bool = False  # answer reused from the prompt cache (identical prompt + model)
+    prompt_key: str = ""
 
 
 def parse_citations(text: str, sources: list[Document]) -> tuple[list[Citation], list[int]]:
@@ -121,11 +124,15 @@ class RulesQA:
     ):
         self.retriever, self.llm, self.client, self.collection = retriever, llm, client, collection
         self.k, self.expand_sections, self.model_name = k, expand_sections, model_name
-        self.chain = get_prompt(prompt) | llm | StrOutputParser()
+        self.prompt, self.prompt_name = get_prompt(prompt), prompt
 
     @classmethod
-    def from_config(cls, path=None, llm=None, client=None) -> RulesQA:
-        """Build the production pipeline from config/pipeline.yml (see that file)."""
+    def from_config(cls, path=None, llm=None, client=None, overrides=None) -> RulesQA:
+        """Build the production pipeline from config/pipeline.yml (see that file).
+
+        `overrides` replaces top-level keys (e.g. {"retriever": {...}, "k": 5}), which is
+        how the answer-evaluation runner tests variants without editing the file.
+        """
         from third_umpire.rag.embedding import get_embedder
         from third_umpire.rag.embedding.sparse import FastEmbedSparseEncoder
         from third_umpire.rag.indexing import collection_name, get_client
@@ -134,6 +141,7 @@ class RulesQA:
         cfg: dict[str, Any] = yaml.safe_load(
             (path or s.pipeline_config).read_text(encoding="utf-8")
         )
+        cfg.update(overrides or {})
         client = client or get_client()
         sparse = sorted(cfg.get("index_sparse", []))
         name = collection_name(cfg["chunker"], cfg["embedder"], sparse)
@@ -172,13 +180,27 @@ class RulesQA:
             docs = [expand_section(d, self.client, self.collection) for d in docs]
         return docs
 
-    def ask(self, question: str, fmt: str | None = None) -> Answer:
+    def ask(self, question: str, fmt: str | None = None, cache: dict | None = None) -> Answer:
+        """Answer one question. `cache` maps prompt key -> {"text", "usage"}: an identical
+        prompt sent to the same model is not sent again (temperature 0), which lets
+        evaluation variants reuse answers wherever their retrieved sources are the same."""
         fmt = fmt or detect_format(question)
         variant = detect_test_variant(question) if fmt in (None, "test") else None
         t0 = time.perf_counter()
         sources = self.retrieve(question, fmt, variant)
         t1 = time.perf_counter()
-        text = self.chain.invoke({"question": question, "sources": format_sources(sources)}).strip()
+        messages = self.prompt.invoke({"question": question, "sources": format_sources(sources)})
+        key = hashlib.sha1(f"{self.model_name}\n{messages.to_string()}".encode()).hexdigest()
+        cached = cache is not None and key in cache
+        if cached:
+            text, usage = cache[key]["text"], cache[key].get("usage", {})
+        else:
+            msg = self.llm.invoke(messages)
+            text = msg.content if isinstance(msg.content, str) else str(msg.content)
+            text = text.strip()
+            usage = dict(getattr(msg, "usage_metadata", None) or {})
+            if cache is not None:
+                cache[key] = {"text": text, "usage": usage}
         t2 = time.perf_counter()
         abstained = is_abstention(text)
         citations, invalid = ([], []) if abstained else parse_citations(text, sources)
@@ -192,6 +214,9 @@ class RulesQA:
             abstained,
             sources,
             round((t1 - t0) * 1000, 1),
-            round((t2 - t1) * 1000, 1),
+            0.0 if cached else round((t2 - t1) * 1000, 1),
             self.model_name,
+            usage,
+            cached,
+            key,
         )

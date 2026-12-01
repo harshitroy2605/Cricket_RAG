@@ -1,0 +1,15 @@
+{
+  "tag": "pilot",
+  "format_mode": "detected",
+  "overrides": {},
+  "golden": [
+    "eval/golden/rules_v1.jsonl",
+    "eval/golden/rules_ext_chatgpt.jsonl",
+    "eval/golden/rules_ext_gemini.jsonl"
+  ],
+  "unanswerable": [
+    "eval/golden/rules_unanswerable_v1.jsonl"
+  ],
+  "model": "openai/gpt-oss-120b",
+  "reasoning_effort": "medium"
+}
