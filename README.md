@@ -45,7 +45,7 @@ so experiments select implementations by name from a YAML config.
 | 3 | Dense, sparse or hybrid retrieval, and how to fuse? **Winner: dense** (no fusion significantly better with Arctic; dense+SPLADE best MRR 0.848, p 0.25) | [docs/experiments/retrieval.md](docs/experiments/retrieval.md) |
 | 4 | Does re-ranking the top 20 pay for its latency? **No re-ranker** (none significantly better; 1.1–7.2 s per question on CPU) | [docs/experiments/reranking.md](docs/experiments/reranking.md) |
 
-Each experiment changes one component and holds the rest fixed; experiments run in order and each adopts the previous winners.
+All four decisions were re-tested on 200 questions written independently by ChatGPT and Gemini and hold ([independent validation](docs/experiments/independent-validation.md)). Each experiment changes one component and holds the rest fixed; experiments run in order and each adopts the previous winners.
 
 ## Quick start
 

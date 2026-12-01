@@ -23,6 +23,7 @@
 - [x] reranking.yml: re-rankers on two candidate sources (dense, dense+SPLADE), reuses the retrieval index
 - [x] Run re-ranking experiment (2026-11-18, 14 variants) → winner: no re-ranking
 - [x] Findings written in `docs/experiments/{embedding,retrieval,reranking}.md`
+- [x] Independent validation: 100 ChatGPT + 100 Gemini questions, all four experiments re-run, pooled analysis (`independent-validation.md`)
 
 ## Winners
 | Component | Winner | Hit@5 | MRR@10 | Decided |
@@ -39,6 +40,7 @@
 | P4-2 | One engine and YAML format for all components | Same evaluation code for every comparison, so results are comparable; new strategies need only a YAML line |
 | P4-3 | Talk to Qdrant through `qdrant-client` directly, components wrapped as LangChain interfaces | Named dense + sparse vectors and server-side fusion are not exposed by the LangChain vector-store wrapper; LangChain stays the interface the agent uses |
 | P4-4 | A difference counts only with p < 0.05 in a paired test; otherwise the cheaper option wins | 70 questions give wide intervals; avoids picking noise |
+| P4-10 | (2026-11-30) All four decisions confirmed on 200 independent questions (ChatGPT, Gemini) and 270 pooled; carry weighted alpha 0.7 and MiniLM re-ranking into Phase 6 as challengers | Removes the author-bias threat; two findings withdrawn (BM25 fusion hurts; biggest re-ranker worst) |
 | P4-9 | Final retrieval pipeline: clause → arctic-embed-m → dense, no re-ranking. Revisit MiniLM-L12 re-ranking and dense+SPLADE candidates with a larger golden set | Pre-set rule (P4-4): nothing beat it at p < 0.05; it is also the cheapest and fastest (29 ms) |
 | P4-7 | Re-rankers are tested on two candidate sources: dense (exp-3 winner) and dense+SPLADE RRF | A re-ranker can only promote what it receives; dense+SPLADE has 70/70 answers in its top 10 vs 68/70. Fixed before experiment 4 ran |
 | P4-8 | SPLADE encodes in batches of 8 | FastEmbed's default batch of 256 needed 12.4 GB (vocab 30,522 × tokens × batch × 4 bytes) and crashed |

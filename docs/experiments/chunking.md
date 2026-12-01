@@ -65,3 +65,5 @@ Full run on the user's laptop, 15 November 2026 (real BGE-small embeddings, Qdra
   baseline, so close results are not over-read.
 
 **Decision:** `clause` (max 1,500 characters) is the fixed chunker for experiments 2–4.
+
+**Independent validation (30 Nov 2026):** on 200 questions written by ChatGPT and Gemini, clause and parent_child tie (MRR 0.647 vs 0.651, p 0.90) and both beat recursive (p 0.020 / 0.010). Clause keeps the decision because parent_child sends 64% more text. Clause's lead over recursive roughly halved versus the original set, consistent with some author bias. See [independent-validation.md](independent-validation.md).

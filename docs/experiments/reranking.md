@@ -73,7 +73,7 @@ question, on CPU, for 20 candidates.
 - **Cross-encoders mostly move answers INTO the top 5, not to rank 1.** MiniLM-L12 on dense
   candidates: Hit@5 0.971 vs 0.900, 5 gains and 0 losses (p = 0.0625, not significant),
   but MRR unchanged (p = 0.76) because it also swaps rank-1 answers (7 gained, 7 lost).
-- **The strongest model on paper ranked worst here.** bge-reranker-base (1.0 GB) loses 14
+- **The strongest model on paper ranked worst here** *(not replicated on independent questions: mid-table there; pooled not significantly different from MiniLM-L6, p 0.12)*. bge-reranker-base (1.0 GB) loses 14
   rank-1 answers and gains 6 vs the baseline, and is significantly worse than MiniLM-L6
   at Hit@1 (3 / 13, p = 0.021). 9 of its 14 losses are format-specific questions. Why was
   not analysed.
@@ -91,3 +91,5 @@ question, on CPU, for 20 candidates.
 dense retrieval (Hit@5 0.90, MRR 0.826, 29 ms). Two options are recorded for when more
 evaluation data exists: MiniLM-L12 re-ranking (Hit@5 0.971, +2.2 s) and dense + SPLADE
 candidates (fixes vocabulary misses, +30 ms).
+
+**Independent validation (30 Nov 2026):** decision holds, narrowly. Pooled over 270 questions MiniLM-L12 re-ranking reaches MRR 0.777 vs 0.740 (p 0.051) and MiniLM-L6 p 0.055; MMR is significantly worse (p <= 0.002). See [independent-validation.md](independent-validation.md).

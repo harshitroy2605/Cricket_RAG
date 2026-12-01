@@ -23,17 +23,28 @@ Historical Q&A over ball-by-ball data · rule book (MCC Laws + format playing co
 | CI/CD | GitHub Actions → GHCR → Azure Container Apps | Automated test/eval gates and deploys |
 | Stretch | Terraform/Bicep, Dagster/Prefect, Streamlit UI | IaC, orchestration, demo UI |
 
-## Phase status
-| Phase | Planned day | Status | Doc |
-|---|---|---|---|
-| 0. Setup | Day 1 | ✅ Complete | `phase-00-setup.md` |
-| 1. Data acquisition and exploration | Day 1 | ✅ Complete | `phase-01-data.md` |
-| 2. Data pipeline: dbt medallion on DuckDB | Day 2 | ✅ Complete | `phase-02-stats-engine.md` |
-| 3. Rules corpus + chunking experiment (6 strategies, MLflow) | Day 3 | ✅ Complete (winner: clause) | `phase-03-rules-corpus.md` |
-| 4. Retrieval experiments: embedding models, dense/sparse/hybrid, re-rankers (each a component family + experiment) | Day 4 | ✅ Complete (clause → arctic-embed-m → dense, no re-ranker) | `phase-04-retrieval.md` |
-| 5. LangGraph agent: text-to-SQL, rules, claim tester, guardrails, Langfuse | Day 5 | ⚪ Pending | — |
-| 6. FastAPI + docker-compose + end-to-end eval | Day 6 | ⚪ Pending | — |
-| 7. CI/CD + Azure Container Apps deploy | Day 7 | ⚪ Pending | — |
+## Project parts
+| Part | Goal | Status |
+|---|---|---|
+| **1. RAG** | A complete, deployed rules Q&A service: retrieval, grounded generation with citations, abstention, answer-level evaluation, API, container, deploy | 🟡 In progress (retrieval done) |
+| 2. Agent + MCP | LangGraph agent; tools exposed over MCP: rules RAG, stats text-to-SQL (sqlglot guardrails), claim checker | ⚪ Pending |
+| 3. Evals | Full evaluation suite: RAGAS-style metrics, LLM-as-judge with calibration, regression gates in CI | ⚪ Pending |
+| 4. Harness | Agent harness: tracing (Langfuse), cost/latency budgets, guardrails, red-team cases | ⚪ Pending |
+
+## Part 1 phase status
+| Phase | Status | Doc |
+|---|---|---|
+| 0. Setup | ✅ Complete | `phase-00-setup.md` |
+| 1. Data acquisition and exploration | ✅ Complete | `phase-01-data.md` |
+| 2. Data pipeline: dbt medallion on DuckDB (feeds Part 2 text-to-SQL) | ✅ Complete | `phase-02-stats-engine.md` |
+| 3. Rules corpus + chunking experiment (6 strategies, MLflow) | ✅ Complete (winner: clause) | `phase-03-rules-corpus.md` |
+| 4. Retrieval experiments: embedding, retrieval, re-ranking | ✅ Complete (clause → arctic-embed-m → dense, no re-ranker) | `phase-04-retrieval.md` |
+| 5. Generation: metadata fix (five-day vs four-day Test), prompt + LLM via LangChain, clause citations, abstention when rules don't cover it, prompt-strategy experiment | 🟡 In progress (variant filter done) | `phase-05-generation.md` |
+| 6. Answer-level evaluation on the golden set: correctness, faithfulness to retrieved rules, citation accuracy, abstention on unanswerable questions | ⚪ Pending | — |
+| 7. Serving: FastAPI (streaming), docker-compose (API + Qdrant), minimal UI | ⚪ Pending | — |
+| 8. CI (tests + retrieval regression check) and Azure Container Apps deploy | ⚪ Pending | — |
+
+Part 1 is done only when a deployed endpoint answers rules questions with cited, evaluated answers; nothing in phases 5–8 moves to later parts. Parts 3–4 extend evaluation and harnessing to the agent.
 
 ## Decision log
 | # | Date | Decision | Reason |
@@ -52,6 +63,7 @@ Historical Q&A over ball-by-ball data · rule book (MCC Laws + format playing co
 | D13 | 2026-11-14 | Every RAG component type (chunking, retrieval, re-ranking, ...) gets several implementations behind one interface, compared in a tracked experiment | Shows understanding and use of each technique; recruiter-readable repo structure |
 | D14 | 2026-11-14 | MLflow for experiment tracking | Industry-standard; appears in ML/MLOps job descriptions |
 | D15 | 2026-11-16 | Component experiments run in sequence (chunker → embedder → retriever → re-ranker), each fixing the previous winners; a winner needs p < 0.05 in a paired test on MRR (permutation test), or else the cheaper option wins | Affordable greedy search with attributable results and honest statistics |
+| D16 | 2026-11-23 | Project split into 4 parts: RAG, agent + MCP, evals, harness. Part 1 must ship complete (generation, answer eval, API, deploy); stats text-to-SQL and claim checking move to Part 2 as MCP tools | Keeps the RAG a finished product on its own; tool use belongs with the agent |
 | D12 | 2026-11-08 | dbt Core 1.12 rather than dbt v2 | v2 is new (Sept 2026) with DuckDB feature gaps; v1 is what most teams run |
 
 ## Budget-tier reference (for client proposals)
@@ -70,6 +82,8 @@ Historical Q&A over ball-by-ball data · rule book (MCC Laws + format playing co
 ## Changelog
 | Date | Change |
 |---|---|
+| 2026-11-30 | Independent validation (ChatGPT + Gemini questions): all Phase 4 decisions hold. Phase 5 started: five-day/four-day Test filter (P5-1). |
+| 2026-11-23 | Roadmap split into four parts (D16): RAG, agent + MCP, evals, harness. |
 | 2026-11-18 | Phase 4 complete: embedding winner arctic-embed-m; retrieval winner dense; no re-ranker (none significant; cross-encoders 1.1–7.2 s on CPU). |
 | 2026-11-16 | Phase 3 complete (clause wins). Phase 4 built: generic experiment engine, embedding/retrieval/re-ranking components (D15). |
 | 2026-11-14 | Phase 3 rebuilt as a six-strategy chunking experiment with MLflow (D13, D14). |

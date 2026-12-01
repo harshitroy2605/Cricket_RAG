@@ -10,5 +10,12 @@
 
 from third_umpire.rag.retrieval import dense, hybrid, sparse, weighted  # noqa: F401  (registers)
 from third_umpire.rag.retrieval.base import RETRIEVERS, QdrantRetriever, get_retriever
+from third_umpire.rag.retrieval.filters import build_filter, detect_test_variant
 
-__all__ = ["RETRIEVERS", "QdrantRetriever", "get_retriever"]
+__all__ = [
+    "RETRIEVERS",
+    "QdrantRetriever",
+    "build_filter",
+    "detect_test_variant",
+    "get_retriever",
+]

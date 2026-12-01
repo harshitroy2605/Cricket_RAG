@@ -34,9 +34,9 @@ from third_umpire.rag.evaluation.stats import (
     paired_permutation_test,
     wilson_interval,
 )
-from third_umpire.rag.indexing import collection_name, ensure_index, format_filter
+from third_umpire.rag.indexing import collection_name, ensure_index
 from third_umpire.rag.reranking import RERANKERS, get_reranker
-from third_umpire.rag.retrieval import RETRIEVERS, get_retriever
+from third_umpire.rag.retrieval import RETRIEVERS, build_filter, detect_test_variant, get_retriever
 from third_umpire.sources import RuleDocument
 
 COMPONENTS = ("chunker", "embedder", "retriever", "reranker")
@@ -67,6 +67,9 @@ class ExperimentConfig(BaseModel):
     # set it to reuse an index built by an earlier experiment (same chunker + embedder +
     # sparse set = same collection, no re-embedding).
     index_sparse: list[str] | None = None
+    # Narrow Test questions that name "five-day" or "four-day" to that rule book (P5-1).
+    # Runs before 30 Nov 2026 used the format filter only; set false to reproduce them.
+    variant_filter: bool = True
 
     @model_validator(mode="after")
     def _check(self):
@@ -188,7 +191,13 @@ def run_variant(
     retrieve_ms, rerank_ms, context_chars = [], [], []
     for q in questions:
         t0 = time.perf_counter()
-        hits = retriever.invoke(q.question, filter=format_filter(q.format), k=fetch)
+        hits = retriever.invoke(
+            q.question,
+            filter=build_filter(
+                q.format, detect_test_variant(q.question) if cfg.variant_filter else None
+            ),
+            k=fetch,
+        )
         if parents:
             hits = _as_parents(hits)
         hits = hits[: max(p.candidates, cfg.search_k)]

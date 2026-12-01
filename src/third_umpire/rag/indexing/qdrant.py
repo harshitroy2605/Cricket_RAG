@@ -27,6 +27,7 @@ DENSE = "dense"
 PAYLOAD_INDEXES = {
     "metadata.doc_id": models.PayloadSchemaType.KEYWORD,
     "metadata.formats": models.PayloadSchemaType.KEYWORD,
+    "metadata.variant": models.PayloadSchemaType.KEYWORD,
     "metadata.gender": models.PayloadSchemaType.KEYWORD,
 }
 

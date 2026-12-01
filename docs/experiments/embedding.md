@@ -109,3 +109,5 @@ Full report: [Embedding model experiment report](https://claude.ai/artifact/1NGR
 
 **Decision:** `snowflake/snowflake-arctic-embed-m` (with its query prefix) is the fixed
 embedder for experiments 3 and 4.
+
+**Independent validation (30 Nov 2026):** strengthened. Pooled over 270 questions arctic-embed-m beats bge-small (p 0.0002, passes Bonferroni), bge-base (p 0.002) and Nomic (p 0.001). See [independent-validation.md](independent-validation.md).

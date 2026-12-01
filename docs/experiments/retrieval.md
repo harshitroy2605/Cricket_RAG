@@ -63,7 +63,7 @@ as a cross-check (`eval/results/retrieval-strategies_bge-small*.csv`).
 
 - **Winner by the pre-set rule: `dense`.** No strategy beats it on MRR with p < 0.05.
   Dense + SPLADE (RRF) has the best scores (MRR 0.848, Hit@5 0.943) but p = 0.25.
-- **Mixing BM25 into Arctic hurts the top result.** Every BM25-based fusion except
+- **Mixing BM25 into Arctic hurts the top result** *(withdrawn after independent validation: on 200 questions written by ChatGPT and Gemini, BM25 fusions were slightly better than dense; pooled over 270 questions `hybrid_rrf` equals dense, p 0.90. See [independent-validation.md](independent-validation.md)).* Every BM25-based fusion except
   alpha 0.7 is significantly worse than dense on MRR; each loses 9–12 rank-1 answers and
   gains 1. Why BM25 displaces the right clause was not analysed.
 - **SPLADE is the better keyword partner.** Dense + SPLADE beats dense + BM25 (same RRF
@@ -81,3 +81,5 @@ as a cross-check (`eval/results/retrieval-strategies_bge-small*.csv`).
 **Decision:** `dense` is the experiment-3 winner. Because re-ranking can only promote
 answers that are among its candidates, experiment 4 runs every re-ranker on both dense and
 dense + SPLADE candidates (decision P4-7).
+
+**Independent validation (30 Nov 2026):** decision holds. Pooled over 270 questions, nothing beats dense significantly; weighted alpha 0.7 is the strongest challenger (0.758 vs 0.740, p 0.13). See [independent-validation.md](independent-validation.md).
