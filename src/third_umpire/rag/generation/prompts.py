@@ -23,6 +23,8 @@ Rules:
 6. If the sources do not contain the answer, reply with exactly this sentence and nothing
    else: "{NOT_COVERED}"
 7. Be concise: 1 to 4 sentences, no preamble.
+8. Write plain text: no markdown, no bold, no headings, no lists. Cite only with the
+   bracketed source number; do not add clause numbers or titles next to it.
 
 Sources:
 {{sources}}"""

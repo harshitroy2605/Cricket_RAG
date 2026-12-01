@@ -35,7 +35,7 @@ def main() -> None:
     if args.sources:
         print("\nSources given to the model:")
         for i, d in enumerate(r.sources, 1):
-            print(f"\n[{i}] {d.metadata.get('breadcrumb', '')}\n{d.page_content[:400]}")
+            print(f"\n[{i}] {d.page_content[:400]}")  # content starts with the breadcrumb
 
 
 if __name__ == "__main__":

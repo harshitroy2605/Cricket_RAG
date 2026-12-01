@@ -113,6 +113,7 @@ def test_prompt_contains_numbered_labelled_sources_and_rules(index):
     prompt = seen[0]
     assert "[1] T20, clause 21.1, page 7" in prompt
     assert NOT_COVERED in prompt and "Use ONLY the numbered sources" in prompt
+    assert "no markdown" in prompt
 
 
 def test_expand_sections_joins_all_parts_in_order(index):

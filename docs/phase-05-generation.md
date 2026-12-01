@@ -9,7 +9,8 @@
 - [x] Answer chain built (`rag/generation/`): prompt `grounded_v1` + Groq `gpt-oss-120b` via `langchain-groq`, numbered sources, citation check, abstention; CLI `scripts/ask.py`; production settings in `config/pipeline.yml`; 6 offline tests
 - [x] Runtime format detection from the question (`detect_format`); no single format means search all formats
 - [x] Optional whole-clause context (`expand_sections`, off by default until measured)
-- [ ] User machine: first live answers with a Groq key (not run in sandbox: Groq unreachable there)
+- [x] User machine: first live answers (3 smoke questions). Underarm T20I: correct, cites 21.1 (21.1.2 says underarm not permitted). Five-day overs: 90, cites Test 12.7 (12.7.1.1), variant filter worked. 2011 World Cup: exact abstention. Fixed after: model used markdown bold and wrote the clause number after the citation, so prompt rule 8 now requires plain text with bracket citations only
+- [ ] Note: one CLI call measured retrieval ~0.9 s vs 33-39 ms p50 in experiments; the CLI loads the embedding model on every run (not measured separately yet; the server in Phase 7 should load it once)
 - [ ] Prompt-strategy experiment (several prompts, same retrieval), tracked in MLflow
 
 ## Decisions
