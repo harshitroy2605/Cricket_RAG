@@ -26,6 +26,26 @@ _FIVE_DAY = re.compile(r"\b(five|5)[\s-]*day\b", re.I)
 _FOUR_DAY = re.compile(r"\b(four|4)[\s-]*day\b", re.I)
 
 
+_FORMATS = {
+    "t20i": re.compile(r"\bT20\s*Is?\b|\bT20\s+international|\btwenty20\s+international", re.I),
+    "odi": re.compile(r"\bODIs?\b|\bone[\s-]*day\s+international|\b50[\s-]*over", re.I),
+    "test": re.compile(r"\bTests?\b|\btest\s+match|\b(five|four|4|5)[\s-]*day\b"),
+}
+
+
+def detect_format(question: str) -> str | None:
+    """The single match format a question names, or None if it names none or several.
+
+    "Test" is matched case-sensitively (as a format it is always capitalised), so the
+    verb "test" does not count. With no single format, retrieval searches all formats
+    and the answer must say where formats differ.
+    """
+    found = [fmt for fmt, pattern in _FORMATS.items() if pattern.search(question)]
+    if not found and re.search(r"\btest\s+match", question, re.I):
+        found = ["test"]
+    return found[0] if len(found) == 1 else None
+
+
 def detect_test_variant(question: str) -> TestVariant | None:
     """Which Test variant a question names, if exactly one."""
     five, four = bool(_FIVE_DAY.search(question)), bool(_FOUR_DAY.search(question))

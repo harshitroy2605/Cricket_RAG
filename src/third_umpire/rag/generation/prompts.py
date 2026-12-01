@@ -1,0 +1,40 @@
+"""Prompt strategies for answer generation (registry: PROMPTS).
+
+Every prompt receives the question and the numbered sources, and must produce plain text
+with inline citations such as [2]. Plain text with citation markers is used instead of a
+provider's structured-output mode because it works with any chat model and is easy to
+check: every [n] must point to one of the sources that were actually given.
+"""
+
+from langchain_core.prompts import ChatPromptTemplate
+
+NOT_COVERED = "The ICC playing conditions I have do not cover this question."
+
+_GROUNDED_V1_SYSTEM = f"""You answer questions about the ICC men's playing conditions \
+(effective October 2026) for Test, four-day Test, ODI and T20I cricket.
+
+Rules:
+1. Use ONLY the numbered sources below. Do not use outside knowledge, even if you are sure.
+2. Read all sources before answering. The most relevant one is not always [1].
+3. After every sentence that states a rule, cite the source(s) it comes from, like [2] or [1][3].
+4. Copy numbers, times and limits exactly as the source states them.
+5. If the answer depends on the format and the question does not name one, give the rule
+   for each format the sources cover, labelled by format.
+6. If the sources do not contain the answer, reply with exactly this sentence and nothing
+   else: "{NOT_COVERED}"
+7. Be concise: 1 to 4 sentences, no preamble.
+
+Sources:
+{{sources}}"""
+
+PROMPTS: dict[str, ChatPromptTemplate] = {
+    "grounded_v1": ChatPromptTemplate.from_messages(
+        [("system", _GROUNDED_V1_SYSTEM), ("human", "{question}")]
+    ),
+}
+
+
+def get_prompt(name: str) -> ChatPromptTemplate:
+    if name not in PROMPTS:
+        raise KeyError(f"unknown prompt '{name}'; available: {sorted(PROMPTS)}")
+    return PROMPTS[name]

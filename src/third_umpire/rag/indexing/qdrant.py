@@ -115,7 +115,7 @@ def format_filter(fmt: str | None) -> models.Filter | None:
 
 
 def point_to_document(p) -> Document:
-    meta = {**p.payload["metadata"], "score": p.score}
+    meta = {**p.payload["metadata"], "score": getattr(p, "score", None)}  # scroll records have none
     if p.vector:
         meta["_dense"] = p.vector.get(DENSE) if isinstance(p.vector, dict) else p.vector
     return Document(page_content=p.payload["text"], metadata=meta)

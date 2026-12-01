@@ -39,6 +39,9 @@ class Settings(BaseSettings):
     # --- LLM (Phase 5) ---
     groq_api_key: SecretStr | None = None  # SecretStr keeps the key out of logs and reprs
     llm_model: str = "openai/gpt-oss-120b"
+    llm_reasoning_effort: str = "medium"  # gpt-oss: low | medium | high (speed vs care)
+    llm_timeout_s: float = 60.0
+    pipeline_config: Path = PROJECT_ROOT / "config" / "pipeline.yml"
 
     @property
     def raw_dir(self) -> Path:
