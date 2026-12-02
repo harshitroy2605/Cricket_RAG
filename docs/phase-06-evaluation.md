@@ -9,8 +9,10 @@
 - [x] Rule-based scores (`rag/evaluation/answers.py`): retrieval hit, citation hit, citation precision, false abstention, uncited answers, invalid citations, format detection, tokens, latency
 - [x] Unanswerable set `eval/golden/rules_unanswerable_v1.jsonl`: 30 questions (history, statistics, other competitions, other sports, predictions, general)
 - [x] Format detection checked offline on all 270 golden questions: 0 wrong; 88 name no format (search all books)
-- [ ] User machine: pilot (first 10 questions of each set) to measure real tokens per answer
-- [ ] Decide the budget plan from the pilot numbers
+- [x] User machine: pilot, 40 questions (commit `bd79702`). Mean tokens per answer: original 1,656, ChatGPT 2,126, Gemini 2,043, unanswerable 1,000; generation p50 0.9 s
+- [x] Pilot diagnosis (all 40 answers read): the 8 "uncited" answers all cited in gpt-oss's own format (【2】, 【1†18.3.1】), so they were grounded; the parser now reads both forms. With the fix, the model cited the evidence chunk in 28/28 answers where retrieval found it. One unanswerable question (2019 World Cup final) was answered from memory ("decided by a Super Over"), the only ungrounded answer
+- [x] Grounding guard in the answer step: no valid citation, or a number not found in the cited sources -> one retry with the reason -> otherwise the fixed refusal. Offline on the 40 pilot answers: flags only the 2019 answer, 0 false alarms
+- [x] Budget plan (free): answers on gpt-oss-120b at <=200K tokens/day (~3 days for 300 questions); judge on qwen/qwen3.8-27b with its own 200K/day, in parallel; prompt and judge caches; dev subset for prompt work, full set for finalists
 - [ ] Baseline run on 270 + 30
 - [ ] LLM judge for correctness and faithfulness, checked against a hand-graded sample
 - [ ] Answer-level re-test: weighted fusion alpha 0.7, MiniLM re-ranking, whole-clause context, prompt alternatives
@@ -22,4 +24,6 @@
 | P6-1 | Evaluate with the format read from the question (`--format-mode detected`), as real users experience it; `gold` mode kept for comparison | Experiments 1-4 used the golden label, which users never supply |
 | P6-2 | When a question names no format, a source from any rule book that states the evidence counts as correct | Every book is searched; the rule text is the same wherever it appears |
 | P6-3 | Cache answers by a hash of model + full prompt | Temperature 0: a variant that retrieves the same 5 chunks would send an identical prompt, so it reuses the answer and spends no tokens |
+| P6-5 | Grounding guard: no citation or an unsupported number -> retry once with the reason -> refuse | A prompt cannot guarantee answers come only from the documents; a code check before the user sees the answer can. Numbers are checked because a remembered number is the most harmful ungrounded answer |
+| P6-6 | Judge model: qwen/qwen3.8-27b on Groq | A different model family from the generator (self-preference bias), its own free daily quota (the account's limits page lists 30 RPM, 1K RPD, 8K TPM, 200K TPD); trusted only after comparison with hand grading |
 | P6-4 | Measure tokens in a pilot before planning the full run | The daily token limit (200K) is the binding constraint; tokens per answer (including reasoning) was not known |

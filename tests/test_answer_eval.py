@@ -72,9 +72,9 @@ def answer(text, fmt="t20i", sources=SOURCES, usage=None, cached=False):
         10.0,
         500.0,
         "m",
-        usage or {"input_tokens": 900, "output_tokens": 100, "total_tokens": 1000},
-        cached,
-        "k",
+        usage=usage or {"input_tokens": 900, "output_tokens": 100, "total_tokens": 1000},
+        cached=cached,
+        prompt_key="k",
     )
 
 
@@ -174,3 +174,54 @@ def test_runner_parses_provider_limit_messages():
     assert mod.retry_after(tpm) == 7.66 and not mod.daily_limit(tpm)
     assert mod.daily_limit(tpd) and mod.retry_after(tpd) == 123.5
     assert mod.retry_after("try again in 450ms") == 0.45
+
+
+def _qa_scripted(replies):
+    """RulesQA over a one-chunk index whose fake model returns `replies` in order."""
+    client, emb = get_client(":memory:"), DeterministicFakeEmbedding(size=16)
+    ensure_index(
+        client, "g", [doc("t20", "13.9.1 No bowler shall bowl more than four (4) overs.")], emb, {}
+    )
+    seen = []
+
+    def llm(messages):
+        seen.append(messages)
+        return AIMessage(
+            content=replies[len(seen) - 1],
+            usage_metadata={"input_tokens": 10, "output_tokens": 2, "total_tokens": 12},
+        )
+
+    qa = RulesQA(
+        get_retriever("dense", client=client, collection="g", embedder=emb, k=1),
+        RunnableLambda(llm),
+        model_name="m",
+    )
+    return qa, seen
+
+
+def test_gpt_oss_style_citations_are_parsed_and_shown_as_brackets():
+    qa, _ = _qa_scripted(["A bowler may bowl 4 overs【1†13.9.1】."])
+    r = qa.ask("Max overs per bowler in a T20I?")
+    assert [c.number for c in r.citations] == [1] and r.guard == ""
+    assert r.answer == "A bowler may bowl 4 overs[1]."
+
+
+def test_uncited_answer_is_retried_with_the_reason():
+    qa, seen = _qa_scripted(["Four overs.", "Four overs [1]."])
+    r = qa.ask("Max overs per bowler in a T20I?")
+    assert r.guard == "retried" and "no citation" in r.guard_reason
+    assert r.first_answer == "Four overs." and r.answer == "Four overs [1]."
+    assert "no citation" in seen[1][-1].content and r.usage["total_tokens"] == 24
+
+
+def test_number_not_in_cited_source_is_blocked_after_one_retry():
+    qa, _ = _qa_scripted(["It was decided in 2019 [1].", "Still 2019 [1]."])
+    r = qa.ask("How was the 2019 final decided?")
+    assert r.guard == "blocked" and r.abstained and r.answer == NOT_COVERED
+    assert "2019" in r.guard_reason and r.citations == []
+
+
+def test_numbers_found_in_the_cited_source_pass():
+    qa, seen = _qa_scripted(["No more than four (4) overs, clause 13.9.1 [1]."])
+    r = qa.ask("Max overs per bowler in a T20I?")
+    assert r.guard == "" and len(seen) == 1

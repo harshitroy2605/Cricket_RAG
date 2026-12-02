@@ -22,6 +22,7 @@ from typing import Any
 
 import yaml
 from langchain_core.documents import Document
+from langchain_core.messages import AIMessage, HumanMessage, get_buffer_string
 
 from third_umpire.config import get_settings
 from third_umpire.rag.generation.context import expand_section, format_sources, label
@@ -33,7 +34,9 @@ from third_umpire.rag.retrieval import (
     get_retriever,
 )
 
-_CITATION = re.compile(r"\[(\d+)\]")
+# [2] as instructed, and 【2】 / 【2†12.7】, which gpt-oss writes from its own training format
+_CITATION = re.compile(r"[\[【](\d+)(?:†[^\]】]*)?[\]】]")
+_NUMBER = re.compile(r"\d+(?:[.,]\d+)*")
 
 
 @dataclass
@@ -58,7 +61,10 @@ class Answer:
     retrieve_ms: float = 0.0
     generate_ms: float = 0.0
     model: str = ""
-    usage: dict = field(default_factory=dict)  # input/output/total tokens as the provider reports
+    usage: dict = field(default_factory=dict)  # input/output/total tokens, as reported
+    guard: str = ""  # "" passed first time | "retried" fixed on a second try | "blocked"
+    guard_reason: str = ""  # why the first answer failed the grounding check
+    first_answer: str = ""  # the answer that failed, kept for evaluation
     cached: bool = False  # answer reused from the prompt cache (identical prompt + model)
     prompt_key: str = ""
 
@@ -88,6 +94,55 @@ def parse_citations(text: str, sources: list[Document]) -> tuple[list[Citation],
 
 def is_abstention(text: str) -> bool:
     return NOT_COVERED.lower().rstrip(".") in text.strip().lower()
+
+
+def normalise_citations(text: str) -> str:
+    """Rewrite every citation marker as [n], the form shown to users."""
+    return _CITATION.sub(lambda m: f"[{m.group(1)}]", text)
+
+
+def _numbers(text: str) -> set[str]:
+    found = set()
+    for n in _NUMBER.findall(text):
+        n = n.replace(",", "")
+        found.add(n)
+        found.update(n.split("."))  # "12.7.1" also allows "12", "7" and "1"
+    return found
+
+
+def unsupported_numbers(text: str, sources: list[Document]) -> list[str]:
+    """Numbers in the answer that appear in none of the sources it cites.
+
+    Rules are mostly numbers (overs, minutes, metres), and a number taken from memory is
+    the most harmful kind of ungrounded answer, so every number must be found in a cited
+    source. Citation markers themselves are ignored.
+    """
+    cited = {int(n) for n in _CITATION.findall(text)}
+    allowed: set[str] = set()
+    for n in cited:
+        if 1 <= n <= len(sources):
+            allowed |= _numbers(sources[n - 1].page_content)
+    body = _CITATION.sub(" ", text)
+    return [n for n in _NUMBER.findall(body) if n.replace(",", "") not in allowed]
+
+
+def grounding_problem(text: str, sources: list[Document]) -> str:
+    """Why an answer is not grounded in its sources, or "" if it passes."""
+    if is_abstention(text):
+        return ""
+    valid, _ = parse_citations(text, sources)
+    if not valid:
+        return "has no citation to the numbered sources"
+    if bad := unsupported_numbers(text, sources):
+        return "contains numbers not found in the sources it cites: " + ", ".join(bad)
+    return ""
+
+
+RETRY_INSTRUCTION = (
+    "Your answer {reason}. Answer again using only the numbered sources: cite the source "
+    "after each rule like [2] and copy every number exactly from the source you cite. If the "
+    'sources do not answer the question, reply with exactly this sentence: "{not_covered}"'
+)
 
 
 def get_llm(model: str | None = None):
@@ -180,6 +235,18 @@ class RulesQA:
             docs = [expand_section(d, self.client, self.collection) for d in docs]
         return docs
 
+    def _generate(self, messages: list, cache: dict | None) -> tuple[str, dict, bool, str]:
+        # same key as ChatPromptValue.to_string(), so answers cached by earlier runs stay valid
+        key = hashlib.sha1(f"{self.model_name}\n{get_buffer_string(messages)}".encode()).hexdigest()
+        if cache is not None and key in cache:
+            return cache[key]["text"], cache[key].get("usage", {}), True, key
+        msg = self.llm.invoke(messages)
+        text = (msg.content if isinstance(msg.content, str) else str(msg.content)).strip()
+        usage = dict(getattr(msg, "usage_metadata", None) or {})
+        if cache is not None:
+            cache[key] = {"text": text, "usage": usage}
+        return text, usage, False, key
+
     def ask(self, question: str, fmt: str | None = None, cache: dict | None = None) -> Answer:
         """Answer one question. `cache` maps prompt key -> {"text", "usage"}: an identical
         prompt sent to the same model is not sent again (temperature 0), which lets
@@ -190,17 +257,26 @@ class RulesQA:
         sources = self.retrieve(question, fmt, variant)
         t1 = time.perf_counter()
         messages = self.prompt.invoke({"question": question, "sources": format_sources(sources)})
-        key = hashlib.sha1(f"{self.model_name}\n{messages.to_string()}".encode()).hexdigest()
-        cached = cache is not None and key in cache
-        if cached:
-            text, usage = cache[key]["text"], cache[key].get("usage", {})
-        else:
-            msg = self.llm.invoke(messages)
-            text = msg.content if isinstance(msg.content, str) else str(msg.content)
-            text = text.strip()
-            usage = dict(getattr(msg, "usage_metadata", None) or {})
-            if cache is not None:
-                cache[key] = {"text": text, "usage": usage}
+        text, usage, cached, key = self._generate(messages.to_messages(), cache)
+        guard, reason, first = "", grounding_problem(text, sources), ""
+        if reason:  # one retry with the reason, then refuse rather than show an ungrounded answer
+            first = text
+            follow_up = messages.to_messages() + [
+                AIMessage(content=text),
+                HumanMessage(
+                    content=RETRY_INSTRUCTION.format(reason=reason, not_covered=NOT_COVERED)
+                ),
+            ]
+            text, usage2, cached2, _ = self._generate(follow_up, cache)
+            usage = {
+                k: usage.get(k, 0) + usage2.get(k, 0)
+                for k in ("input_tokens", "output_tokens", "total_tokens")
+            }
+            cached = cached and cached2
+            guard = "retried"
+            if grounding_problem(text, sources):
+                text, guard = NOT_COVERED, "blocked"
+        text = normalise_citations(text)
         t2 = time.perf_counter()
         abstained = is_abstention(text)
         citations, invalid = ([], []) if abstained else parse_citations(text, sources)
@@ -217,6 +293,9 @@ class RulesQA:
             0.0 if cached else round((t2 - t1) * 1000, 1),
             self.model_name,
             usage,
+            guard,
+            reason,
+            first,
             cached,
             key,
         )

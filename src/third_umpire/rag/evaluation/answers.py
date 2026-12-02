@@ -55,6 +55,9 @@ def _base(ans, qid: str, qset: str) -> dict:
         "output_tokens": ans.usage.get("output_tokens"),
         "total_tokens": ans.usage.get("total_tokens"),
         "cached": ans.cached,
+        "guard": ans.guard,
+        "guard_reason": ans.guard_reason,
+        "first_answer": ans.first_answer,
         "model": ans.model,
         "prompt_key": ans.prompt_key,
         "sources": _sources(ans),
@@ -134,6 +137,8 @@ def summarise(rows: list[dict]) -> dict:
         )
     if una:
         out["correct_abstention"] = _rate(una, "correct_abstention")
+    out["guard_retried"] = round(sum(r.get("guard") == "retried" for r in rows) / len(rows), 4)
+    out["guard_blocked"] = round(sum(r.get("guard") == "blocked" for r in rows) / len(rows), 4)
     fresh = [r for r in rows if not r["cached"]]
     for key in ("input_tokens", "output_tokens", "total_tokens"):
         vals = [r[key] for r in fresh if r.get(key)]

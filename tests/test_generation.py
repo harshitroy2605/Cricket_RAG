@@ -3,7 +3,7 @@
 import pytest
 from langchain_core.documents import Document
 from langchain_core.embeddings import DeterministicFakeEmbedding
-from langchain_core.messages import AIMessage
+from langchain_core.messages import AIMessage, get_buffer_string
 from langchain_core.runnables import RunnableLambda
 
 from third_umpire.config import Settings
@@ -79,7 +79,7 @@ def qa_with(index, reply, seen=None, **kw):
 
     def fake_llm(prompt_value):
         if seen is not None:
-            seen.append(prompt_value.to_string())
+            seen.append(get_buffer_string(prompt_value))
         return AIMessage(content=reply)
 
     return RulesQA(retriever, RunnableLambda(fake_llm), client=client, collection="t", **kw)
