@@ -26,8 +26,8 @@ Historical Q&A over ball-by-ball data · rule book (MCC Laws + format playing co
 ## Project parts
 | Part | Goal | Status |
 |---|---|---|
-| **1. RAG** | A complete, deployed rules Q&A service: retrieval, grounded generation with citations, abstention, answer-level evaluation, API, container, deploy | 🟡 In progress (retrieval done) |
-| 2. Agent + MCP | LangGraph agent; tools exposed over MCP: rules RAG, stats text-to-SQL (sqlglot guardrails), claim checker | ⚪ Pending |
+| **1. RAG** | A complete, deployed rules Q&A service: retrieval, grounded generation with citations, abstention, answer-level evaluation, API, container, Azure deploy, **public WhatsApp bot** | 🟡 In progress (generation done, evaluation in progress) |
+| 2. Agent + MCP | LangGraph agent; tools exposed over MCP: rules RAG, stats text-to-SQL (sqlglot guardrails), claim checker; served through the same WhatsApp bot | ⚪ Pending |
 | 3. Evals | Full evaluation suite: RAGAS-style metrics, LLM-as-judge with calibration, regression gates in CI | ⚪ Pending |
 | 4. Harness | Agent harness: tracing (Langfuse), cost/latency budgets, guardrails, red-team cases | ⚪ Pending |
 
@@ -39,12 +39,12 @@ Historical Q&A over ball-by-ball data · rule book (MCC Laws + format playing co
 | 2. Data pipeline: dbt medallion on DuckDB (feeds Part 2 text-to-SQL) | ✅ Complete | `phase-02-stats-engine.md` |
 | 3. Rules corpus + chunking experiment (6 strategies, MLflow) | ✅ Complete (winner: clause) | `phase-03-rules-corpus.md` |
 | 4. Retrieval experiments: embedding, retrieval, re-ranking | ✅ Complete (clause → arctic-embed-m → dense, no re-ranker) | `phase-04-retrieval.md` |
-| 5. Generation: metadata fix (five-day vs four-day Test), prompt + LLM via LangChain, clause citations, abstention when rules don't cover it, prompt-strategy experiment | 🟡 In progress (variant filter done) | `phase-05-generation.md` |
-| 6. Answer-level evaluation on the golden set: correctness, faithfulness to retrieved rules, citation accuracy, abstention on unanswerable questions | ⚪ Pending | — |
-| 7. Serving: FastAPI (streaming), docker-compose (API + Qdrant), minimal UI | ⚪ Pending | — |
-| 8. CI (tests + retrieval regression check) and Azure Container Apps deploy | ⚪ Pending | — |
+| 5. Generation: metadata fix (five-day vs four-day Test), prompt + LLM via LangChain, clause citations, abstention when rules don't cover it | ✅ Complete | `phase-05-generation.md` |
+| 6. Answer-level evaluation: correctness, faithfulness, citation accuracy, abstention; grounding guard; judge calibrated against hand grading; prompt-strategy experiment | 🟡 In progress (runner, guard, judge built; pilot done) | `phase-06-evaluation.md` |
+| 7. Serving: FastAPI service, WhatsApp Cloud API webhook (reply sent in the background), per-user rate limits, daily LLM budget guard, answer cache, privacy (hashed phone numbers), docker-compose | ⚪ Pending | — |
+| 8. CI (tests + retrieval regression check), Azure Container Apps deploy (scale to zero), public WhatsApp launch | ⚪ Pending | — |
 
-Part 1 is done only when a deployed endpoint answers rules questions with cited, evaluated answers; nothing in phases 5–8 moves to later parts. Parts 3–4 extend evaluation and harnessing to the agent.
+Part 1 is done only when anyone can message the WhatsApp bot and get cited, evaluated answers from the Azure deployment; nothing in phases 5–8 moves to later parts. Parts 3–4 extend evaluation and harnessing to the agent.
 
 ## Decision log
 | # | Date | Decision | Reason |
@@ -63,6 +63,8 @@ Part 1 is done only when a deployed endpoint answers rules questions with cited,
 | D13 | 2026-11-14 | Every RAG component type (chunking, retrieval, re-ranking, ...) gets several implementations behind one interface, compared in a tracked experiment | Shows understanding and use of each technique; recruiter-readable repo structure |
 | D14 | 2026-11-14 | MLflow for experiment tracking | Industry-standard; appears in ML/MLOps job descriptions |
 | D15 | 2026-11-16 | Component experiments run in sequence (chunker → embedder → retriever → re-ranker), each fixing the previous winners; a winner needs p < 0.05 in a paired test on MRR (permutation test), or else the cheaper option wins | Affordable greedy search with attributable results and honest statistics |
+| D17 | 2026-12-02 | The public interface is a WhatsApp bot (Meta WhatsApp Cloud API, official only), part of Part 1; the Part 2 agent later answers through the same bot | The project goal is a public bot; the channel is part of a finished RAG product |
+| D18 | 2026-12-02 | Public launch needs usage guards: per-user rate limit, daily LLM budget guard with a polite fallback message, answer cache; the full Phase 6 evaluation runs before launch | Free Groq limits (200K tokens/day for gpt-oss-120b, about 100 answers/day measured) are shared by evaluation and users |
 | D16 | 2026-11-23 | Project split into 4 parts: RAG, agent + MCP, evals, harness. Part 1 must ship complete (generation, answer eval, API, deploy); stats text-to-SQL and claim checking move to Part 2 as MCP tools | Keeps the RAG a finished product on its own; tool use belongs with the agent |
 | D12 | 2026-11-08 | dbt Core 1.12 rather than dbt v2 | v2 is new (Sept 2026) with DuckDB feature gaps; v1 is what most teams run |
 
@@ -82,6 +84,8 @@ Part 1 is done only when a deployed endpoint answers rules questions with cited,
 ## Changelog
 | Date | Change |
 |---|---|
+| 2026-12-17 | Grading standard set (P6-7): answers must include every condition that could change the answer; judge_v2 and prompt grounded_v2. |
+| 2026-12-02 | Goal confirmed: Azure-hosted public WhatsApp bot (D17, D18). Phase 5 complete; Phase 6 pilot, grounding guard and judge built. |
 | 2026-11-30 | Independent validation (ChatGPT + Gemini questions): all Phase 4 decisions hold. Phase 5 started: five-day/four-day Test filter (P5-1). |
 | 2026-11-23 | Roadmap split into four parts (D16): RAG, agent + MCP, evals, harness. |
 | 2026-11-18 | Phase 4 complete: embedding winner arctic-embed-m; retrieval winner dense; no re-ranker (none significant; cross-encoders 1.1–7.2 s on CPU). |

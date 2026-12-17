@@ -134,3 +134,32 @@ def test_cohen_kappa():
     spec.loader.exec_module(mod)
     assert mod.cohen_kappa(["a", "b", "a", "b"], ["a", "b", "a", "b"]) == 1.0
     assert mod.cohen_kappa(["a", "a", "b", "b"], ["a", "b", "a", "b"]) == 0.0
+
+
+def test_v2_shows_uncited_sources_and_reads_missing_conditions():
+    row = {
+        **ROW,
+        "citations": [1],
+        "sources": [
+            SRC,
+            {
+                **SRC,
+                "section_id": "11.5",
+                "text": "x\n\nNo drinks break if the match is 14 overs or less.",
+            },
+        ],
+    }
+    text = cited_sources_text(row)
+    assert "[1] CITED" in text and "[2] t20, clause 11.5" in text and "14 overs" in text
+    assert "14 overs" not in cited_sources_text(row, all_sources=False)
+    reply = json.dumps(
+        {
+            "claims": [{"text": "2 minutes 30 seconds", "supported": True}],
+            "missing_conditions": ["no drinks break in matches of 14 overs or less"],
+            "correctness": "partial",
+            "reason": "Omits the reduced-match rule.",
+        }
+    )
+    judge, _ = scripted([reply])
+    v = judge.judge(row)
+    assert v["correctness"] == "partial" and v["missing_conditions"] and v["judge_version"]

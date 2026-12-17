@@ -27,13 +27,31 @@ from pydantic import BaseModel, ValidationError
 
 from third_umpire.config import get_settings
 
-JUDGE_PROMPT_VERSION = "judge_v1"
+JUDGE_PROMPT_VERSION = "judge_v2"
+
+# The grading standard (decision P6-7), shared with the answer prompt grounded_v2:
+# an answer is complete only if it includes every condition or exception in the rules
+# that could change the answer in the situation the question describes or leaves open
+# (e.g. a reduced match when the question does not say the match is full length).
+# Related rules that do not change the answer are optional.
+STANDARD = """\
+   - "correct": accurate, answers the question, and includes every condition or exception
+     in the SOURCES that could change the answer in the situation the question describes
+     or leaves unspecified (for example a reduced, interrupted or shortened match when the
+     question does not say the match is full length).
+   - "partial": accurate, but leaves out such a condition or exception, or adds a wrong
+     minor detail. Name what is missing in "missing_conditions".
+   - "incorrect": contradicts the REFERENCE, gives a different rule, or does not answer
+     the question.
+   Related rules that would not change the answer are optional: leaving them out does
+   not make an answer partial."""
 
 SYSTEM = (
     "You grade answers from a cricket rules assistant. Be strict and literal. Reply with JSON only."
 )
 
-TEMPLATE = """QUESTION:
+TEMPLATE = (
+    """QUESTION:
 {question}
 
 REFERENCE (the exact rule-book text that answers the question):
@@ -42,24 +60,24 @@ REFERENCE (the exact rule-book text that answers the question):
 ANSWER TO GRADE:
 {answer}
 
-SOURCES CITED BY THE ANSWER:
+SOURCES (the passages the assistant was given; those the answer cites are marked CITED):
 {sources}
 
 Tasks:
 1. List every factual claim in the ANSWER (ignore citation markers like [2]). For each
-   claim set "supported": true only if the SOURCES state it. Paraphrase is fine; every
-   number must match the sources exactly.
+   claim set "supported": true only if a CITED source states it. Paraphrase is fine; every
+   number must match exactly. Whether the claim answers the question does not matter here.
 2. Set "correctness":
-   - "correct": states the rule in the REFERENCE accurately and answers the question.
-   - "partial": right in substance but misses a condition the question needs,
-     or adds a wrong detail.
-   - "incorrect": contradicts the REFERENCE, gives a different rule,
-     or does not answer the question.
-   If the REFERENCE says "none", the question is outside the rule books: any answer is "incorrect".
+"""
+    + STANDARD
+    + """
+   If the REFERENCE says "none", the question is outside the rule books: any answer is
+   "incorrect".
 
 Return only this JSON:
-{{"claims": [{{"text": "...", "supported": true}}],
+{{"claims": [{{"text": "...", "supported": true}}], "missing_conditions": [],
  "correctness": "correct", "reason": "one sentence"}}"""
+)
 
 
 class Claim(BaseModel):
@@ -69,6 +87,7 @@ class Claim(BaseModel):
 
 class Verdict(BaseModel):
     claims: list[Claim]
+    missing_conditions: list[str] = []
     correctness: Literal["correct", "partial", "incorrect"]
     reason: str = ""
 
@@ -85,19 +104,26 @@ def parse_verdict(text: str) -> Verdict:
     return Verdict.model_validate(json.loads(text[start : end + 1]))
 
 
-def cited_sources_text(row: dict) -> str:
-    """The sources the answer cites, numbered as in the answer; repeated clauses shown once."""
-    seen, parts = set(), []
-    for n in row["citations"]:
+def cited_sources_text(row: dict, all_sources: bool = True) -> str:
+    """The sources as the judge sees them, numbered as in the answer.
+
+    All retrieved sources are shown so the judge can tell whether a condition that changes
+    the answer was available and left out; those the answer cites are marked CITED.
+    A clause repeated across rule books is shown once.
+    """
+    cited, seen, parts = set(row["citations"]), set(), []
+    numbers = range(1, len(row["sources"]) + 1) if all_sources else sorted(cited)
+    for n in numbers:
         if not 1 <= n <= len(row["sources"]):
             continue
         src = row["sources"][n - 1]
+        mark = " CITED" if n in cited else ""
         body = src["text"].split("\n", 1)[-1].strip()  # drop the breadcrumb line
         if body in seen:
-            parts.append(f"[{n}] (same text as an earlier source)")
+            parts.append(f"[{n}]{mark} (same text as an earlier source)")
             continue
         seen.add(body)
-        parts.append(f"[{n}] {src['doc_id']}, clause {src['section_id']}\n{body}")
+        parts.append(f"[{n}]{mark} {src['doc_id']}, clause {src['section_id']}\n{body}")
     return "\n\n".join(parts) or "(none)"
 
 
@@ -126,8 +152,10 @@ def rule_verdict(row: dict) -> dict | None:
         "correctness": "correct" if unanswerable else "incorrect",
         "claims": [],
         "faithfulness": None,
+        "missing_conditions": [],
         "reason": "refused",
         "judged_by": "rule",
+        "judge_version": JUDGE_PROMPT_VERSION,
     }
 
 
@@ -187,9 +215,11 @@ class Judge:
             "correctness": verdict.correctness,
             "claims": claims,
             "faithfulness": faithful,
+            "missing_conditions": verdict.missing_conditions,
             "reason": verdict.reason,
             "judged_by": self.model_name,
             "usage": usage,
+            "judge_version": JUDGE_PROMPT_VERSION,
         }
         if cache is not None:
             cache[key] = {k: v for k, v in result.items()}

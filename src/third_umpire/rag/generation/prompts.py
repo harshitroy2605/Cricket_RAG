@@ -29,9 +29,22 @@ Rules:
 Sources:
 {{sources}}"""
 
+# grounded_v2 = v1 + the completeness standard (decision P6-7): state every condition or
+# exception that could change the answer in the situation asked, nothing unrelated.
+_GROUNDED_V2_SYSTEM = _GROUNDED_V1_SYSTEM.replace(
+    "7. Be concise: 1 to 4 sentences, no preamble.",
+    "7. Include every condition or exception in the sources that could change the answer in\n"
+    "   the situation asked, including when the question does not say whether the match is\n"
+    "   full length, reduced or interrupted. Leave out rules that would not change the answer.\n"
+    "   Be concise: 1 to 5 sentences, no preamble.",
+)
+
 PROMPTS: dict[str, ChatPromptTemplate] = {
     "grounded_v1": ChatPromptTemplate.from_messages(
         [("system", _GROUNDED_V1_SYSTEM), ("human", "{question}")]
+    ),
+    "grounded_v2": ChatPromptTemplate.from_messages(
+        [("system", _GROUNDED_V2_SYSTEM), ("human", "{question}")]
     ),
 }
 

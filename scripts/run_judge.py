@@ -3,9 +3,9 @@
     uv run python scripts/run_judge.py --tag pilot2
 
 Reads eval/answers/<tag>.jsonl (from run_answers.py) and appends one verdict per answer
-to eval/answers/<tag>.judged.jsonl. Like the answer runner it resumes after a stop, is
-paced under the judge model's per-minute limits, stops cleanly on a daily limit, and
-never judges the same prompt twice (eval/answers/judge_cache.jsonl).
+to eval/answers/<tag>.<judge version>.judged.jsonl. Like the answer runner it resumes
+after a stop, is paced under the judge model's per-minute limits, stops cleanly on a
+daily limit, and never judges the same prompt twice (eval/answers/judge_cache.jsonl).
 """
 
 from __future__ import annotations
@@ -50,7 +50,7 @@ def main() -> None:
     answers = read_jsonl(OUT / f"{args.tag}.jsonl")
     if not answers:
         raise SystemExit(f"no answers in eval/answers/{args.tag}.jsonl")
-    out = OUT / f"{args.tag}.judged.jsonl"
+    out = OUT / f"{args.tag}.{JUDGE_PROMPT_VERSION}.judged.jsonl"
     done = {r["id"] for r in read_jsonl(out)}
     cache = {e["key"]: e["value"] for e in read_jsonl(CACHE)}
     model = get_settings().judge_model

@@ -15,7 +15,11 @@
 - [x] Budget plan (free): answers on gpt-oss-120b at <=200K tokens/day (~3 days for 300 questions); judge on qwen/qwen3.8-27b with its own 200K/day, in parallel; prompt and judge caches; dev subset for prompt work, full set for finalists
 - [x] User machine: pilot2 with the guard (cache reused, 1 new call): citation hit 28/28 where retrieved, 0 uncited answers, 10/10 unanswerable refused; the 2019 answer was retried and the model then refused by itself
 - [x] Judge built (`rag/evaluation/judge.py`, `scripts/run_judge.py`): claims + correctness as JSON, faithfulness against cited sources only, refusals scored by rule, verdict cache; hand-grading sheet and agreement/kappa (`scripts/grading.py`)
-- [ ] User machine: judge the pilot2 answers, measure judge tokens, grade 30 by hand, compute agreement
+- [x] User machine: pilot2 judged with judge_v1 (commit `e96a361`): 28/30 answerable correct (both misses are retrieval misses: "six", back foot), faithfulness 1.0, 10/10 unanswerable handled; 769 judge tokens per verdict
+- [x] Hand grading of 29 answers vs judge_v1: correctness agreement 0.828 (kappa 0.26), faithfulness agreement 0.966 (kappa 0.00, one disagreement on lopsided labels). All 5 correctness disagreements: human "partial", judge "correct": answers omitted conditions that could change the answer (e.g. x002: no drinks break when a T20I is reduced to 14 overs or less)
+- [x] Grading standard written down (P6-7) and put into the judge (judge_v2: all retrieved sources shown, missing conditions named) and the answer prompt (grounded_v2)
+- [ ] User machine: judge pilot2 with judge_v2; agreement with the same 29 human grades (no new hand grading; rule taken from the grader's stated principle, not tuned per case)
+- [ ] User machine: pilot with grounded_v2 (40 questions), judged with judge_v2; paired comparison v1 vs v2
 - [ ] Baseline run on 270 + 30
 - [ ] Answer-level re-test: weighted fusion alpha 0.7, MiniLM re-ranking, whole-clause context, prompt alternatives
 - [ ] Report
@@ -28,4 +32,5 @@
 | P6-3 | Cache answers by a hash of model + full prompt | Temperature 0: a variant that retrieves the same 5 chunks would send an identical prompt, so it reuses the answer and spends no tokens |
 | P6-5 | Grounding guard: no citation or an unsupported number -> retry once with the reason -> refuse | A prompt cannot guarantee answers come only from the documents; a code check before the user sees the answer can. Numbers are checked because a remembered number is the most harmful ungrounded answer |
 | P6-6 | Judge model: qwen/qwen3.8-27b on Groq | A different model family from the generator (self-preference bias), its own free daily quota (the account's limits page lists 30 RPM, 1K RPD, 8K TPM, 200K TPD); trusted only after comparison with hand grading |
+| P6-7 | Grading standard: an answer is complete only if it states every condition or exception in the rules that could change the answer in the situation the question describes or leaves open (e.g. a reduced match when full length is not stated); related rules that would not change the answer are optional. Faithfulness concerns only whether claims are in the cited sources, not whether they answer the question | Set by the human grader after the first calibration; the judge and the answer prompt must share one standard |
 | P6-4 | Measure tokens in a pilot before planning the full run | The daily token limit (200K) is the binding constraint; tokens per answer (including reasoning) was not known |

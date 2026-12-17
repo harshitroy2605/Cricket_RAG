@@ -19,7 +19,7 @@ import random
 from collections import Counter
 
 from third_umpire.config import PROJECT_ROOT
-from third_umpire.rag.evaluation.judge import cited_sources_text
+from third_umpire.rag.evaluation.judge import JUDGE_PROMPT_VERSION, cited_sources_text
 
 OUT = PROJECT_ROOT / "eval" / "answers"
 LABELS = ("correct", "partial", "incorrect")
@@ -42,7 +42,11 @@ def cohen_kappa(a: list[str], b: list[str]) -> float | None:
 
 def make(tag: str, n: int, seed: int) -> None:
     answers = {r["id"]: r for r in read_jsonl(OUT / f"{tag}.jsonl")}
-    judged = [j for j in read_jsonl(OUT / f"{tag}.judged.jsonl") if j["judged_by"] != "rule"]
+    judged = [
+        j
+        for j in read_jsonl(OUT / f"{tag}.{JUDGE_PROMPT_VERSION}.judged.jsonl")
+        if j["judged_by"] != "rule"
+    ]
     groups: dict[tuple, list] = {}
     for j in judged:
         groups.setdefault((j["set"], j["correctness"]), []).append(j)
@@ -84,7 +88,7 @@ def make(tag: str, n: int, seed: int) -> None:
 
 
 def score(tag: str) -> None:
-    judged = {j["id"]: j for j in read_jsonl(OUT / f"{tag}.judged.jsonl")}
+    judged = {j["id"]: j for j in read_jsonl(OUT / f"{tag}.{JUDGE_PROMPT_VERSION}.judged.jsonl")}
     with open(OUT / f"{tag}_grading.csv", encoding="utf-8-sig") as f:
         rows = [r for r in csv.reader(f)][1:]
     human_c, judge_c, human_f, judge_f, diffs = [], [], [], [], []
@@ -110,7 +114,7 @@ def score(tag: str) -> None:
         "faithfulness_agreement": round(agree_f, 3),
         "faithfulness_kappa": cohen_kappa(human_f, judge_f),
     }
-    (OUT / f"{tag}_grading_result.json").write_text(
+    (OUT / f"{tag}_grading_result.{JUDGE_PROMPT_VERSION}.json").write_text(
         json.dumps({**result, "disagreements": diffs}, indent=2)
     )
     print(json.dumps(result, indent=2))
