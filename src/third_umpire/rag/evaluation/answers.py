@@ -17,6 +17,7 @@ Correctness and faithfulness need a judge and are scored separately (part 2).
 
 from __future__ import annotations
 
+import re
 import time
 from collections import deque
 from statistics import mean
@@ -140,8 +141,9 @@ def summarise(rows: list[dict]) -> dict:
     out["guard_retried"] = round(sum(r.get("guard") == "retried" for r in rows) / len(rows), 4)
     out["guard_blocked"] = round(sum(r.get("guard") == "blocked" for r in rows) / len(rows), 4)
     fresh = [r for r in rows if not r["cached"]]
+    # cost of an answer: a cached row keeps the usage of the call that produced it
     for key in ("input_tokens", "output_tokens", "total_tokens"):
-        vals = [r[key] for r in fresh if r.get(key)]
+        vals = [r[key] for r in rows if r.get(key)]
         if vals:
             out[f"{key}_mean"] = round(mean(vals), 1)
             out[f"{key}_p95"] = round(percentile(vals, 95), 1)
@@ -152,9 +154,27 @@ def summarise(rows: list[dict]) -> dict:
         out["generate_ms_p95"] = round(percentile(gen, 95), 1)
     if ret:
         out["retrieve_ms_p50"] = round(percentile(ret, 50), 1)
+    out["tokens_spent_this_run"] = sum(r.get("total_tokens") or 0 for r in fresh)
     out["llm_calls"] = len(fresh)
     out["cache_hits"] = len(rows) - len(fresh)
     return out
+
+
+_WAIT = re.compile(r"try again in (?:(\d+)m)?([\d.]+)(ms|s)", re.I)
+
+
+def daily_limit(msg: str) -> bool:
+    """The provider reported a per-day limit: stop and resume later."""
+    return bool(re.search(r"per day|\(TPD\)|\(RPD\)", msg))
+
+
+def retry_after(msg: str) -> float | None:
+    """Seconds to wait, from a rate-limit message such as 'try again in 2m3.5s'."""
+    m = _WAIT.search(msg)
+    if not m:
+        return None
+    minutes, value, unit = m.groups()
+    return float(value) / (1000 if unit.lower() == "ms" else 1) + 60 * int(minutes or 0)
 
 
 class RateLimiter:

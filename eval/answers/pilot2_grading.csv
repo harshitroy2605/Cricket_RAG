@@ -1,0 +1,648 @@
+﻿id,question,reference,answer,cited_sources,human_correctness (correct/partial/incorrect),human_all_claims_supported (yes/no),notes
+chatgpt-x006,What's the most overs one bowler can send down in a full T20I innings?,No bowler shall bowl more than four (4) overs in an innings.,A bowler may bowl a maximum of four (4) overs in a full T20I innings [1].,"[1] icc_men_t20i_pc_2026_10, clause 13.9
+13.9.1 	 No bowler shall bowl more than four (4) overs in an innings.
+13.9.2 	 In a delayed or interrupted match where the overs are reduced for both teams
+or for the team bowling second, for innings of rescheduled length of at least
+10 overs, no bowler may bowl more than one-fifth of the total overs allowed.
+Where the total overs is not divisible by 5, one additional over shall be allowed
+to the maximum number per bowler necessary to make up the balance.
+13.9.3 For innings of rescheduled length of between five (5) and nine (9) overs, no
+bowler may bowl more than two overs.
+13.9.4 In the event of a bowler breaking down and being unable to complete an over,
+the remaining balls will be allowed by another bowler. Such part of an over will
+count as a full over only in so far as each bowler's limit is concerned.
+13.9.5 The scoreboard shall show the total number of overs bowled and the number of
+overs bowled by each bowler.",correct,yes,present in low level of subclause
+gemini-x003,"If a concussed player had already received an official caution or penalty minutes, does the substitute take those on in an ODI?","For clarity, a concussion replacement will inherit all warnings, penalty time and suspensions that were imposed on the replaced player.","Yes, in an ODI the concussion replacement inherits any official caution, penalty minutes or suspension that the concussed player had received [4].","[4] icc_men_odi_pc_2026_10, clause 1.2
+1.2.7.3
+The ICC Match Referee should ordinarily approve a Concussion
+Replacement Request if the replacement is a like-for-like player
+whose inclusion will not excessively advantage his team for the
+remainder of the match.
+1.2.7.4
+In assessing whether the nominated Concussion Replacement should
+be considered a like-for-like player, the ICC Match Referee should
+consider the likely role the concussed player would have played
+during the remainder of the match, and the normal role that would be
+performed by the nominated Concussion Replacement.
+1.2.7.5
+If the ICC Match Referee believes that the inclusion of the nominated
+Concussion Replacement, when performing their normal role, would
+excessively advantage their team, the ICC Match Referee may impose
+such conditions upon the identity and involvement of the Concussion
+Replacement as they see fit, in line with the overriding objective of
+facilitating a like-for-like replacement for the concussed player.
+For clarity, a concussion replacement will inherit all warnings, penalty
+time and suspensions that were imposed on the replaced player.
+1.2.7.6
+The ICC Match Referee may, in reviewing a Concussion Replacement
+Request made in accordance with clause 1.2.7.1.3, request any
+such further information as may be required in order to make the
+determination required under clauses 1.2.7.1.1, 1.2.7.1.2, 1.2.7.4 and 1.2.7.5.
+1.2.7.7
+The decision of the ICC Match Referee in relation to any Concussion",correct ,yes,
+g008,Is the ball dead if it gets stuck in the batter's clothing or equipment?,lodges in the clothing or equipment of a batter,"Yes, the ball is deemed dead when it becomes trapped in the batter’s clothing or equipment, whether or not it has been played [1].","[1] icc_men_odi_pc_2026_10, clause 20.1
+20.1.1
+The ball becomes dead when
+20.1.1.1
+it is finally settled.
+20.1.1.2
+a boundary is scored. See clause 19.7 (Runs scored from boundaries).
+20.1.1.3
+a batter is dismissed. The ball will be deemed to be dead from the
+instant of the incident causing the dismissal.
+20.1.1.4
+whether played or not it becomes trapped between the bat and
+person of a batter or between items of his clothing or equipment.
+20.1.1.5
+whether played or not it lodges in the clothing or equipment of a
+batter or the clothing of an umpire.
+20.1.1.6
+there is an award of Penalty runs under either of clauses 24.4 (Player
+returning without permission) or 28.3 (Fielding the ball). The ball shall
+not count as one of the over.
+20.1.1.7
+there is a contravention of clause 28.3 (Protective helmets belonging
+to the fielding side).
+20.1.1.8
+the match is concluded in any of the ways stated in clause 12.6
+(Conclusion of match).
+20.1.2
+The ball is finally settled once it is in the hand or hands of any fielder or
+stationary on the ground, and the bowler's end umpire determines that it is no
+longer in play.",correct,yes,
+g009,Where must the bowler's back foot land in the delivery stride?,back foot must land within and not touching the return crease,"The bowler’s back foot is the foot in the delivery stride that is on the same side as the arm with which the ball is delivered, and it lands when the bowler’s back foot contacts the ground to start the delivery stride[5][1]","[5] icc_men_test_pc_2026_10, clause A.9.4
+The back foot is the foot in the delivery stride that is the same side as the arm
+with which the bowler delivers the ball.
+
+[1] icc_men_test_pc_2026_10, clause A.9.3
+Delivery stride is the stride during which the delivery swing is made, whether
+the ball is released or not. It starts when the bowler's back foot lands for that
+stride and ends when the front foot lands in the same stride. The stride after
+the delivery stride is completed when the next foot lands, i.e. when the back
+foot of the delivery stride lands again.",incorrect,no ,correct clause is icc_men_test_pc_2026_10 : 21.5.1 
+chatgpt-x002,"In a T20I, how long is the single drinks break each side gets during its innings?",one scheduled drinks interval of 2 minutes 30 seconds may be taken at the,The scheduled drinks interval in a T20I innings is 2 minutes 30 seconds [1],"[1] icc_men_t20i_pc_2026_10, clause 11.5
+11.5.1
+Subject to the prior agreement between both participating Member Boards,
+one scheduled drinks interval of 2 minutes 30 seconds may be taken at the
+midpoint of each innings.
+11.5.1.1
+The following shall apply for the drinks break:
+– No practice is allowed.
+– If the scheduled number of overs in an interrupted match is 14 overs
+or less, there will be no drinks break.
+– Following a lengthy delay or interruption prior to the drinks break,
+the ICC Match Referee may, at their discretion, cancel all the
+remaining drinks breaks for the match.
+– The Head Coach or their designate may consult with the on-field
+players during the drinks break for tactical reasons.
+11.5.2
+An individual player may be given a drink either on the boundary edge or at the
+fall of a wicket, on the field, provided that no playing time is wasted. No other
+drinks shall be taken on to the field without the permission of the umpires. Any
+player taking drinks on to the field shall be dressed in proper cricket attire
+(subject to the wearing of bibs – refer to the note in clause 24.1.4).",partial,yes,"statement was incomplete , drinks break mid wicket was not mentioned"
+gemini-x010,"If the square-leg umpire wants to stand on the off side instead of the leg side in a T20I, who needs to be told?","provided they inform the captain of the fielding side, the striker and the other umpire.","The striker’s‑end (square‑leg) umpire must inform the fielding side’s captain, the striker and the other umpire before standing on the off side instead of the leg side[1].","[1] icc_men_t20i_pc_2026_10, clause 2.9
+The umpires shall stand where they can best see any act upon which their decision may
+be required.
+Subject to this over-riding consideration, the bowler's end umpire shall stand in a
+position so as not to interfere with either the bowler's run-up or the striker's view.
+The striker's end umpire may elect to stand on the off side instead of the on side of
+the pitch, provided they inform the captain of the fielding side, the striker and the
+other umpire.",correct,yes,
+g001,How many players are there in each team?,"each of 11 players, one of whom shall be captain","Test: each side fields 11 players, one of whom shall be captain [3]. Four‑Day Test: each side fields 11 players, one of whom shall be captain [4]. ODI: each side fields 11 players, one of whom shall be captain [2]. T20I: each side fields 11 players, one of whom shall be captain [1].","[3] icc_men_test_pc_2026_10, clause 1.1
+A match is played between two sides, each of 11 players, one of whom shall be captain.
+
+[4] (same text as an earlier source)
+
+[2] (same text as an earlier source)
+
+[1] (same text as an earlier source)",correct,yes,
+chatgpt-x008,What's the minimum number of overs each side must have batted for a T20I to produce a result?,"only if both teams have had the opportunity of batting for at least five (5) overs,","A result is possible only if both teams have had the opportunity to bat for at least five (5) overs, unless a side is all‑out in fewer than five overs or the team batting second wins in fewer than five overs [5].","[5] icc_men_t20i_pc_2026_10, clause 16.1
+16.1.1
+Unless the winner is determined by DLS (see clause 16.4 – Calculation of the
+Target Score), the side which has scored in its one innings a total of runs in
+excess of that scored by the opposing side in its one completed innings shall
+win the match. See clause 13.3 (Completed innings). Note also clause 16.5
+(Winning hit or extras).
+16.1.2
+Save for circumstances where a match is awarded to a team as a consequence
+of the opposing team's refusal to play (clause 16.2), a result can be achieved
+only if both teams have had the opportunity of batting for at least five (5) overs,
+unless one team has been all out in less than five (5) overs or unless the team
+batting second scores enough runs to win in less than five (5) overs.
+16.1.3
+Save for circumstances where a match is awarded to a team as a consequence
+of the opposing team's refusal to play (clause 16.2), all matches in which both
+teams have not had an opportunity of batting for a minimum of five (5) overs,
+shall be declared a No Result.",correct,yes,
+gemini-x001,How many backup fielders can each captain list on the team sheet before the coin toss in a T20I?,Each captain shall nominate 11 players plus a maximum of four (4) substitute fielders in writing to the ICC Match Referee,Each captain may list up to four (4) substitute fielders on the team sheet before the toss [1].,"[1] icc_men_t20i_pc_2026_10, clause 1.2
+1.2.1
+Each captain shall nominate 11 players plus a maximum of four (4) substitute
+fielders in writing to the ICC Match Referee before the toss. Other than as
+set out in clause 1.2.7, no player (member of the playing 11) may be changed
+after the nomination and prior to the start of play without the consent of the
+opposing captain.
+1.2.2
+Only those nominated as substitute fielders shall be entitled to act as
+substitute fielders during the match, unless the ICC Match Referee, in
+exceptional circumstances, allows subsequent additions.
+1.2.3
+All those nominated including those nominated as substitute fielders, as well as
+any Concussion Replacements, must be eligible to play for that particular team
+and by such nomination the nominees shall warrant that they are so eligible.
+1.2.4
+In addition, by their nomination, the nominees shall be deemed to have agreed
+to abide by all the applicable ICC Regulations pertaining to international
+cricket and in particular, the Clothing and Equipment Regulations, the Code
+of Conduct for Players and Player Support Personnel (hereafter referred to as
+the ICC Code of Conduct), the Anti-Discrimination Code for Players and Player
+Support Personnel, the Anti-Doping Code and the Anti-Corruption Code.
+1.2.5
+A player or player support personnel who has been suspended from
+participating in a match shall not, from the toss of the coin and for the
+remainder of the match thereafter:
+1.2.5.1",correct,yes,
+g007,"If an overthrow goes to the boundary, how many runs are scored?",the allowance for the boundary and the runs completed by the batters,"The runs scored shall be any penalty runs, the allowance for the boundary, and the runs the batters had completed at the instant of the throw together with the run in progress if they had already crossed when the ball was thrown. [1][2][3][4]","[1] icc_men_test_pc_2026_10, clause 19.8
+19.8.1
+Runs scored from an overthrow or wilful act of fielder
+If the boundary results from an overthrow or from the wilful act of a fielder, the
+runs scored shall be
+any runs for penalties awarded to either side
+and the allowance for the boundary
+and the runs completed by the batters at the instant of the throw or wilful act
+of the fielder and the run in progress if the batters had already crossed at the
+instant of the throw or wilful act of the fielder.
+Clause 18.12.2 (Batter returning to wicket he has left) shall apply as from the
+instant of the throw or act.
+19.8.2 Definition of an overthrow or wilful act of fielder
+19.8.2.1
+A boundary results from an overthrow if, in the opinion of the umpire,
+in an attempt to Run out the batter or prevent further run-scoring, a
+fielder directs the ball towards the wickets, and the ball subsequently
+crosses the boundary.
+19.8.2.2 It is not to be considered an overthrow if the ball crosses the
+boundary as a result of
+– a fielder attempting to stop the ball, or
+– when fielding near the boundary, a fielder attempting to pass it a
+short distance to another fielder.
+19.8.2.3 For the purposes of this clause only, a wilful act is any deliberate
+action by a fielder that is not intended to prevent a run, effect a
+Run out or complete a catch.
+
+[2] (same text as an earlier source)
+
+[3] (same text as an earlier source)
+
+[4] (same text as an earlier source)",correct,yes,
+chatgpt-x003,"How long should each half of a T20I be, in playing time, under the hours of play rule?","1 hour 25 minutes each, separated by a 15-minute interval between innings.","Each half (session) of a T20I is scheduled for 1 hour 25 minutes of playing time, with a 15‑minute interval between the innings. [5]","[5] icc_men_t20i_pc_2026_10, clause 12.7
+12.7.1
+To be determined by the Home Board subject to there being two sessions of
+1 hour 25 minutes each, separated by a 15-minute interval between innings.
+Note: The playing hours of matches scheduled to take place at venues where
+dew is likely to be a factor should be determined so as to ensure that the effect
+of any dew is minimised.",partial,yes,
+gemini-x002,"In a Test match, what is the deadline for lodging a formal request to bring in a concussion substitute after a head blow?",The Concussion Replacement Request must be submitted within 36 hours of the incident specified in clause 1.2.7.1.3.2,The Concussion Replacement Request must be submitted within 36 hours of the incident in which the head blow occurred[5].,"[5] icc_men_test_pc_2026_10, clause 1.2
+1.2.7.1.3
+the Team Medical Representative or Team Manager
+shall submit a Concussion Replacement Request to the
+ICC Match Referee on a standard form, which shall:
+1.2.7.1.3.1
+identify the player who has sustained the
+concussion or suspected concussion;
+1.2.7.1.3.2
+specify the incident in which the concussion or
+suspected concussion was sustained, including
+the time at which it occurred;
+1.2.7.1.3.3
+confirm that, following an examination, the
+Team Medical Representative believes or
+suspects that the player has sustained a
+concussion as a result of the incident specified
+in clause 1.2.7.1.3.2 above; and
+1.2.7.1.3.4
+identify the requested Concussion Replacement
+from the list of nominated concussion
+replacements submitted for the match, who
+shall be a like-for-like replacement for the
+player who has sustained the concussion or
+suspected concussion. Under exceptional
+circumstances, the ICC Match Referee
+will consider a request for a replacement
+player outside of the nominated concussion
+replacement players for the match. In such
+circumstances the ICC Match Referee shall apply
+the provisions of clauses 1.2.7.3, 1.2.7.4 and 1.2.7.5.
+1.2.7.2
+The Concussion Replacement Request must be submitted
+within 36 hours of the incident specified in clause 1.2.7.1.3.2 if a
+Concussion Replacement is to be permitted.
+1.2.7.3
+The ICC Match Referee should ordinarily approve a Concussion
+Replacement Request if the replacement is a like-for-like player",correct ,yes,
+g002,What is the maximum length of a cricket bat?,shall not be more than 38 inches/96.52 centimetres,"The overall length of the bat, when the lower portion of the handle is inserted, shall not exceed 38 inches (96.52 centimetres) [1][3][4].","[1] icc_men_test_pc_2026_10, clause 5.7
+5.7.1
+The overall length of the bat, when the lower portion of the handle is inserted,
+shall not be more than 38 inches/96.52 centimetres.
+5.7.2
+The blade of the bat shall not exceed the following dimensions:
+Width: 4.25 inches/10.8 centimetres
+Depth: 2.64 inches/6.7 centimetres
+Edges: 1.56 inches/4.0 centimetres
+Furthermore, it should also be able to pass through a bat gauge as described in
+paragraph 1.6 of Appendix B.
+5.7.3
+The handle shall not exceed 52% of the overall length of the bat.
+5.7.4
+The material permitted for covering the blade in clause 5.4.1 shall not exceed
+0.04 inches/0.1 centimetres in thickness.
+5.7.5
+The maximum permitted thickness of protective material placed on the toe of
+the blade is 0.12 inches/0.3 centimetres.
+
+[3] (same text as an earlier source)
+
+[4] (same text as an earlier source)",partial,yes,partial answer was given with much more information being hiden 
+chatgpt-x007,Rain cuts both T20I innings down to eight overs a side. How many can one bowler bowl?,"rescheduled length of between five (5) and nine (9) overs, no bowler may bowl more than two overs.","In a T20I innings reduced to eight overs, no bowler may bowl more than two overs [1].","[1] icc_men_t20i_pc_2026_10, clause 13.9
+13.9.1 	 No bowler shall bowl more than four (4) overs in an innings.
+13.9.2 	 In a delayed or interrupted match where the overs are reduced for both teams
+or for the team bowling second, for innings of rescheduled length of at least
+10 overs, no bowler may bowl more than one-fifth of the total overs allowed.
+Where the total overs is not divisible by 5, one additional over shall be allowed
+to the maximum number per bowler necessary to make up the balance.
+13.9.3 For innings of rescheduled length of between five (5) and nine (9) overs, no
+bowler may bowl more than two overs.
+13.9.4 In the event of a bowler breaking down and being unable to complete an over,
+the remaining balls will be allowed by another bowler. Such part of an over will
+count as a full over only in so far as each bowler's limit is concerned.
+13.9.5 The scoreboard shall show the total number of overs bowled and the number of
+overs bowled by each bowler.",correct,yes,
+gemini-x007,Does a wet outfield or damp ball automatically mean conditions are unsafe or unfit to continue a T20I?,The fact that the grass and the ball are wet does not warrant the ground conditions being regarded as unreasonable or dangerous.,"No. A wet outfield or damp ball is not automatically deemed dangerous or unreasonable; the umpires must decide whether the conditions actually deprive the bowler of a reasonable foothold, the fielders of free movement, or the batters of the ability to play strokes or run between the wickets before suspending play [1]. The decision to suspend play rests with the umpires (in consultation with the Match Referee) and is based on whether the conditions are judged dangerous or unreasonable, not merely on the fact that they are wet [3][5].","[1] icc_men_t20i_pc_2026_10, clause 2.7
+2.7.1
+It is solely for the umpires together to decide whether either conditions of
+ground, weather or light or exceptional circumstances mean that it would be
+dangerous or unreasonable for play to take place.
+Conditions shall not be regarded as either dangerous or unreasonable merely
+because they are not ideal.
+The fact that the grass and the ball are wet does not warrant the ground
+conditions being regarded as unreasonable or dangerous.
+2.7.2
+Conditions shall be regarded as dangerous if there is actual and foreseeable
+risk to the safety of any player or umpire.
+2.7.3
+Conditions shall be regarded as unreasonable if, although posing no risk to
+safety, it would not be sensible for play to proceed.
+2.7.4
+If the umpires consider the ground is so wet or slippery as to deprive
+– the bowler of a reasonable foothold
+– the fielders of the ability to move freely
+– the batters of the ability to play their strokes or to run between the wickets
+then these conditions shall be regarded as so bad that it would be dangerous
+and unreasonable for play to take place.
+
+[3] icc_men_t20i_pc_2026_10, clause 2.8
+2.8.1
+All references to ground include the pitch. See clause 6.1 (Area of pitch).
+2.8.2
+If at any time the umpires together agree that the conditions of ground, weather
+or light, or any other circumstances are dangerous or unreasonable, they shall
+immediately suspend play, or not allow play to start or to recommence. The
+decision as to whether conditions are so bad as to warrant such action is one for
+the umpires alone to make, following consultation with the ICC Match Referee.
+2.8.3
+If circumstances are warranted, the umpires shall stop play and instruct
+the Ground Authority to take whatever action they can and use whatever
+equipment is necessary to remove as much dew as possible from the outfield
+when conditions become unreasonable or dangerous. The umpires may also
+instruct the ground staff to take such action during scheduled and unscheduled
+breaks in play.
+2.8.4
+The umpires shall disregard any shadow on the pitch from the stadium or from
+any permanent object on the ground.
+2.8.5
+Light Meters
+It is the responsibility of the ICC to supply light meters to the match officials to
+be used in accordance with these Playing Conditions.
+2.8.5.1
+All light meters shall be uniformly calibrated.
+2.8.5.2
+The umpires shall be entitled to use light meter readings as
+a guideline for determining whether the light is fit for play in
+accordance with the criteria set out in clause 2.8.2 above.
+2.8.5.3
+Light meter readings may accordingly be used by the umpires:
+2.8.5.3.1
+
+[5] icc_men_t20i_pc_2026_10, clause 2.8
+accordance with the criteria set out in clause 2.8.2 above.
+2.8.5.3
+Light meter readings may accordingly be used by the umpires:
+2.8.5.3.1
+To determine whether there has been at any stage a
+deterioration or improvement in the light.
+2.8.5.3.2
+As benchmarks for the remainder of a match.
+2.8.6
+Use of artificial lights
+If in the opinion of the umpires, natural light is deteriorating to an unfit level,
+they shall authorise the Ground Authority to use the available artificial lighting
+so that the match can commence or continue in acceptable conditions.
+In the event of power failure or lights malfunction, the provisions relating to
+the delay or interruption of play due to bad weather or light shall apply.
+2.8.7
+When there is a suspension of play it is the responsibility of the umpires to
+monitor conditions. They shall make inspections as often as appropriate,
+unaccompanied by any players or officials. Immediately the umpires together
+agree that the conditions are no longer dangerous or unreasonable they shall
+call upon the players to resume play.
+2.8.8
+The safety of all persons within the ground is of paramount importance to the
+ICC. In the event of any threatening circumstance, whether actual or perceived
+(including for example weather, pitch invasions, act of God, etc.), then the
+umpires, on the advice of the ICC Match Referee, should suspend play and all
+players and officials should immediately be asked to leave the field of play in a",correct,yes,
+g003,How long is the pitch?,22 yards/20.12 metres in length,"Test, Four‑Day Test, ODI and T20I pitches are 22 yards (20.12 metres) in length [3][1][2][4]","[3] icc_men_test_pc_2026_10, clause 6.1
+The pitch is a rectangular area of the ground 22 yards/20.12 metres in length and
+10 feet/3.05 metres in width. It is bounded at either end by the bowling creases and on
+either side by imaginary lines, one each side of the imaginary line joining the centres of
+the two middle stumps, each parallel to it and 5 feet/1.52 metres from it. If the pitch
+is next to an artificial pitch which is closer than 5 feet/1.52 metres from the middle
+stumps, the pitch on that side will extend only to the junction of the two surfaces. See
+clauses 8.1 (Description, width and position), 7.2 (The bowling crease) and Appendix C.
+
+[1] (same text as an earlier source)
+
+[2] (same text as an earlier source)
+
+[4] (same text as an earlier source)",correct,yes,
+chatgpt-x004,What's the slowest over rate per hour a T20I fielding side is expected to stay above?,The minimum over rate to be achieved in T20I matches shall be 14.11 overs,The fielding side must maintain at least 14.11 overs per hour [1],"[1] icc_men_t20i_pc_2026_10, clause 12.8
+12.8.1
+The minimum over rate to be achieved in T20I matches shall be 14.11 overs
+per hour.
+12.8.2
+The actual over rate shall be calculated at the end of each innings by
+the umpires.
+12.8.3 In calculating the actual over rate for the match, allowances will be given
+as follows:
+12.8.3.1
+the time lost as a result of treatment given to a player by authorised
+medical personnel on the field of play;
+12.8.3.2
+the time lost as a result of a player being required to leave the field as
+a result of a serious injury;
+12.8.3.3 the time taken for all third umpire referrals and consultations and any
+umpire or player reviews;
+12.8.3.4 the time lost as a result of time wasting by the batting side; and
+12.8.3.5 the time lost due to all other circumstances that are beyond the
+control of the fielding side.
+12.8.3.6 when taken, 2 minutes and 30 seconds for the drinks break in
+each innings.
+12.8.4 In the event of any time allowances being granted to the fielding team
+under clause 12.8.3.4 above (time wasting by batting team), then such time
+shall be deducted from the allowances granted to such batting team in the
+determination of its over rate.
+12.8.5 In addition to the allowances as provided for above:
+12.8.5.1
+An additional allowance of one (1) minute will be given for each of the
+6th, 7th, 8th and 9th wickets taken during an innings.",correct,yes,
+gemini-x004,Can a team appeal if the Match Referee turns down their concussion sub application in a T20I?,The decision of the ICC Match Referee in relation to any Concussion Replacement Request shall be final and neither team shall have any right of appeal.,"No, a team cannot appeal; the ICC Match Referee’s decision on a Concussion Replacement Request is final and neither team has any right of appeal [1].","[1] icc_men_t20i_pc_2026_10, clause 1.2
+1.2.7.7
+The decision of the ICC Match Referee in relation to any Concussion
+Replacement Request shall be final and neither team shall have any
+right of appeal.
+1.2.7.8
+Once the Concussion Replacement has been approved by the ICC Match
+Referee, the replaced player shall play no further part in the match.
+1.2.7.9
+Both the Concussion Replacement and the replaced player
+shall be considered to have played in the match for records and
+statistical purposes.",correct,yes,
+g010,Is it a no ball if the delivery bounces more than once before reaching the batter?,"bounces more than once, or rolls along the ground before it reaches the popping crease","Yes, in Test, Four‑Day Test, ODI and T20I the umpire shall call and signal No ball if the ball bounces more than once before it reaches the popping crease [1][2][3][4].","[1] icc_men_odi_pc_2026_10, clause 21.7
+The umpire shall call and signal No ball if a ball which they consider to have been
+delivered, without having previously touched bat or person of the striker,
+21.7.1
+bounces more than once, or rolls along the ground before it reaches the
+popping crease, or
+21.7.2
+lands or subsequently bounces wholly or partially off the pitch as defined in
+clause 6.1 (Area of pitch) before it reaches the line of the striker's wicket.
+The third umpire may be consulted and, if required, can review television replays to
+assist with the adjudication of No balls under this clause.
+
+[2] (same text as an earlier source)
+
+[3] (same text as an earlier source)
+
+[4] (same text as an earlier source)",correct ,yes,
+chatgpt-x010,It's the third over of a T20I innings. How many fielders can be outside the 30-yard circle when the ball is bowled?,"During the Powerplay overs, only two fielders shall be permitted outside this","During the Powerplay (overs 1‑6), only two fielders may be outside the 30‑yard circle at the instant of delivery[2].","[2] icc_men_t20i_pc_2026_10, clause 28.7
+28.7.1
+In addition to the restrictions contained in clause 28.4 above, further fielding
+restrictions shall apply to certain overs in each innings. The nature of such
+fielding restrictions and the overs during which they shall apply are set out in
+the following paragraphs.
+28.7.2 Subject to 28.7.6 below, these additional fielding restrictions shall apply to the
+first 6 overs of each innings (Powerplay overs).
+28.7.3 Two semi-circles shall be drawn on the field of play. The semi-circles shall have
+as their centre the middle stump at either end of the pitch. The radius of each
+of the semi-circles shall be 30 yards (27.43 metres). The semi-circles shall be
+linked by two parallel straight lines drawn on the field. (Refer to paragraph 2 of
+Appendix C.) These fielding restriction areas should be marked by continuous
+painted white lines or 'dots' at 5-yard (4.57-metre) intervals, each 'dot' to be
+covered by a white plastic or rubber (but not metal) disc measuring 7 inches
+(18 centimetres) in diameter.
+28.7.4 During the Powerplay overs, only two fielders shall be permitted outside this
+fielding restriction area at the instant of delivery.
+28.7.5 During the non-Powerplay overs, no more than five (5) fielders shall be
+permitted outside the fielding restriction area referred to in clause 28.7.3
+above.",correct,yes,
+gemini-x005,"In a Test match, how early before the scheduled start on day one must the officials arrive at the stadium?","They shall be present at the ground at least two hours before the scheduled start of the first day's play,",The umpires shall be present at the ground at least two hours before the scheduled start of the first day's play [2][4].,"[2] icc_men_test_pc_2026_10, clause 2.1
+2.1.3
+Neither team shall have a right of objection to the appointment of any umpire
+or ICC Match Referee.
+2.1.4
+The umpires shall control the game as required by these Playing Conditions,
+with absolute impartiality. They shall be present at the ground at least
+two hours before the scheduled start of the first day's play, and at least
+1.5 hours before the scheduled start of each succeeding day's play.
+
+[4] icc_men_test_pc_2026_10, clause 2.1
+The following rules for the selection and appointment of Test match umpires shall be
+followed as far as it is practicable to do so:
+2.1.1
+The following Match Officials are to be appointed for each Test match:
+2.1.1.1
+One (1) ICC Match Referee, appointed by the ICC from the ICC Elite
+Panel of Referees or the ICC International Panel of Referees.
+2.1.1.2
+Two (2) on-field umpires, appointed by the ICC from the ICC Elite
+Panel of Umpires or the ICC International Panel of Umpires.
+2.1.1.3
+One (1) third umpire, who shall act as the emergency on-field umpire
+and officiate in regard to the DRS, appointed by the ICC from the
+ICC Elite Panel of Umpires or the ICC International Panel of Umpires.
+For non-DRS Test matches, the third umpire is appointed by the
+Board from the ICC Elite Panel of Umpires or the ICC International
+Panel of Umpires.
+2.1.1.3.1
+The Playing Conditions governing the use of the DRS and
+the third umpire are included in Appendix D.
+2.1.1.4
+One (1) fourth umpire, who shall act as the emergency third umpire,
+appointed by the Board, from its nominees to the ICC International
+Panel of Umpires.
+2.1.2
+As early as possible before each Test match, the ICC will advise the Home
+Board of the names of its appointees and the Home Board will advise the
+Manager of the visiting team of the names of all Match Officials.
+2.1.3
+Neither team shall have a right of objection to the appointment of any umpire
+or ICC Match Referee.
+2.1.4",correct,yes,
+g004,How tall are the stumps?,28 inches/71.12 centimetres above the playing surface,"In Test, Four‑Day Test, ODI and T20I the tops of the stumps shall be 28 inches (71.12 cm) above the playing surface[4][5][1][2].","[4] icc_men_test_pc_2026_10, clause 8.2
+The tops of the stumps shall be 28 inches/71.12 centimetres above the playing
+surface and shall be dome shaped except for the bail grooves. The portion of a
+stump above the playing surface shall be cylindrical apart from the domed top, with
+circular section of diameter not less than 1.38 inches/3.50 centimetres nor more than
+1.5 inches/3.81 centimetres. See paragraph 2 of Appendix B.
+For televised matches the Home Board may provide a slightly larger cylindrical stump
+to accommodate the stump camera. When the larger stump is used, all three stumps
+must be exactly the same size.
+
+[5] (same text as an earlier source)
+
+[1] (same text as an earlier source)
+
+[2] (same text as an earlier source)",correct,yes,
+chatgpt-x001,How many minutes long is the break between the two innings in a T20I?,"There shall be a 15-minute interval between innings, taken from the call of Time",The interval between the two innings in a T20I is 15 minutes long[2].,"[2] icc_men_t20i_pc_2026_10, clause 11.2
+11.2.1
+There shall be a 15-minute interval between innings, taken from the call of Time
+before the interval until the call of Play on resumption after the interval.",correct,yes,
+gemini-x009,Who has the final say on whether to restart or call off a Test match after a crowd invasion or security threat?,Where play is suspended under clause 2.8.8 above the decision to abandon or resume play shall be the responsibility of the ICC Match Referee,"The ICC Match Referee has the final responsibility to decide whether play is abandoned or resumed, acting after consulting the head of ground security and the police[1][2].","[1] icc_men_test_pc_2026_10, clause 2.8
+agree that the conditions are no longer dangerous or unreasonable they shall
+call upon the players to resume play.
+2.8.8
+The safety of all persons within the ground is of paramount importance to the
+ICC. In the event of any threatening circumstance, whether actual or perceived
+(including for example weather, pitch invasions, act of God, etc.), then the
+umpires, on the advice of the ICC Match Referee, should suspend play and all
+players and officials should immediately be asked to leave the field of play in a
+safe and orderly manner and to relocate to a secure and safe area (depending
+on each particular threat) pending the satisfactory passing or resolution of
+such threat or risk to the reasonable satisfaction of the umpires, the ICC Match
+Referee, the head of the relevant Ground Authority, the head of ground security
+and/or the police as the circumstances may require.
+2.8.9
+Where play is suspended under clause 2.8.8 above the decision to abandon or
+resume play shall be the responsibility of the ICC Match Referee who shall act
+only after consultation with the head of ground security and the police.
+
+[2] (same text as an earlier source)",partial,yes,
+g005,What counts as a short run?,A run is short if a batter fails to make good his ground,A short run occurs when a batter fails to make good his ground while turning for a further run[1][2][3][4].,"[1] icc_men_t20i_pc_2026_10, clause 18.3
+18.3.1
+A run is short if a batter fails to make good his ground in turning for a further
+run. See also clauses 18.4 (Unintentional short runs) and 18.5 (Deliberate
+short runs).
+18.3.2 Although a short run shortens the next one, the latter if completed shall not
+be regarded as short. A striker setting off for the first run from in front of the
+popping crease may do so also without penalty.
+
+[2] (same text as an earlier source)
+
+[3] (same text as an earlier source)
+
+[4] (same text as an earlier source)",partial,yes,
+chatgpt-x009,How many overs of fielding restrictions apply at the start of each innings in a T20I?,first 6 overs of each innings (Powerplay overs).,Six overs of fielding restrictions (the Powerplay) apply at the start of each innings in a T20I [2].,"[2] icc_men_t20i_pc_2026_10, clause 28.7
+28.7.1
+In addition to the restrictions contained in clause 28.4 above, further fielding
+restrictions shall apply to certain overs in each innings. The nature of such
+fielding restrictions and the overs during which they shall apply are set out in
+the following paragraphs.
+28.7.2 Subject to 28.7.6 below, these additional fielding restrictions shall apply to the
+first 6 overs of each innings (Powerplay overs).
+28.7.3 Two semi-circles shall be drawn on the field of play. The semi-circles shall have
+as their centre the middle stump at either end of the pitch. The radius of each
+of the semi-circles shall be 30 yards (27.43 metres). The semi-circles shall be
+linked by two parallel straight lines drawn on the field. (Refer to paragraph 2 of
+Appendix C.) These fielding restriction areas should be marked by continuous
+painted white lines or 'dots' at 5-yard (4.57-metre) intervals, each 'dot' to be
+covered by a white plastic or rubber (but not metal) disc measuring 7 inches
+(18 centimetres) in diameter.
+28.7.4 During the Powerplay overs, only two fielders shall be permitted outside this
+fielding restriction area at the instant of delivery.
+28.7.5 During the non-Powerplay overs, no more than five (5) fielders shall be
+permitted outside the fielding restriction area referred to in clause 28.7.3
+above.",correct,yes,
+gemini-x006,Are teams allowed to veto the appointment of an on-field official assigned to their ODI?,Neither team shall have a right of objection to the appointment of any umpire or ICC Match Referee.,"No, teams cannot veto the appointment of an on‑field official; neither team has a right of objection to the appointment of any umpire or ICC Match Referee [3].","[3] icc_men_odi_pc_2026_10, clause 2.1
+the names of its appointees and the Home Board shall advise the Manager of
+the visiting team of the names of all match officials.
+2.1.4
+Neither team shall have a right of objection to the appointment of any umpire
+or ICC Match Referee.",correct,yes,
+chatgpt-x005,How many overs does each team face in a T20I when there's no rain or other disruption?,Each team shall bat for 20 overs unless all out earlier.,Each team shall bat for 20 overs unless it is all out earlier [2].,"[2] icc_men_t20i_pc_2026_10, clause 13.7
+13.7.1
+Uninterrupted matches.
+13.7.1.1
+Each team shall bat for 20 overs unless all out earlier.
+13.7.1.2
+If the team fielding first fails to bowl the required number of overs
+by the scheduled time for cessation of the first innings, play shall
+continue until the required number of overs has been bowled.
+The team batting second shall receive its full quota of 20 overs
+irrespective of the number of overs it bowled in the scheduled time
+for the cessation of the first innings.
+13.7.1.3
+If the team batting first is dismissed in less than 20 overs, the team
+batting second shall be entitled to bat for 20 overs.
+13.7.1.4
+If the team fielding second fails to bowl 20 overs by the scheduled
+cessation time, the hours of play shall be extended until the required
+number of overs has been bowled or a result is achieved.
+13.7.1.5
+Penalties shall apply for slow over rates (refer to clause 13.8 and the
+ICC Code of Conduct).
+13.7.2
+Delayed or interrupted matches
+13.7.2.1
+Delay or Interruption to the Innings of the Team Batting First
+(see paragraph 1 of Appendix E)
+13.7.2.1.1
+When playing time has been lost the revised number of overs
+to be bowled in the match shall be based on a rate of 14.11
+overs per hour in the total remaining time available for play.
+13.7.2.1.2
+The revision of the number of overs should ensure,
+whenever possible, that both teams have the opportunity
+of batting for the same number of overs. The team batting
+second shall not bat for a greater number of overs than the",correct,yes,
+gemini-x008,"If a stadium roof casts a dark shadow across the strip during an ODI, should the officials halt play?",The umpires shall disregard any shadow on the pitch from the stadium or from any permanent object on the ground.,No; the umpires must disregard any shadow on the pitch from the stadium or any permanent object and should not suspend play because of it [1].,"[1] icc_men_odi_pc_2026_10, clause 2.8
+2.8.1
+All references to ground include the pitch. See clause 6.1 (Area of pitch).
+2.8.2
+If at any time the umpires together agree that the conditions of ground, weather
+or light, or any other circumstances are dangerous or unreasonable, they shall
+immediately suspend play, or not allow play to start or to recommence. The
+decision as to whether conditions are so bad as to warrant such action is one for
+the umpires alone to make, following consultation with the ICC Match Referee.
+2.8.3
+If circumstances are warranted, the umpires shall stop play and instruct
+the Ground Authority to take whatever action they can and use whatever
+equipment is necessary to remove as much dew as possible from the outfield
+when conditions become unreasonable or dangerous. The umpires may also
+instruct the ground staff to take such action during scheduled and unscheduled
+breaks in play.
+2.8.4
+The umpires shall disregard any shadow on the pitch from the stadium or from
+any permanent object on the ground.
+2.8.5
+Light Meters
+It is the responsibility of the ICC to supply light meters to the match officials to
+be used in accordance with these Playing Conditions.
+2.8.5.1
+All light meters shall be uniformly calibrated.
+2.8.5.2
+The umpires shall be entitled to use light meter readings as
+a guideline for determining whether the light is fit for play in
+accordance with the criteria set out in clause 2.8.2 above.
+2.8.5.3
+Light meter readings may accordingly be used by the umpires:
+2.8.5.3.1",correct,yes,

@@ -13,8 +13,10 @@
 - [x] Pilot diagnosis (all 40 answers read): the 8 "uncited" answers all cited in gpt-oss's own format (【2】, 【1†18.3.1】), so they were grounded; the parser now reads both forms. With the fix, the model cited the evidence chunk in 28/28 answers where retrieval found it. One unanswerable question (2019 World Cup final) was answered from memory ("decided by a Super Over"), the only ungrounded answer
 - [x] Grounding guard in the answer step: no valid citation, or a number not found in the cited sources -> one retry with the reason -> otherwise the fixed refusal. Offline on the 40 pilot answers: flags only the 2019 answer, 0 false alarms
 - [x] Budget plan (free): answers on gpt-oss-120b at <=200K tokens/day (~3 days for 300 questions); judge on qwen/qwen3.8-27b with its own 200K/day, in parallel; prompt and judge caches; dev subset for prompt work, full set for finalists
+- [x] User machine: pilot2 with the guard (cache reused, 1 new call): citation hit 28/28 where retrieved, 0 uncited answers, 10/10 unanswerable refused; the 2019 answer was retried and the model then refused by itself
+- [x] Judge built (`rag/evaluation/judge.py`, `scripts/run_judge.py`): claims + correctness as JSON, faithfulness against cited sources only, refusals scored by rule, verdict cache; hand-grading sheet and agreement/kappa (`scripts/grading.py`)
+- [ ] User machine: judge the pilot2 answers, measure judge tokens, grade 30 by hand, compute agreement
 - [ ] Baseline run on 270 + 30
-- [ ] LLM judge for correctness and faithfulness, checked against a hand-graded sample
 - [ ] Answer-level re-test: weighted fusion alpha 0.7, MiniLM re-ranking, whole-clause context, prompt alternatives
 - [ ] Report
 

@@ -41,6 +41,8 @@ class Settings(BaseSettings):
     llm_model: str = "openai/gpt-oss-120b"
     llm_reasoning_effort: str = "medium"  # gpt-oss: low | medium | high (speed vs care)
     llm_timeout_s: float = 60.0
+    judge_model: str = "qwen/qwen3.8-27b"  # a different model family from the answer model
+    judge_reasoning_effort: str | None = None  # sent to the provider only when set
     pipeline_config: Path = PROJECT_ROOT / "config" / "pipeline.yml"
 
     @property

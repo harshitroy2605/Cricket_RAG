@@ -1,0 +1,57 @@
+{
+  "graded": 29,
+  "correctness_agreement": 0.828,
+  "correctness_kappa": 0.26,
+  "faithfulness_agreement": 0.966,
+  "faithfulness_kappa": 0.0,
+  "disagreements": [
+    [
+      "g009",
+      "incorrect",
+      "incorrect",
+      "no",
+      "yes",
+      "The answer defines the back foot and the start of the stride but fails to state where the foot must land relative to the crease, which is the specific requirement asked in the question and provided in the reference."
+    ],
+    [
+      "chatgpt-x002",
+      "partial",
+      "correct",
+      "yes",
+      "yes",
+      "The answer accurately states the duration of the drinks break as specified in the reference and source text."
+    ],
+    [
+      "chatgpt-x003",
+      "partial",
+      "correct",
+      "yes",
+      "yes",
+      "The answer accurately states the playing time for each half and the interval duration as specified in the reference and source."
+    ],
+    [
+      "g002",
+      "partial",
+      "correct",
+      "yes",
+      "yes",
+      "The answer accurately states the maximum length of 38 inches/96.52 centimetres as specified in the reference and sources."
+    ],
+    [
+      "gemini-x009",
+      "partial",
+      "correct",
+      "yes",
+      "yes",
+      "The answer accurately identifies the ICC Match Referee as the decision-maker and correctly includes the condition of consulting ground security and police as stated in the source text."
+    ],
+    [
+      "g005",
+      "partial",
+      "correct",
+      "yes",
+      "yes",
+      "The answer accurately reflects the reference text and the cited source, correctly defining a short run as failing to make good ground when turning for a further run."
+    ]
+  ]
+}

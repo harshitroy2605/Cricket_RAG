@@ -18,7 +18,6 @@ from __future__ import annotations
 
 import argparse
 import json
-import re
 import subprocess
 import sys
 import time
@@ -27,6 +26,8 @@ from pathlib import Path
 from third_umpire.config import PROJECT_ROOT, get_settings
 from third_umpire.rag.evaluation.answers import (
     RateLimiter,
+    daily_limit,
+    retry_after,
     score_answer,
     score_unanswerable,
     summarise,
@@ -35,20 +36,6 @@ from third_umpire.rag.evaluation.golden import load_golden, load_unanswerable
 
 OUT = PROJECT_ROOT / "eval" / "answers"
 CACHE = OUT / "llm_cache.jsonl"
-_WAIT = re.compile(r"try again in (?:(\d+)m)?([\d.]+)(ms|s)", re.I)
-
-
-def daily_limit(msg: str) -> bool:
-    return bool(re.search(r"per day|\(TPD\)|\(RPD\)", msg))
-
-
-def retry_after(msg: str) -> float | None:
-    m = _WAIT.search(msg)
-    if not m:
-        return None
-    minutes, value, unit = m.groups()
-    secs = float(value) / (1000 if unit.lower() == "ms" else 1)
-    return secs + 60 * int(minutes or 0)
 
 
 def load_cache() -> dict:

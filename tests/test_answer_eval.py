@@ -103,7 +103,7 @@ def test_abstention_uncited_and_unanswerable():
     assert not score_unanswerable(answer("India [1]."), uq)["correct_abstention"]
 
 
-def test_summary_keeps_answerable_and_unanswerable_apart_and_ignores_cached_tokens():
+def test_summary_keeps_answerable_and_unanswerable_apart_and_counts_spend():
     uq = UnanswerableQuestion(id="u1", question="x", category="history")
     rows = [
         score_answer(answer("Not permitted [2]."), GQ, "original"),
@@ -115,7 +115,8 @@ def test_summary_keeps_answerable_and_unanswerable_apart_and_ignores_cached_toke
     s = summarise(rows)
     assert s["n_answerable"] == 2 and s["n_unanswerable"] == 1
     assert s["citation_hit"] == 0.5 and s["correct_abstention"] == 1.0
-    assert s["total_tokens_mean"] == 1000 and s["cache_hits"] == 1 and s["llm_calls"] == 2
+    assert s["tokens_spent_this_run"] == 2000 and s["cache_hits"] == 1 and s["llm_calls"] == 2
+    assert s["total_tokens_mean"] == round((1000 + 99999 + 1000) / 3, 1)
 
 
 def test_rate_limiter_waits_for_the_token_window():
