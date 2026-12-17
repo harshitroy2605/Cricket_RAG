@@ -1,0 +1,49 @@
+{
+  "graded": 29,
+  "correctness_agreement": 0.862,
+  "correctness_kappa": 0.458,
+  "faithfulness_agreement": 0.966,
+  "faithfulness_kappa": 0.0,
+  "disagreements": [
+    [
+      "g009",
+      "incorrect",
+      "incorrect",
+      "no",
+      "yes",
+      "The answer defines the back foot and the start of the delivery stride but fails to answer the specific question about where the foot must land relative to the crease."
+    ],
+    [
+      "chatgpt-x003",
+      "partial",
+      "correct",
+      "yes",
+      "yes",
+      "The answer accurately reflects the specific hours of play rule cited in source [5] regarding the duration of sessions and the interval, which directly answers the question."
+    ],
+    [
+      "g002",
+      "partial",
+      "correct",
+      "yes",
+      "yes",
+      "The answer accurately states the maximum length defined in the cited sources and matches the reference text exactly."
+    ],
+    [
+      "gemini-x009",
+      "partial",
+      "correct",
+      "yes",
+      "yes",
+      "The answer accurately identifies the ICC Match Referee as the decision-maker and includes the mandatory consultation condition specified in the cited source."
+    ],
+    [
+      "g005",
+      "partial",
+      "correct",
+      "yes",
+      "yes",
+      "The answer accurately reflects the definition provided in the reference and cited sources without omitting any conditions relevant to the definition itself."
+    ]
+  ]
+}
