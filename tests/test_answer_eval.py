@@ -249,3 +249,15 @@ def test_v3_prompt_allows_one_related_line():
 
     text = get_prompt("grounded_v3").invoke({"question": "q", "sources": "s"}).to_string()
     assert "Related:" in text and "Include every condition" in text
+
+
+def test_tidy_answer_drops_clause_brackets_and_uncited_related_line():
+    from third_umpire.rag.generation.answer import tidy_answer
+
+    srcs = [SOURCES[1]]
+    assert tidy_answer("Four fielders [1][13.8.2].", srcs) == "Four fielders [1]."
+    kept = "Not permitted [1].\n\nRelated: A no ball follows [1]."
+    assert tidy_answer(kept, srcs) == kept
+    assert tidy_answer("Not permitted [1].\n\nRelated: 21.3.1 thrown deliveries.", srcs) == (
+        "Not permitted [1]."
+    )

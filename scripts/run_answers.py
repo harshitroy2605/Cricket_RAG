@@ -142,7 +142,7 @@ def main() -> None:
                 msg = str(e)
                 if daily_limit(msg):
                     print(
-                        f"\nDaily limit reached after {i - 1} new answers: {msg[:200]}\n"
+                        f"\nDaily limit reached after {i - 1} new answers: {msg}\n"
                         f"Progress is saved. Run the same command later to resume."
                     )
                     return finish(out, args.tag, run_meta)

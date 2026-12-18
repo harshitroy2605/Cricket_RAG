@@ -68,7 +68,7 @@ def main() -> None:
             except Exception as e:
                 msg = str(e)
                 if daily_limit(msg):
-                    print(f"\nDaily limit reached: {msg[:200]}\nRun the same command later.")
+                    print(f"\nDaily limit reached: {msg}\nRun the same command later.")
                     return finish(out, args.tag, model)
                 wait = retry_after(msg) if ("429" in msg or "rate limit" in msg.lower()) else None
                 if wait is None or attempt == 5:

@@ -126,6 +126,19 @@ def unsupported_numbers(text: str, sources: list[Document]) -> list[str]:
     return [n for n in _NUMBER.findall(body) if n.replace(",", "") not in allowed]
 
 
+_CLAUSE_BRACKET = re.compile(r"\s?\[\d+(?:\.\d+)+\]")  # [13.8.2]: a clause number, not a source
+
+
+def tidy_answer(text: str, sources: list[Document]) -> str:
+    """Formatting fixes that cost no tokens: drop clause numbers written as citations, and
+    drop a "Related:" line that cites no source (it could not be checked)."""
+    text = _CLAUSE_BRACKET.sub("", text)
+    head, sep, related = text.partition("Related:")
+    if sep and not parse_citations(related, sources)[0]:
+        return head.rstrip()
+    return text
+
+
 def grounding_problem(text: str, sources: list[Document]) -> str:
     """Why an answer is not grounded in its sources, or "" if it passes."""
     if is_abstention(text):
@@ -276,7 +289,7 @@ class RulesQA:
             guard = "retried"
             if grounding_problem(text, sources):
                 text, guard = NOT_COVERED, "blocked"
-        text = normalise_citations(text)
+        text = tidy_answer(normalise_citations(text), sources)
         t2 = time.perf_counter()
         abstained = is_abstention(text)
         citations, invalid = ([], []) if abstained else parse_citations(text, sources)

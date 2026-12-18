@@ -22,7 +22,10 @@
 - [x] grounded_v2 vs v1 on the 40 pilot questions: 27/30 correct each, 1 win (x002 now states the 14-over and referee-cancellation conditions), 1 loss (g008 quoted the "trapped between" sub-clause instead of "lodges in"), McNemar p = 1.0; +6% tokens (1,844 vs 1,732). Too few questions with hidden conditions to tell
 - [x] Answer format chosen by the user (P6-8): direct answer, then an optional "Related:" line with up to two cited rules from the same clause (prompt grounded_v3). Judge unchanged (judge_v2): correctness on the standard of P6-7, every claim incl. the Related line checked for faithfulness
 - [x] Fixed splits (`eval/golden/splits.json`, seed 13): pilot 40 (used to build guard and standard), dev 70 (60 answerable + 10 unanswerable: choices are made here), test 190 (final report only)
-- [ ] User machine: dev run v1 and v3, judge both, compare. v3 is adopted unless it is less correct, adds unsupported claims, or costs much more (the format is a product decision; the run checks it does no harm)
+- [x] User machine: dev-v1 complete (70): 51/60 correct (0.85), 5 partial, 4 incorrect; faithfulness 0.977 (3 answers with an unsupported interpretive claim, which the number guard cannot catch); 10/10 unanswerable refused; 1,814 tokens/answer
+- [x] dev-v3 stopped twice on a requests-per-day 429 after ~100 and then 12 requests (message truncated; cause not yet known). On the 41 questions done: v3 correct where v1 was not 3, the reverse 2, McNemar p = 1.0; faithfulness 0.979 vs 0.977; +16% tokens (2,209 vs 1,911); Related line in 35/41 answers, often restating the answer; 1 Related line without a citation, 1 clause number written as a citation
+- [x] Code fixes, no token cost: drop clause numbers written as citations and Related lines that cite nothing; print the provider's full limit message; `scripts/groq_limits.py` reads the account's real limits
+- [ ] User machine: finish dev-v3 (19 Gemini + 10 unanswerable); then the decision. v3 is adopted unless it is less correct, adds unsupported claims, or costs much more (the format is a product decision; the run checks it does no harm)
 - [ ] Final run on the test split with the chosen prompt; report pilot, dev and test separately
 - [ ] Answer-level re-test: weighted fusion alpha 0.7, MiniLM re-ranking, whole-clause context, prompt alternatives
 - [ ] Report
