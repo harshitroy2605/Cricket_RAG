@@ -1,0 +1,55 @@
+{
+  "overall": {
+    "answer_correct": 0.85,
+    "answer_partial": 0.0833,
+    "answer_incorrect": 0.0667,
+    "faithfulness_mean": 0.9766,
+    "fully_faithful_answers": 0.9474,
+    "answers_with_unsupported_claim": 3,
+    "unanswerable_handled": 1.0,
+    "judge_calls": 57,
+    "judge_tokens_mean": 1533.4,
+    "judge_tokens_spent": 87402
+  },
+  "by_set": {
+    "chatgpt": {
+      "answer_correct": 0.8,
+      "answer_partial": 0.1,
+      "answer_incorrect": 0.1,
+      "faithfulness_mean": 0.9722,
+      "fully_faithful_answers": 0.9444,
+      "answers_with_unsupported_claim": 1,
+      "judge_calls": 18,
+      "judge_tokens_mean": 1580.8,
+      "judge_tokens_spent": 28455
+    },
+    "gemini": {
+      "answer_correct": 0.85,
+      "answer_partial": 0.05,
+      "answer_incorrect": 0.1,
+      "faithfulness_mean": 0.9561,
+      "fully_faithful_answers": 0.8947,
+      "answers_with_unsupported_claim": 2,
+      "judge_calls": 19,
+      "judge_tokens_mean": 1638.9,
+      "judge_tokens_spent": 31140
+    },
+    "original": {
+      "answer_correct": 0.9,
+      "answer_partial": 0.1,
+      "answer_incorrect": 0.0,
+      "faithfulness_mean": 1.0,
+      "fully_faithful_answers": 1.0,
+      "answers_with_unsupported_claim": 0,
+      "judge_calls": 20,
+      "judge_tokens_mean": 1390.3,
+      "judge_tokens_spent": 27807
+    },
+    "unanswerable": {
+      "unanswerable_handled": 1.0,
+      "judge_calls": 0
+    }
+  },
+  "judge": "qwen/qwen3.8-27b",
+  "prompt": "judge_v2"
+}
