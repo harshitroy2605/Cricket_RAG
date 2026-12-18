@@ -39,12 +39,25 @@ _GROUNDED_V2_SYSTEM = _GROUNDED_V1_SYSTEM.replace(
     "   Be concise: 1 to 5 sentences, no preamble.",
 )
 
+# grounded_v3 = v2 + an optional "Related:" line (decision P6-8): the direct answer first,
+# then at most two closely related rules from the same clause, each cited.
+_GROUNDED_V3_SYSTEM = _GROUNDED_V2_SYSTEM.replace(
+    "   Be concise: 1 to 5 sentences, no preamble.",
+    "   Be concise: 1 to 5 sentences, no preamble.\n"
+    '9. After the answer you may add one final line starting with "Related:" giving at most\n'
+    "   two closely related rules from the same clause, each cited. Leave it out if nothing\n"
+    "   closely related is in the sources.",
+)
+
 PROMPTS: dict[str, ChatPromptTemplate] = {
     "grounded_v1": ChatPromptTemplate.from_messages(
         [("system", _GROUNDED_V1_SYSTEM), ("human", "{question}")]
     ),
     "grounded_v2": ChatPromptTemplate.from_messages(
         [("system", _GROUNDED_V2_SYSTEM), ("human", "{question}")]
+    ),
+    "grounded_v3": ChatPromptTemplate.from_messages(
+        [("system", _GROUNDED_V3_SYSTEM), ("human", "{question}")]
     ),
 }
 

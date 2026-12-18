@@ -226,3 +226,26 @@ def test_numbers_found_in_the_cited_source_pass():
     qa, seen = _qa_scripted(["No more than four (4) overs, clause 13.9.1 [1]."])
     r = qa.ask("Max overs per bowler in a T20I?")
     assert r.guard == "" and len(seen) == 1
+
+
+def test_splits_are_fixed_disjoint_and_complete():
+    from third_umpire.rag.evaluation.splits import make_splits
+
+    files = {
+        "original": [f"g{i:03d}" for i in range(70)],
+        "chatgpt": [f"c{i:03d}" for i in range(100)],
+        "unanswerable": [f"u{i:03d}" for i in range(30)],
+    }
+    a, b = make_splits(files), make_splits(files)
+    assert a == b  # fixed seed
+    sets = [set(a[k]) for k in ("pilot", "dev", "test")]
+    assert not (sets[0] & sets[1]) and not (sets[1] & sets[2]) and not (sets[0] & sets[2])
+    assert sum(len(x) for x in sets) == 200 and len(a["pilot"]) == 30
+    assert len(a["dev"]) == 20 + 20 + 10 and "g000" in a["pilot"]
+
+
+def test_v3_prompt_allows_one_related_line():
+    from third_umpire.rag.generation import get_prompt
+
+    text = get_prompt("grounded_v3").invoke({"question": "q", "sources": "s"}).to_string()
+    assert "Related:" in text and "Include every condition" in text

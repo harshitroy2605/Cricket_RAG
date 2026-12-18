@@ -18,9 +18,12 @@
 - [x] User machine: pilot2 judged with judge_v1 (commit `e96a361`): 28/30 answerable correct (both misses are retrieval misses: "six", back foot), faithfulness 1.0, 10/10 unanswerable handled; 769 judge tokens per verdict
 - [x] Hand grading of 29 answers vs judge_v1: correctness agreement 0.828 (kappa 0.26), faithfulness agreement 0.966 (kappa 0.00, one disagreement on lopsided labels). All 5 correctness disagreements: human "partial", judge "correct": answers omitted conditions that could change the answer (e.g. x002: no drinks break when a T20I is reduced to 14 overs or less)
 - [x] Grading standard written down (P6-7) and put into the judge (judge_v2: all retrieved sources shown, missing conditions named) and the answer prompt (grounded_v2)
-- [ ] User machine: judge pilot2 with judge_v2; agreement with the same 29 human grades (no new hand grading; rule taken from the grader's stated principle, not tuned per case)
-- [ ] User machine: pilot with grounded_v2 (40 questions), judged with judge_v2; paired comparison v1 vs v2
-- [ ] Baseline run on 270 + 30
+- [x] User machine: pilot2 judged with judge_v2 (commit `278c0c0`): agreement with the 29 human grades 0.862 (kappa 0.458, was 0.26). The 4 remaining disagreements (g002, g005, x003, gemini-x009): the grader wants closely related rules from the same clause, not only conditions that change the answer
+- [x] grounded_v2 vs v1 on the 40 pilot questions: 27/30 correct each, 1 win (x002 now states the 14-over and referee-cancellation conditions), 1 loss (g008 quoted the "trapped between" sub-clause instead of "lodges in"), McNemar p = 1.0; +6% tokens (1,844 vs 1,732). Too few questions with hidden conditions to tell
+- [x] Answer format chosen by the user (P6-8): direct answer, then an optional "Related:" line with up to two cited rules from the same clause (prompt grounded_v3). Judge unchanged (judge_v2): correctness on the standard of P6-7, every claim incl. the Related line checked for faithfulness
+- [x] Fixed splits (`eval/golden/splits.json`, seed 13): pilot 40 (used to build guard and standard), dev 70 (60 answerable + 10 unanswerable: choices are made here), test 190 (final report only)
+- [ ] User machine: dev run v1 and v3, judge both, compare. v3 is adopted unless it is less correct, adds unsupported claims, or costs much more (the format is a product decision; the run checks it does no harm)
+- [ ] Final run on the test split with the chosen prompt; report pilot, dev and test separately
 - [ ] Answer-level re-test: weighted fusion alpha 0.7, MiniLM re-ranking, whole-clause context, prompt alternatives
 - [ ] Report
 
@@ -33,4 +36,5 @@
 | P6-5 | Grounding guard: no citation or an unsupported number -> retry once with the reason -> refuse | A prompt cannot guarantee answers come only from the documents; a code check before the user sees the answer can. Numbers are checked because a remembered number is the most harmful ungrounded answer |
 | P6-6 | Judge model: qwen/qwen3.8-27b on Groq | A different model family from the generator (self-preference bias), its own free daily quota (the account's limits page lists 30 RPM, 1K RPD, 8K TPM, 200K TPD); trusted only after comparison with hand grading |
 | P6-7 | Grading standard: an answer is complete only if it states every condition or exception in the rules that could change the answer in the situation the question describes or leaves open (e.g. a reduced match when full length is not stated); related rules that would not change the answer are optional. Faithfulness concerns only whether claims are in the cited sources, not whether they answer the question | Set by the human grader after the first calibration; the judge and the answer prompt must share one standard |
+| P6-8 | Answer format: direct answer, then an optional "Related:" line (at most two closely related rules from the same clause, cited). Choices made on a fixed dev split; the test split is used only for the final report | The grader wants related rules; a separate line keeps the direct answer short on WhatsApp. Separate dev and test splits stop the prompt being fitted to the questions it is reported on |
 | P6-4 | Measure tokens in a pilot before planning the full run | The daily token limit (200K) is the binding constraint; tokens per answer (including reasoning) was not known |

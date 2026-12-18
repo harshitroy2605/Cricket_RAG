@@ -58,13 +58,20 @@ def done_ids(path: Path) -> set[str]:
 
 
 def questions(args) -> list[tuple[str, object, bool]]:
+    keep = None
+    if args.split != "all":
+        from third_umpire.rag.evaluation.splits import load_splits
+
+        keep = load_splits(PROJECT_ROOT / "eval" / "golden" / "splits.json")[args.split]
     items = []
     for p in args.golden:
         name = Path(p).stem.replace("rules_ext_", "").replace("rules_v1", "original")
         qs = load_golden(Path(p))
+        qs = [q for q in qs if keep is None or q.id in keep]
         items += [(name, q, False) for q in qs[: args.limit or None]]
     for p in args.unanswerable or []:
         qs = load_unanswerable(Path(p))
+        qs = [q for q in qs if keep is None or q.id in keep]
         items += [("unanswerable", q, True) for q in qs[: args.limit or None]]
     return items
 
@@ -75,6 +82,12 @@ def main() -> None:
     ap.add_argument("--golden", nargs="+", default=["eval/golden/rules_v1.jsonl"])
     ap.add_argument("--unanswerable", nargs="*", default=None)
     ap.add_argument("--limit", type=int, default=0, help="first N questions of each file")
+    ap.add_argument(
+        "--split",
+        choices=["all", "pilot", "dev", "test"],
+        default="all",
+        help="question split from eval/golden/splits.json",
+    )
     ap.add_argument(
         "--format-mode",
         choices=["detected", "gold"],
