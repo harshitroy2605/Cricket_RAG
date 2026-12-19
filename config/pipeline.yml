@@ -10,4 +10,4 @@ index_sparse: [bm25, splade]                        # vectors held by the shared
 k: 5                                                # chunks given to the LLM
 prompt: grounded_v3                                 # chosen on the dev split (P6-8)
 expand_sections: false                              # add a clause's other parts as context
-dedupe: false                                       # merge identical clauses across books (P6-9, pending)
+dedupe: true                                       # merge identical clauses across books (P6-9, pending)
