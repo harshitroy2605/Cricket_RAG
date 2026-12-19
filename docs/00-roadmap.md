@@ -41,7 +41,7 @@ Historical Q&A over ball-by-ball data · rule book (MCC Laws + format playing co
 | 4. Retrieval experiments: embedding, retrieval, re-ranking | ✅ Complete (clause → arctic-embed-m → dense, no re-ranker) | `phase-04-retrieval.md` |
 | 5. Generation: metadata fix (five-day vs four-day Test), prompt + LLM via LangChain, clause citations, abstention when rules don't cover it | ✅ Complete | `phase-05-generation.md` |
 | 6. Answer-level evaluation: correctness, faithfulness, citation accuracy, abstention; grounding guard; judge calibrated against hand grading; prompt-strategy experiment | 🟡 In progress (runner, guard, judge built; pilot done) | `phase-06-evaluation.md` |
-| 7. Serving: FastAPI service, WhatsApp Cloud API webhook (reply sent in the background), per-user rate limits, daily LLM budget guard, answer cache, privacy (hashed phone numbers), docker-compose | ⚪ Pending | — |
+| 7. Serving: FastAPI service, WhatsApp Cloud API webhook (reply sent in the background), per-user rate limits, daily LLM budget guard, privacy (hashed phone numbers), container | 🟡 In progress (service built) | `phase-07-serving.md` |
 | 8. CI (tests + retrieval regression check), Azure Container Apps deploy (scale to zero), public WhatsApp launch | ⚪ Pending | — |
 
 Part 1 is done only when anyone can message the WhatsApp bot and get cited, evaluated answers from the Azure deployment; nothing in phases 5–8 moves to later parts. Parts 3–4 extend evaluation and harnessing to the agent.

@@ -33,10 +33,14 @@ PAYLOAD_INDEXES = {
 
 
 def get_client(location: str | None = None) -> QdrantClient:
-    """location=':memory:' runs Qdrant inside the process (tests); default = server."""
-    return (
-        QdrantClient(location=location) if location else QdrantClient(url=get_settings().qdrant_url)
-    )
+    """location=':memory:' runs Qdrant inside the process (tests). Otherwise the on-disk
+    index at TU_QDRANT_PATH (production container) or the Qdrant server (development)."""
+    if location:
+        return QdrantClient(location=location)
+    s = get_settings()
+    if s.qdrant_path:
+        return QdrantClient(path=str(s.qdrant_path))
+    return QdrantClient(url=s.qdrant_url)
 
 
 def collection_name(chunker: dict, embedder: dict, sparse: list[str]) -> str:

@@ -33,6 +33,9 @@ class Settings(BaseSettings):
 
     # --- retrieval (Phases 3-4) ---
     qdrant_url: str = "http://localhost:6333"
+    # Production reads a copy of the index from disk inside the container (no Qdrant server),
+    # made by scripts/export_index.py. When set, it is used instead of qdrant_url.
+    qdrant_path: Path | None = None
     dense_model: str = "BAAI/bge-small-en-v1.5"  # 384-dim, max 512 tokens, runs on CPU
     sparse_model: str = "Qdrant/bm25"  # keyword (BM25) vectors for hybrid search
 
@@ -44,6 +47,19 @@ class Settings(BaseSettings):
     judge_model: str = "qwen/qwen3.8-27b"  # a different model family from the answer model
     judge_reasoning_effort: str | None = None  # sent to the provider only when set
     pipeline_config: Path = PROJECT_ROOT / "config" / "pipeline.yml"
+
+    # --- serving (Phase 7) ---
+    api_key: SecretStr | None = None  # required in X-API-Key for POST /ask when set
+    daily_answer_cap: int = 60  # answers per day the bot may spend (Groq free tier: 100/day)
+    answers_per_user_per_hour: int = 10
+    # WhatsApp Cloud API (Meta App Dashboard > WhatsApp > API Setup)
+    whatsapp_token: SecretStr | None = None
+    whatsapp_phone_number_id: str | None = None
+    whatsapp_verify_token: SecretStr | None = (
+        None  # any secret string; typed into Meta's webhook form
+    )
+    whatsapp_app_secret: SecretStr | None = None  # Meta App Dashboard > App settings > Basic
+    graph_api_version: str = "v23.0"
 
     @property
     def raw_dir(self) -> Path:

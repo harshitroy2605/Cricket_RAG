@@ -1,0 +1,17 @@
+# Only what the Dockerfile copies is needed; keep secrets and large data out of the image.
+.env
+.venv
+.git
+**/__pycache__
+data/raw
+data/rules
+data/processed
+data/*.duckdb
+eval
+experiments
+mlruns
+mlflow.db
+transform
+tests
+docs
+scripts
