@@ -154,8 +154,8 @@ def summarise(rows: list[dict]) -> dict:
         out["generate_ms_p95"] = round(percentile(gen, 95), 1)
     if ret:
         out["retrieve_ms_p50"] = round(percentile(ret, 50), 1)
-    out["tokens_spent_this_run"] = sum(r.get("total_tokens") or 0 for r in fresh)
-    out["llm_calls"] = len(fresh)
+    out["llm_tokens_in_file"] = sum(r.get("total_tokens") or 0 for r in fresh)
+    out["llm_calls_in_file"] = len(fresh)
     out["cache_hits"] = len(rows) - len(fresh)
     return out
 

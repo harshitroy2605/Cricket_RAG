@@ -25,7 +25,12 @@ from langchain_core.documents import Document
 from langchain_core.messages import AIMessage, HumanMessage, get_buffer_string
 
 from third_umpire.config import get_settings
-from third_umpire.rag.generation.context import expand_section, format_sources, label
+from third_umpire.rag.generation.context import (
+    dedupe_across_books,
+    expand_section,
+    format_sources,
+    label,
+)
 from third_umpire.rag.generation.prompts import NOT_COVERED, get_prompt
 from third_umpire.rag.retrieval import (
     build_filter,
@@ -189,9 +194,11 @@ class RulesQA:
         prompt: str = "grounded_v1",
         expand_sections: bool = False,
         model_name: str = "",
+        dedupe: bool = False,
     ):
         self.retriever, self.llm, self.client, self.collection = retriever, llm, client, collection
         self.k, self.expand_sections, self.model_name = k, expand_sections, model_name
+        self.dedupe = dedupe
         self.prompt, self.prompt_name = get_prompt(prompt), prompt
 
     @classmethod
@@ -240,10 +247,17 @@ class RulesQA:
             prompt=cfg.get("prompt", "grounded_v1"),
             expand_sections=cfg.get("expand_sections", False),
             model_name=s.llm_model,
+            dedupe=cfg.get("dedupe", False),
         )
 
     def retrieve(self, question: str, fmt: str | None, variant: str | None) -> list[Document]:
-        docs = self.retriever.invoke(question, filter=build_filter(fmt, variant), k=self.k)
+        flt = build_filter(fmt, variant)
+        if self.dedupe:  # extra candidates so k distinct passages remain after merging copies
+            docs = dedupe_across_books(
+                self.retriever.invoke(question, filter=flt, k=self.k * 4), self.k
+            )
+        else:
+            docs = self.retriever.invoke(question, filter=flt, k=self.k)
         if self.expand_sections and self.client is not None:
             docs = [expand_section(d, self.client, self.collection) for d in docs]
         return docs

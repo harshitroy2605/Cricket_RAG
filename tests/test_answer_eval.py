@@ -115,7 +115,7 @@ def test_summary_keeps_answerable_and_unanswerable_apart_and_counts_spend():
     s = summarise(rows)
     assert s["n_answerable"] == 2 and s["n_unanswerable"] == 1
     assert s["citation_hit"] == 0.5 and s["correct_abstention"] == 1.0
-    assert s["tokens_spent_this_run"] == 2000 and s["cache_hits"] == 1 and s["llm_calls"] == 2
+    assert s["llm_tokens_in_file"] == 2000 and s["cache_hits"] == 1 and s["llm_calls_in_file"] == 2
     assert s["total_tokens_mean"] == round((1000 + 99999 + 1000) / 3, 1)
 
 

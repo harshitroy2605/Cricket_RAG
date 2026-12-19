@@ -135,3 +135,39 @@ def test_unknown_prompt_and_missing_key_and_missing_index_fail_clearly(monkeypat
         answer_module.get_llm()
     with pytest.raises(RuntimeError, match="not found"):
         RulesQA.from_config(llm=object(), client=get_client(":memory:"))
+
+
+def test_identical_clauses_from_several_books_are_merged():
+    from third_umpire.rag.generation.context import dedupe_across_books, label
+
+    def d(doc_id, fmt, text, variant=None):
+        return Document(
+            page_content=f"{doc_id} > 22 Wide\n\n{text}",
+            metadata={**meta(doc_id, fmt, variant, section="22.2")},
+        )
+
+    docs = [
+        d("odi", "odi", "Wide rule text."),
+        d("t20", "t20i", "Wide  rule\ntext."),
+        d("test4", "test", "Wide rule text.", "four_day"),
+        d("odi", "odi", "Other rule."),
+        d("t20", "t20i", "Third rule."),
+    ]
+    out = dedupe_across_books(docs, k=2)
+    assert len(out) == 2 and out[0].metadata["also_in"] == ["T20I", "Four-Day Test"]
+    assert "identical text in: T20I, Four-Day Test" in label(out[0])
+    assert docs[0].metadata.get("also_in") is None  # inputs are not modified
+
+
+def test_dedupe_fills_k_with_distinct_passages(index):
+    client, retriever = index
+    qa = RulesQA(
+        retriever,
+        RunnableLambda(lambda m: AIMessage(content="x [1]")),
+        client=client,
+        collection="t",
+        k=3,
+        dedupe=True,
+    )
+    docs = qa.retrieve("overs in a day", "test", None)
+    assert len({d.page_content for d in docs}) == len(docs)

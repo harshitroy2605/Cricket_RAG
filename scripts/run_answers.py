@@ -130,6 +130,7 @@ def main() -> None:
         f"{len(cache)} cached prompts"
     )
 
+    spent_now = 0
     for i, (qset, q, unans) in enumerate(todo, 1):
         fmt = None if unans or args.format_mode == "detected" else q.format
         for attempt in range(6):
@@ -145,6 +146,7 @@ def main() -> None:
                         f"\nDaily limit reached after {i - 1} new answers: {msg}\n"
                         f"Progress is saved. Run the same command later to resume."
                     )
+                    print(f"Tokens spent by this command: {spent_now}")
                     return finish(out, args.tag, run_meta)
                 wait = retry_after(msg) if ("429" in msg or "rate limit" in msg.lower()) else None
                 if wait is None or attempt == 5:
@@ -154,12 +156,14 @@ def main() -> None:
         if len(cache) > before:
             append(CACHE, {"key": ans.prompt_key, "value": cache[ans.prompt_key]})
             limiter.record(ans.usage.get("total_tokens", 0))
+            spent_now += ans.usage.get("total_tokens", 0) or 0
         row = score_unanswerable(ans, q) if unans else score_answer(ans, q, qset)
         append(out, row)
         flag = ("abstained" if ans.abstained else f"cited {row['citations']}") + (
             " (cached)" if ans.cached else f", {ans.usage.get('total_tokens', '?')} tokens"
         )
         print(f"[{i}/{len(todo)}] {qset}:{q.id} {flag}")
+    print(f"\nTokens spent by this command: {spent_now}")
     finish(out, args.tag, run_meta)
 
 

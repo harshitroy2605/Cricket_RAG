@@ -15,11 +15,49 @@ from qdrant_client import models
 from third_umpire.rag.indexing import point_to_document
 
 
+def book_name(meta: dict) -> str:
+    """Short name of the rule book a chunk comes from: T20I, ODI, Test or Four-Day Test."""
+    if meta.get("variant") == "four_day":
+        return "Four-Day Test"
+    fmt = (meta.get("formats") or ["?"])[0]
+    return {"t20i": "T20I", "odi": "ODI", "test": "Test"}.get(fmt, fmt)
+
+
 def label(doc: Document) -> str:
     m = doc.metadata
     clause = f"clause {m['section_id']}" if m.get("section_id") else "section"
     page = f", page {m['page_start']}" if m.get("page_start") else ""
-    return f"{m.get('doc_title', m.get('doc_id', 'document'))}, {clause}{page}"
+    same = f" (identical text in: {', '.join(m['also_in'])})" if m.get("also_in") else ""
+    return f"{m.get('doc_title', m.get('doc_id', 'document'))}, {clause}{page}{same}"
+
+
+def clause_text(doc: Document) -> str:
+    """Chunk text without its breadcrumb line, whitespace normalised: equal across books
+    when the rule is the same."""
+    return " ".join(doc.page_content.split("\n", 1)[-1].split())
+
+
+def dedupe_across_books(docs: list[Document], k: int) -> list[Document]:
+    """Keep each distinct clause text once (best-ranked copy) and note the other books
+    that hold the identical text, so k sources hold k different passages (decision P6-9).
+
+    Without this, a question that names no format gets the same clause from four books,
+    which leaves only one or two distinct passages for the model.
+    """
+    kept: dict[str, Document] = {}
+    for d in docs:
+        key = clause_text(d)
+        if key in kept:
+            first = kept[key]
+            name = book_name(d.metadata)
+            if name != book_name(first.metadata) and name not in first.metadata["also_in"]:
+                first.metadata["also_in"].append(name)
+            continue
+        if len(kept) < k:
+            kept[key] = Document(
+                page_content=d.page_content, metadata={**d.metadata, "also_in": []}
+            )
+    return list(kept.values())
 
 
 def expand_section(doc: Document, client, collection: str) -> Document:
