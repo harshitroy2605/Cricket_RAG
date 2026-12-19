@@ -1,0 +1,39 @@
+{
+  "overall": {
+    "answer_correct": 0.7286,
+    "answer_partial": 0.1,
+    "answer_incorrect": 0.1714,
+    "faithfulness_mean": 0.9597,
+    "fully_faithful_answers": 0.871,
+    "answers_with_unsupported_claim": 8,
+    "judge_calls": 62,
+    "judge_tokens_mean": 1709.1,
+    "judge_tokens_spent": 105964
+  },
+  "by_set": {
+    "chatgpt": {
+      "answer_correct": 0.6333,
+      "answer_partial": 0.1333,
+      "answer_incorrect": 0.2333,
+      "faithfulness_mean": 0.9413,
+      "fully_faithful_answers": 0.84,
+      "answers_with_unsupported_claim": 4,
+      "judge_calls": 25,
+      "judge_tokens_mean": 1818.2,
+      "judge_tokens_spent": 45455
+    },
+    "original": {
+      "answer_correct": 0.8,
+      "answer_partial": 0.075,
+      "answer_incorrect": 0.125,
+      "faithfulness_mean": 0.9721,
+      "fully_faithful_answers": 0.8919,
+      "answers_with_unsupported_claim": 4,
+      "judge_calls": 37,
+      "judge_tokens_mean": 1635.4,
+      "judge_tokens_spent": 60509
+    }
+  },
+  "judge": "qwen/qwen3.8-27b",
+  "prompt": "judge_v2"
+}

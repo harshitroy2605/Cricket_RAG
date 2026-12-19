@@ -1,0 +1,17 @@
+{
+  "tag": "test-v3",
+  "format_mode": "detected",
+  "overrides": {
+    "prompt": "grounded_v3"
+  },
+  "golden": [
+    "eval/golden/rules_v1.jsonl",
+    "eval/golden/rules_ext_chatgpt.jsonl",
+    "eval/golden/rules_ext_gemini.jsonl"
+  ],
+  "unanswerable": [
+    "eval/golden/rules_unanswerable_v1.jsonl"
+  ],
+  "model": "openai/gpt-oss-120b",
+  "reasoning_effort": "medium"
+}
